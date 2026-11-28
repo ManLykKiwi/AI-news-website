@@ -1,5 +1,26 @@
 [
   {
+    "id": "feed-f2e3018ce6bf1751a2",
+    "category": "finance",
+    "source": "European Central Bank",
+    "source_id": "ecb",
+    "title": "Boris Vujčić: Interview with Kurier",
+    "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
+    "published": "2026-11-28",
+    "published_at": "2026-11-28T08:00:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-11-28T20:05:18Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "finance"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
     "id": "feed-073b49d2435cb7556a",
     "category": "engineering",
     "source": "NASA",
@@ -5006,27 +5027,6 @@
     "url": "https://huggingface.co/blog/allenai/statebench",
     "published": "2026-11-03",
     "published_at": "2026-11-03T17:15:21Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-03T23:24:31Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-4d3938441f216409a8",
-    "category": "ai",
-    "source": "Hugging Face",
-    "source_id": "hf",
-    "title": "Palette: teaching a small model to build decks in your design language",
-    "url": "https://huggingface.co/blog/ibm-research/palette-deck-building",
-    "published": "2026-11-03",
-    "published_at": "2026-11-03T16:35:36Z",
     "date_kind": "publisher publication date",
     "first_seen": "2026-11-03T23:24:31Z",
     "summary": "",
