@@ -1,5 +1,26 @@
 [
   {
+    "id": "feed-c9102bce3d8c2e6d34",
+    "category": "engineering",
+    "source": "NASA",
+    "source_id": "nasa",
+    "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
+    "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25",
+    "published": "2026-11-29",
+    "published_at": "2026-11-29T20:17:39Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-11-29T20:33:03Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "engineering"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
     "id": "feed-a377fa52c9ffff6fe5",
     "category": "engineering",
     "source": "NASA",
@@ -5004,27 +5025,6 @@
     "source_id": "openai",
     "title": "Introducing Images 2.6",
     "url": "https://openai.com/index/introducing-images-2-6",
-    "published": "2026-11-04",
-    "published_at": "2026-11-04T00:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-05T06:48:29Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-981785a01550309d07",
-    "category": "ai",
-    "source": "OpenAI News",
-    "source_id": "openai",
-    "title": "DevRev delivers autonomous self-service with GPT-6.1 Sol",
-    "url": "https://openai.com/index/devrev-enterprise-self-service",
     "published": "2026-11-04",
     "published_at": "2026-11-04T00:00:00Z",
     "date_kind": "publisher publication date",
