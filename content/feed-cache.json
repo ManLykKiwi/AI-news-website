@@ -1,5 +1,26 @@
 [
   {
+    "id": "feed-a377fa52c9ffff6fe5",
+    "category": "engineering",
+    "source": "NASA",
+    "source_id": "nasa",
+    "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
+    "url": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud",
+    "published": "2026-11-29",
+    "published_at": "2026-11-29T05:05:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-11-29T07:29:13Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "engineering"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
     "id": "feed-f2e3018ce6bf1751a2",
     "category": "finance",
     "source": "European Central Bank",
@@ -5008,27 +5029,6 @@
     "published_at": "2026-11-04T00:00:00Z",
     "date_kind": "publisher publication date",
     "first_seen": "2026-11-05T06:48:29Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-8d86676710497099b1",
-    "category": "ai",
-    "source": "Hugging Face",
-    "source_id": "hf",
-    "title": "StateBench: Testing how language models track state changes over long documents",
-    "url": "https://huggingface.co/blog/allenai/statebench",
-    "published": "2026-11-03",
-    "published_at": "2026-11-03T17:15:21Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-03T23:24:31Z",
     "summary": "",
     "why": "",
     "technical": "",
