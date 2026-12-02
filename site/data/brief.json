@@ -2,7 +2,7 @@
   "site": {
     "name": "Kirish’s Brief",
     "tagline": "A little clearer. A little further.",
-    "edition_date": "2026-12-01",
+    "edition_date": "2026-12-02",
     "editorial_checked": "2026-10-12"
   },
   "stories": [
@@ -248,6 +248,132 @@
       "editorial_status": "AI-assisted · source-linked",
       "checked": "2026-10-12",
       "featured": false
+    },
+    {
+      "id": "feed-1fa1935d31dccbd04f",
+      "category": "engineering",
+      "source": "MIT News",
+      "source_id": "mit",
+      "title": "A new form of memory helps robots learn complex skills",
+      "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
+      "published": "2026-12-01",
+      "published_at": "2026-12-01T21:35:00Z",
+      "date_kind": "publisher publication date",
+      "first_seen": "2026-12-02T02:34:13Z",
+      "summary": "",
+      "why": "",
+      "technical": "",
+      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+      "kind": "feed",
+      "tags": [
+        "engineering"
+      ],
+      "editorial_status": "Publisher feed · not independently verified"
+    },
+    {
+      "id": "feed-d207f1141788e32107",
+      "category": "engineering",
+      "source": "MIT News",
+      "source_id": "mit",
+      "title": "Balancing performance while transforming as an integrated power business",
+      "url": "https://news.mit.edu/2026/balancing-performance-while-transforming-integrated-power-business-1201",
+      "published": "2026-12-01",
+      "published_at": "2026-12-01T21:10:00Z",
+      "date_kind": "publisher publication date",
+      "first_seen": "2026-12-02T02:34:13Z",
+      "summary": "",
+      "why": "",
+      "technical": "",
+      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+      "kind": "feed",
+      "tags": [
+        "engineering"
+      ],
+      "editorial_status": "Publisher feed · not independently verified"
+    },
+    {
+      "id": "feed-0578a492dd719d5347",
+      "category": "ai",
+      "source": "OpenAI News",
+      "source_id": "openai",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "published": "2026-12-01",
+      "published_at": "2026-12-01T16:30:00Z",
+      "date_kind": "publisher publication date",
+      "first_seen": "2026-12-02T02:34:13Z",
+      "summary": "",
+      "why": "",
+      "technical": "",
+      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+      "kind": "feed",
+      "tags": [
+        "ai"
+      ],
+      "editorial_status": "Publisher feed · not independently verified"
+    },
+    {
+      "id": "feed-4429878c784dc5cc2c",
+      "category": "ai",
+      "source": "Hugging Face",
+      "source_id": "hf",
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "published": "2026-12-01",
+      "published_at": "2026-12-01T15:56:55Z",
+      "date_kind": "publisher publication date",
+      "first_seen": "2026-12-02T02:34:13Z",
+      "summary": "",
+      "why": "",
+      "technical": "",
+      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+      "kind": "feed",
+      "tags": [
+        "ai"
+      ],
+      "editorial_status": "Publisher feed · not independently verified"
+    },
+    {
+      "id": "feed-167cc122864d48b1c7",
+      "category": "ai",
+      "source": "Hugging Face",
+      "source_id": "hf",
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "published": "2026-12-01",
+      "published_at": "2026-12-01T15:50:26Z",
+      "date_kind": "publisher publication date",
+      "first_seen": "2026-12-02T02:34:13Z",
+      "summary": "",
+      "why": "",
+      "technical": "",
+      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+      "kind": "feed",
+      "tags": [
+        "ai"
+      ],
+      "editorial_status": "Publisher feed · not independently verified"
+    },
+    {
+      "id": "feed-ced38aab47980a9fdb",
+      "category": "finance",
+      "source": "European Central Bank",
+      "source_id": "ecb",
+      "title": "Piero Cipollone: Interview with The Banker",
+      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
+      "published": "2026-12-01",
+      "published_at": "2026-12-01T08:00:00Z",
+      "date_kind": "publisher publication date",
+      "first_seen": "2026-12-02T02:34:13Z",
+      "summary": "",
+      "why": "",
+      "technical": "",
+      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+      "kind": "feed",
+      "tags": [
+        "finance"
+      ],
+      "editorial_status": "Publisher feed · not independently verified"
     },
     {
       "id": "feed-10d2162787d225ebcd",
@@ -5162,132 +5288,6 @@
         "ai"
       ],
       "editorial_status": "Publisher feed · not independently verified"
-    },
-    {
-      "id": "feed-d6f8534e0e4ef3d0e1",
-      "category": "finance",
-      "source": "European Central Bank",
-      "source_id": "ecb",
-      "title": "Piero Cipollone: Shaping the future of money",
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261105~6495a0df6f.en.html",
-      "published": "2026-11-05",
-      "published_at": "2026-11-05T07:30:00Z",
-      "date_kind": "publisher publication date",
-      "first_seen": "2026-11-05T19:58:02Z",
-      "summary": "",
-      "why": "",
-      "technical": "",
-      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-      "kind": "feed",
-      "tags": [
-        "finance"
-      ],
-      "editorial_status": "Publisher feed · not independently verified"
-    },
-    {
-      "id": "feed-8f73d19c713edd8561",
-      "category": "engineering",
-      "source": "NASA",
-      "source_id": "nasa",
-      "title": "APOD: 2026 November 5 – Enceladus in Silhouette",
-      "url": "https://science.nasa.gov/image-article/apod-2026-november-5-enceladus-in-silhouette",
-      "published": "2026-11-05",
-      "published_at": "2026-11-05T05:05:00Z",
-      "date_kind": "publisher publication date",
-      "first_seen": "2026-11-05T06:48:29Z",
-      "summary": "",
-      "why": "",
-      "technical": "",
-      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-      "kind": "feed",
-      "tags": [
-        "engineering"
-      ],
-      "editorial_status": "Publisher feed · not independently verified"
-    },
-    {
-      "id": "feed-87631feae5b67cf18c",
-      "category": "engineering",
-      "source": "MIT News",
-      "source_id": "mit",
-      "title": "Clearing up a robot’s fuzzy memory",
-      "url": "https://news.mit.edu/2026/clearing-up-robot-fuzzy-memory-1105",
-      "published": "2026-11-05",
-      "published_at": "2026-11-05T05:00:00Z",
-      "date_kind": "publisher publication date",
-      "first_seen": "2026-11-05T06:48:29Z",
-      "summary": "",
-      "why": "",
-      "technical": "",
-      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-      "kind": "feed",
-      "tags": [
-        "engineering"
-      ],
-      "editorial_status": "Publisher feed · not independently verified"
-    },
-    {
-      "id": "feed-25fa4dd18ec78a48a9",
-      "category": "ai",
-      "source": "OpenAI News",
-      "source_id": "openai",
-      "title": "Setting a new standard for responsible AI infrastructure",
-      "url": "https://openai.com/index/setting-new-standard-responsible-ai-infrastructure",
-      "published": "2026-11-05",
-      "published_at": "2026-11-05T02:00:00Z",
-      "date_kind": "publisher publication date",
-      "first_seen": "2026-11-05T19:58:02Z",
-      "summary": "",
-      "why": "",
-      "technical": "",
-      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-      "kind": "feed",
-      "tags": [
-        "ai"
-      ],
-      "editorial_status": "Publisher feed · not independently verified"
-    },
-    {
-      "id": "feed-e16e941453c8c7a414",
-      "category": "engineering",
-      "source": "NASA",
-      "source_id": "nasa",
-      "title": "NASA Announces X-70 Experimental Aircraft to Advance Flight Research",
-      "url": "https://www.nasa.gov/news-release/nasa-announces-x-70-experimental-aircraft-to-advance-flight-research",
-      "published": "2026-11-05",
-      "published_at": "2026-11-05T01:43:21Z",
-      "date_kind": "publisher publication date",
-      "first_seen": "2026-11-05T06:48:29Z",
-      "summary": "",
-      "why": "",
-      "technical": "",
-      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-      "kind": "feed",
-      "tags": [
-        "engineering"
-      ],
-      "editorial_status": "Publisher feed · not independently verified"
-    },
-    {
-      "id": "feed-2d1d326185a62641be",
-      "category": "ai",
-      "source": "OpenAI News",
-      "source_id": "openai",
-      "title": "Flipsnack grows product signups with conversion optimization",
-      "url": "https://openai.com/ads/customers/flipsnack",
-      "published": "2026-11-05",
-      "published_at": "2026-11-05T00:45:15Z",
-      "date_kind": "publisher publication date",
-      "first_seen": "2026-11-06T06:49:17Z",
-      "summary": "",
-      "why": "",
-      "technical": "",
-      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-      "kind": "feed",
-      "tags": [
-        "ai"
-      ],
-      "editorial_status": "Publisher feed · not independently verified"
     }
   ],
   "lessons": [
@@ -5952,57 +5952,58 @@
     }
   ],
   "update": {
-    "last_attempt": "2026-12-01T02:07:12Z",
-    "last_success": "2026-12-01T02:07:12Z",
-    "success_count": 7,
-    "failure_count": 1,
+    "last_attempt": "2026-12-02T02:34:13Z",
+    "last_success": "2026-12-02T02:34:13Z",
+    "success_count": 6,
+    "failure_count": 2,
     "feeds": [
       {
         "id": "openai",
-        "attempted": "2026-12-01T02:07:12Z",
+        "attempted": "2026-12-02T02:34:13Z",
         "ok": true,
         "items": 12
       },
       {
         "id": "google",
-        "attempted": "2026-12-01T02:07:12Z",
+        "attempted": "2026-12-02T02:34:13Z",
         "ok": true,
         "items": 12
       },
       {
         "id": "hf",
-        "attempted": "2026-12-01T02:07:12Z",
+        "attempted": "2026-12-02T02:34:13Z",
         "ok": true,
         "items": 8
       },
       {
         "id": "nasa",
-        "attempted": "2026-12-01T02:07:12Z",
-        "ok": true,
-        "items": 7
+        "attempted": "2026-12-02T02:34:13Z",
+        "ok": false,
+        "items": 0,
+        "error": "HTTP 429; source may restrict automated access"
       },
       {
         "id": "esa",
-        "attempted": "2026-12-01T02:07:12Z",
+        "attempted": "2026-12-02T02:34:13Z",
         "ok": false,
         "items": 0,
         "error": "HTTP 404; source may restrict automated access"
       },
       {
         "id": "mit",
-        "attempted": "2026-12-01T02:07:12Z",
+        "attempted": "2026-12-02T02:34:13Z",
         "ok": true,
         "items": 10
       },
       {
         "id": "ecb",
-        "attempted": "2026-12-01T02:07:12Z",
+        "attempted": "2026-12-02T02:34:13Z",
         "ok": true,
         "items": 12
       },
       {
         "id": "bis",
-        "attempted": "2026-12-01T02:07:12Z",
+        "attempted": "2026-12-02T02:34:13Z",
         "ok": true,
         "items": 3
       }
@@ -6011,23 +6012,23 @@
       {
         "id": "chat-release",
         "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-        "attempted": "2026-12-01T02:07:12Z",
+        "attempted": "2026-12-02T02:34:13Z",
         "ok": true,
-        "changed": false,
+        "changed": true,
         "baseline": false,
-        "checked_at": "2026-12-01T02:07:12Z",
-        "digest": "8a1a113d73a505ac175d32308a69f9fbf83ff5c1f39ed16dd51ce39f7aa3fc57",
-        "text_sample": "ChatGPT release notes | OpenAI Help Center ChatGPT release notes Review the latest updates and release notes for ChatGPT. Updated: 7 days ago November 23, 2026 GPT-6.2, now in the ",
-        "changed_at": "2026-11-25T08:36:51Z"
+        "checked_at": "2026-12-02T02:34:13Z",
+        "digest": "9b5a047bd9b3fad65473d86978833c7798d0c492e947acf420ccdd2cd56ca059",
+        "text_sample": "ChatGPT release notes | OpenAI Help Center ChatGPT release notes Review the latest updates and release notes for ChatGPT. Updated: 3 hours ago December 1, 2026 Find movies and show",
+        "changed_at": "2026-12-02T02:34:13Z"
       },
       {
         "id": "plugins",
         "url": "https://help.openai.com/en/articles/20001256-plugins-in-chatgpt",
-        "attempted": "2026-12-01T02:07:12Z",
+        "attempted": "2026-12-02T02:34:13Z",
         "ok": true,
         "changed": false,
         "baseline": false,
-        "checked_at": "2026-12-01T02:07:12Z",
+        "checked_at": "2026-12-02T02:34:13Z",
         "digest": "23c0f2fdbdec8f1c4232ac3079c66eb2a33bd4c14d1e1f38f80fb299711d8061",
         "text_sample": "Plugins in ChatGPT | OpenAI Help Center Plugins in ChatGPT Learn how plugins work in ChatGPT Chat, Work, and Codex, how to install them, and how connected apps and workspace settin",
         "changed_at": "2026-11-21T19:17:34Z"
@@ -6035,31 +6036,31 @@
       {
         "id": "model-guide",
         "url": "https://developers.openai.com/api/docs/guides/latest-model",
-        "attempted": "2026-12-01T02:07:12Z",
+        "attempted": "2026-12-02T02:34:13Z",
         "ok": true,
         "changed": true,
         "baseline": false,
-        "checked_at": "2026-12-01T02:07:12Z",
-        "digest": "366e5bd4ce63ac28dcae45498ce318731ce76be47a1938cec1c21f879dd16b1f",
+        "checked_at": "2026-12-02T02:34:13Z",
+        "digest": "38a5c47128ed73b26f7b731b82442dc4dbf561050a4f83cb9434dd17cc91cb99",
         "text_sample": "Using GPT-6.2 | OpenAI API For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending .md to the page URL. Search the ",
-        "changed_at": "2026-12-01T02:07:12Z"
+        "changed_at": "2026-12-02T02:34:13Z"
       },
       {
         "id": "agents-doc",
         "url": "https://developers.openai.com/api/docs/guides/agents",
-        "attempted": "2026-12-01T02:07:12Z",
+        "attempted": "2026-12-02T02:34:13Z",
         "ok": true,
         "changed": true,
         "baseline": false,
-        "checked_at": "2026-12-01T02:07:12Z",
-        "digest": "8fb825263e485cfdbd7469f0ea0db39730e08b3327b740edcf5b8b99408bae9c",
+        "checked_at": "2026-12-02T02:34:13Z",
+        "digest": "95028a8b1e2a12d6502cee913d3f6d616bd3002731b6b20e9548a8320cff6153",
         "text_sample": "Agents | OpenAI API For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending .md to the page URL. Search the API doc",
-        "changed_at": "2026-12-01T02:07:12Z"
+        "changed_at": "2026-12-02T02:34:13Z"
       },
       {
         "id": "model-spec",
         "url": "https://model-spec.openai.com/",
-        "attempted": "2026-12-01T02:07:12Z",
+        "attempted": "2026-12-02T02:34:13Z",
         "ok": false,
         "changed": false,
         "baseline": false,
@@ -6068,13 +6069,14 @@
       {
         "id": "all-releases",
         "url": "https://openai.com/products/release-notes/",
-        "attempted": "2026-12-01T02:07:12Z",
+        "attempted": "2026-12-02T02:34:13Z",
         "ok": true,
-        "changed": false,
+        "changed": true,
         "baseline": false,
-        "checked_at": "2026-12-01T02:07:12Z",
-        "digest": "79ccc86c3d30ae053d4ac3bb9446afd22571efa446d8ce7f84120c632a8e1fa7",
-        "text_sample": "Release Notes | OpenAI | OpenAI OpenAI Release notes Copy RSS feed URL All ChatGPT Codex API Filter Sort Nov 17, 2026 API Beta Share Discounted background completion windows in the"
+        "checked_at": "2026-12-02T02:34:13Z",
+        "digest": "7c9d0f51f16850d6439fca79e2f3482c79b74457963f32f3010b3d5b54ab411a",
+        "text_sample": "Release Notes | OpenAI OpenAI Release notes Copy RSS feed URL All ChatGPT Codex API Filter Sort Nov 17, 2026 API Beta Share Discounted background completion windows in the Response",
+        "changed_at": "2026-12-02T02:34:13Z"
       }
     ],
     "summary_mode": "off",
