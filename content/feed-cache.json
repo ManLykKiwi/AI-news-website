@@ -1,5 +1,152 @@
 [
   {
+    "id": "feed-b7148c0a56c0235e69",
+    "category": "engineering",
+    "source": "NASA",
+    "source_id": "nasa",
+    "title": "Artemis III Crew Inspects Orion",
+    "url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion",
+    "published": "2026-12-04",
+    "published_at": "2026-12-04T17:19:39Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-04T20:52:01Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "engineering"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-7dd96501f27b5a89d4",
+    "category": "ai",
+    "source": "OpenAI News",
+    "source_id": "openai",
+    "title": "Expanding AI access for California’s public servants",
+    "url": "https://openai.com/index/expanding-ai-access-california-government",
+    "published": "2026-12-04",
+    "published_at": "2026-12-04T16:00:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-04T20:52:01Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "ai"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-4d233fcb8e8623e42c",
+    "category": "ai",
+    "source": "Hugging Face",
+    "source_id": "hf",
+    "title": "Ash: a leading Physical AI model built for the edge",
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+    "published": "2026-12-04",
+    "published_at": "2026-12-04T15:30:06Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-04T20:52:01Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "ai"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-19c03abc2b91a942fc",
+    "category": "engineering",
+    "source": "NASA",
+    "source_id": "nasa",
+    "title": "NASA, Italy to Provide Update on Moon Base Plans",
+    "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans",
+    "published": "2026-12-04",
+    "published_at": "2026-12-04T15:22:27Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-04T20:52:01Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "engineering"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-a0710df519979b09ad",
+    "category": "engineering",
+    "source": "NASA",
+    "source_id": "nasa",
+    "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
+    "url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions",
+    "published": "2026-12-04",
+    "published_at": "2026-12-04T15:01:22Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-04T20:52:01Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "engineering"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-a6ea598a526f28dc24",
+    "category": "finance",
+    "source": "European Central Bank",
+    "source_id": "ecb",
+    "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
+    "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
+    "published": "2026-12-04",
+    "published_at": "2026-12-04T13:00:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-04T20:52:01Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "finance"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-0483f1ea5f67477620",
+    "category": "finance",
+    "source": "European Central Bank",
+    "source_id": "ecb",
+    "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
+    "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+    "published": "2026-12-04",
+    "published_at": "2026-12-04T08:15:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-04T20:52:01Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "finance"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
     "id": "feed-727734fc3b0020e4a7",
     "category": "engineering",
     "source": "NASA",
@@ -4889,153 +5036,6 @@
     "kind": "feed",
     "tags": [
       "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-0f0020abcf733229d2",
-    "category": "ai",
-    "source": "OpenAI News",
-    "source_id": "openai",
-    "title": "Helping caregivers use AI in everyday life",
-    "url": "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life",
-    "published": "2026-11-10",
-    "published_at": "2026-11-10T12:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-10T19:44:37Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-991ad48e8559b2fefa",
-    "category": "ai",
-    "source": "OpenAI News",
-    "source_id": "openai",
-    "title": "Introducing Businesses in ChatGPT",
-    "url": "https://openai.com/index/introducing-businesses-chatgpt",
-    "published": "2026-11-10",
-    "published_at": "2026-11-10T10:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-10T19:44:37Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-69d4d9d74efa01629a",
-    "category": "ai",
-    "source": "OpenAI News",
-    "source_id": "openai",
-    "title": "Closing the AI guidance gap in education",
-    "url": "https://openai.com/index/closing-ai-guidance-gap-education",
-    "published": "2026-11-10",
-    "published_at": "2026-11-10T09:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-10T19:44:37Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-9092d5eb66f2954740",
-    "category": "ai",
-    "source": "OpenAI News",
-    "source_id": "openai",
-    "title": "Singapore Airlines elevates travel & work with OpenAI technology",
-    "url": "https://openai.com/index/singapore-airlines-travel-work",
-    "published": "2026-11-10",
-    "published_at": "2026-11-10T08:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-11T19:36:55Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-f3fc54cd1d78c100d6",
-    "category": "ai",
-    "source": "OpenAI News",
-    "source_id": "openai",
-    "title": "Work at the Frontier: AI’s effect on freelance work",
-    "url": "https://openai.com/index/ai-effect-on-freelance-work",
-    "published": "2026-11-10",
-    "published_at": "2026-11-10T07:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-10T19:44:37Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-6077b114a81316c8b1",
-    "category": "engineering",
-    "source": "NASA",
-    "source_id": "nasa",
-    "title": "APOD: 2026 November 10 – Saturn Behind the Moon",
-    "url": "https://science.nasa.gov/image-article/apod-2026-november-10-saturn-behind-the-moon",
-    "published": "2026-11-10",
-    "published_at": "2026-11-10T05:05:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-10T07:20:24Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "engineering"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-fc400f5c232b380e47",
-    "category": "engineering",
-    "source": "NASA",
-    "source_id": "nasa",
-    "title": "Curiosity Blog, Sols 5056-5062: Charging Back Up!",
-    "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5056-5062-charging-back-up",
-    "published": "2026-11-10",
-    "published_at": "2026-11-10T01:07:45Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-10T07:20:24Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "engineering"
     ],
     "editorial_status": "Publisher feed · not independently verified"
   }
