@@ -1,5 +1,26 @@
 [
   {
+    "id": "feed-fd13117ea83fea8026",
+    "category": "engineering",
+    "source": "NASA",
+    "source_id": "nasa",
+    "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
+    "url": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2",
+    "published": "2026-12-05",
+    "published_at": "2026-12-05T05:05:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-05T07:48:21Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "engineering"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
     "id": "feed-b7148c0a56c0235e69",
     "category": "engineering",
     "source": "NASA",
@@ -178,6 +199,27 @@
     "published_at": "2026-12-04T00:00:00Z",
     "date_kind": "publisher publication date",
     "first_seen": "2026-12-04T07:56:51Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "ai"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-d5586bff1aad9fb6a4",
+    "category": "ai",
+    "source": "OpenAI News",
+    "source_id": "openai",
+    "title": "Sierra completes 3 months of work in 2 days with Codex",
+    "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+    "published": "2026-12-04",
+    "published_at": "2026-12-04T00:00:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-05T07:48:21Z",
     "summary": "",
     "why": "",
     "technical": "",
@@ -4985,48 +5027,6 @@
     "url": "https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration",
     "published": "2026-11-10",
     "published_at": "2026-11-10T14:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-10T19:44:37Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-461728c10cfa467f40",
-    "category": "finance",
-    "source": "European Central Bank",
-    "source_id": "ecb",
-    "title": "Piero Cipollone: Cash and the digital euro: two sides of the same coin",
-    "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261110~9422461bad.en.html",
-    "published": "2026-11-10",
-    "published_at": "2026-11-10T14:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-10T19:44:37Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "finance"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-c979be8e72cc92b8a0",
-    "category": "ai",
-    "source": "Google AI",
-    "source_id": "google",
-    "title": "Google Cloud launches Gemini for healthcare.",
-    "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare",
-    "published": "2026-11-10",
-    "published_at": "2026-11-10T13:00:00Z",
     "date_kind": "publisher publication date",
     "first_seen": "2026-11-10T19:44:37Z",
     "summary": "",
