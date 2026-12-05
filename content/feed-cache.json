@@ -1,5 +1,26 @@
 [
   {
+    "id": "feed-4f74d0be62886077cb",
+    "category": "ai",
+    "source": "OpenAI News",
+    "source_id": "openai",
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "published": "2026-12-05",
+    "published_at": "2026-12-05T09:00:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-05T20:30:39Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "ai"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
     "id": "feed-fd13117ea83fea8026",
     "category": "engineering",
     "source": "NASA",
@@ -5015,27 +5036,6 @@
     "kind": "feed",
     "tags": [
       "engineering"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-e192e4f92a704298f9",
-    "category": "ai",
-    "source": "Google AI",
-    "source_id": "google",
-    "title": "We’re bringing Adobe’s creative and productivity tools closer to your everyday Google apps.",
-    "url": "https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration",
-    "published": "2026-11-10",
-    "published_at": "2026-11-10T14:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-10T19:44:37Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
     ],
     "editorial_status": "Publisher feed · not independently verified"
   }
