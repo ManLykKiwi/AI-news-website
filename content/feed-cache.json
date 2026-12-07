@@ -1,5 +1,26 @@
 [
   {
+    "id": "feed-9c76933c89de94b3d3",
+    "category": "engineering",
+    "source": "NASA",
+    "source_id": "nasa",
+    "title": "APOD: 2026 December 7 – Deep Andromeda",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda",
+    "published": "2026-12-07",
+    "published_at": "2026-12-07T05:05:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-07T08:15:46Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "engineering"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
     "id": "feed-c53d85d8bb09bcc985",
     "category": "engineering",
     "source": "NASA",
@@ -5015,27 +5036,6 @@
     "kind": "feed",
     "tags": [
       "engineering"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-e3471b85e9068b8b99",
-    "category": "finance",
-    "source": "European Central Bank",
-    "source_id": "ecb",
-    "title": "Philip R. Lane: The science and practice of monetary policy communication: the ECB experience",
-    "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261110_1~9725b7aa07.en.html",
-    "published": "2026-11-10",
-    "published_at": "2026-11-10T16:45:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-10T19:44:37Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "finance"
     ],
     "editorial_status": "Publisher feed · not independently verified"
   }
