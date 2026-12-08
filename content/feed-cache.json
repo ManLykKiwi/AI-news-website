@@ -1,5 +1,26 @@
 [
   {
+    "id": "feed-cc0676b033594f75df",
+    "category": "ai",
+    "source": "Google AI",
+    "source_id": "google",
+    "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
+    "published": "2026-12-07",
+    "published_at": "2026-12-07T18:00:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-08T02:01:33Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "ai"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
     "id": "feed-9c76933c89de94b3d3",
     "category": "engineering",
     "source": "NASA",
@@ -17,6 +38,27 @@
     "kind": "feed",
     "tags": [
       "engineering"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-d46886757902f8d678",
+    "category": "ai",
+    "source": "Hugging Face",
+    "source_id": "hf",
+    "title": "Harness Adapters for All, Now!",
+    "url": "https://huggingface.co/blog/harness-adapters-for-all",
+    "published": "2026-12-07",
+    "published_at": "2026-12-07T00:00:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-08T02:01:33Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "ai"
     ],
     "editorial_status": "Publisher feed · not independently verified"
   },
@@ -4985,48 +5027,6 @@
     "url": "https://www.nasa.gov/news-release/nasa-invites-media-public-to-join-voyager-1-one-light-day-activities",
     "published": "2026-11-10",
     "published_at": "2026-11-10T19:22:45Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-10T19:44:37Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "engineering"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-fafff4292c09fd9370",
-    "category": "ai",
-    "source": "Google AI",
-    "source_id": "google",
-    "title": "Gemini Intelligence: New features, on more devices",
-    "url": "https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices",
-    "published": "2026-11-10",
-    "published_at": "2026-11-10T19:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-10T19:44:37Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-6103d40234ae10198e",
-    "category": "engineering",
-    "source": "NASA",
-    "source_id": "nasa",
-    "title": "NASA to Welcome Expedition 74 Astronauts Home at Space Center Houston",
-    "url": "https://www.nasa.gov/news-release/nasa-to-welcome-expedition-74-astronauts-home-at-space-center-houston",
-    "published": "2026-11-10",
-    "published_at": "2026-11-10T18:06:33Z",
     "date_kind": "publisher publication date",
     "first_seen": "2026-11-10T19:44:37Z",
     "summary": "",

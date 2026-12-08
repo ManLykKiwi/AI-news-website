@@ -2,7 +2,7 @@
   "site": {
     "name": "Kirish’s Brief",
     "tagline": "A little clearer. A little further.",
-    "edition_date": "2026-12-07",
+    "edition_date": "2026-12-08",
     "editorial_checked": "2026-10-12"
   },
   "stories": [
@@ -250,6 +250,27 @@
       "featured": false
     },
     {
+      "id": "feed-cc0676b033594f75df",
+      "category": "ai",
+      "source": "Google AI",
+      "source_id": "google",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
+      "published": "2026-12-07",
+      "published_at": "2026-12-07T18:00:00Z",
+      "date_kind": "publisher publication date",
+      "first_seen": "2026-12-08T02:01:33Z",
+      "summary": "",
+      "why": "",
+      "technical": "",
+      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+      "kind": "feed",
+      "tags": [
+        "ai"
+      ],
+      "editorial_status": "Publisher feed · not independently verified"
+    },
+    {
       "id": "feed-9c76933c89de94b3d3",
       "category": "engineering",
       "source": "NASA",
@@ -267,6 +288,27 @@
       "kind": "feed",
       "tags": [
         "engineering"
+      ],
+      "editorial_status": "Publisher feed · not independently verified"
+    },
+    {
+      "id": "feed-d46886757902f8d678",
+      "category": "ai",
+      "source": "Hugging Face",
+      "source_id": "hf",
+      "title": "Harness Adapters for All, Now!",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "published": "2026-12-07",
+      "published_at": "2026-12-07T00:00:00Z",
+      "date_kind": "publisher publication date",
+      "first_seen": "2026-12-08T02:01:33Z",
+      "summary": "",
+      "why": "",
+      "technical": "",
+      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+      "kind": "feed",
+      "tags": [
+        "ai"
       ],
       "editorial_status": "Publisher feed · not independently verified"
     },
@@ -5246,48 +5288,6 @@
         "engineering"
       ],
       "editorial_status": "Publisher feed · not independently verified"
-    },
-    {
-      "id": "feed-fafff4292c09fd9370",
-      "category": "ai",
-      "source": "Google AI",
-      "source_id": "google",
-      "title": "Gemini Intelligence: New features, on more devices",
-      "url": "https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices",
-      "published": "2026-11-10",
-      "published_at": "2026-11-10T19:00:00Z",
-      "date_kind": "publisher publication date",
-      "first_seen": "2026-11-10T19:44:37Z",
-      "summary": "",
-      "why": "",
-      "technical": "",
-      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-      "kind": "feed",
-      "tags": [
-        "ai"
-      ],
-      "editorial_status": "Publisher feed · not independently verified"
-    },
-    {
-      "id": "feed-6103d40234ae10198e",
-      "category": "engineering",
-      "source": "NASA",
-      "source_id": "nasa",
-      "title": "NASA to Welcome Expedition 74 Astronauts Home at Space Center Houston",
-      "url": "https://www.nasa.gov/news-release/nasa-to-welcome-expedition-74-astronauts-home-at-space-center-houston",
-      "published": "2026-11-10",
-      "published_at": "2026-11-10T18:06:33Z",
-      "date_kind": "publisher publication date",
-      "first_seen": "2026-11-10T19:44:37Z",
-      "summary": "",
-      "why": "",
-      "technical": "",
-      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-      "kind": "feed",
-      "tags": [
-        "engineering"
-      ],
-      "editorial_status": "Publisher feed · not independently verified"
     }
   ],
   "lessons": [
@@ -5952,57 +5952,58 @@
     }
   ],
   "update": {
-    "last_attempt": "2026-12-07T08:15:46Z",
-    "last_success": "2026-12-07T08:15:46Z",
-    "success_count": 7,
-    "failure_count": 1,
+    "last_attempt": "2026-12-08T02:01:33Z",
+    "last_success": "2026-12-08T02:01:33Z",
+    "success_count": 6,
+    "failure_count": 2,
     "feeds": [
       {
         "id": "openai",
-        "attempted": "2026-12-07T08:15:46Z",
+        "attempted": "2026-12-08T02:01:33Z",
         "ok": true,
         "items": 12
       },
       {
         "id": "google",
-        "attempted": "2026-12-07T08:15:46Z",
+        "attempted": "2026-12-08T02:01:33Z",
         "ok": true,
         "items": 12
       },
       {
         "id": "hf",
-        "attempted": "2026-12-07T08:15:46Z",
+        "attempted": "2026-12-08T02:01:33Z",
         "ok": true,
         "items": 8
       },
       {
         "id": "nasa",
-        "attempted": "2026-12-07T08:15:46Z",
-        "ok": true,
-        "items": 7
+        "attempted": "2026-12-08T02:01:33Z",
+        "ok": false,
+        "items": 0,
+        "error": "Unsafe or oversized XML source"
       },
       {
         "id": "esa",
-        "attempted": "2026-12-07T08:15:46Z",
+        "attempted": "2026-12-08T02:01:33Z",
         "ok": false,
         "items": 0,
         "error": "HTTP 404; source may restrict automated access"
       },
       {
         "id": "mit",
-        "attempted": "2026-12-07T08:15:46Z",
+        "attempted": "2026-12-08T02:01:33Z",
         "ok": true,
         "items": 10
       },
       {
         "id": "ecb",
-        "attempted": "2026-12-07T08:15:46Z",
+        "attempted": "2026-12-08T02:01:33Z",
         "ok": true,
         "items": 12
       },
       {
         "id": "bis",
-        "attempted": "2026-12-07T08:15:46Z",
+        "attempted": "2026-12-08T02:01:33Z",
         "ok": true,
         "items": 4
       }
@@ -6011,23 +6012,23 @@
       {
         "id": "chat-release",
         "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-        "attempted": "2026-12-07T08:15:46Z",
+        "attempted": "2026-12-08T02:01:33Z",
         "ok": true,
-        "changed": false,
+        "changed": true,
         "baseline": false,
-        "checked_at": "2026-12-07T08:15:46Z",
-        "digest": "eb97a14dd67c5a99c0af966dcdf65ed9120152604a7c98fdc2a0cab6fd975f9d",
-        "text_sample": "ChatGPT release notes | OpenAI Help Center ChatGPT release notes Review the latest updates and release notes for ChatGPT. Updated: 2 days ago December 4, 2026 Composer predictions ",
-        "changed_at": "2026-12-06T20:32:57Z"
+        "checked_at": "2026-12-08T02:01:33Z",
+        "digest": "a4a2f42e6d6f2a9b28b131e08c4cf737c69f63201b51da17b0fad2a5f703d204",
+        "text_sample": "ChatGPT release notes | OpenAI Help Center ChatGPT release notes Review the latest updates and release notes for ChatGPT. Updated: 3 hours ago December 4, 2026 Composer predictions",
+        "changed_at": "2026-12-08T02:01:33Z"
       },
       {
         "id": "plugins",
         "url": "https://help.openai.com/en/articles/20001256-plugins-in-chatgpt",
-        "attempted": "2026-12-07T08:15:46Z",
+        "attempted": "2026-12-08T02:01:33Z",
         "ok": true,
         "changed": false,
         "baseline": false,
-        "checked_at": "2026-12-07T08:15:46Z",
+        "checked_at": "2026-12-08T02:01:33Z",
         "digest": "46174c18fb00840d13e9319d749a44436c89bd2024201efb888a195615d6d625",
         "text_sample": "Plugins in ChatGPT | OpenAI Help Center Plugins in ChatGPT Learn how plugins work in ChatGPT Chat, Work, and Codex, how to install them, and how connected apps and workspace settin",
         "changed_at": "2026-12-06T20:32:57Z"
@@ -6035,11 +6036,11 @@
       {
         "id": "model-guide",
         "url": "https://developers.openai.com/api/docs/guides/latest-model",
-        "attempted": "2026-12-07T08:15:46Z",
+        "attempted": "2026-12-08T02:01:33Z",
         "ok": true,
         "changed": false,
         "baseline": false,
-        "checked_at": "2026-12-07T08:15:46Z",
+        "checked_at": "2026-12-08T02:01:33Z",
         "digest": "6e35d269e4641e92060414fc83824252745d1ba7002390c86ec8d694b6ee1d42",
         "text_sample": "Using GPT-6.2 | OpenAI API For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending .md to the page URL. Search the ",
         "changed_at": "2026-12-05T07:48:21Z"
@@ -6047,11 +6048,11 @@
       {
         "id": "agents-doc",
         "url": "https://developers.openai.com/api/docs/guides/agents",
-        "attempted": "2026-12-07T08:15:46Z",
+        "attempted": "2026-12-08T02:01:33Z",
         "ok": true,
         "changed": false,
         "baseline": false,
-        "checked_at": "2026-12-07T08:15:46Z",
+        "checked_at": "2026-12-08T02:01:33Z",
         "digest": "8897d3adc7cf2a7d4162fbbb9f97ea812940f31011fc4062caa37201a404e0b4",
         "text_sample": "Agents | OpenAI API For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending .md to the page URL. Search the API doc",
         "changed_at": "2026-12-05T07:48:21Z"
@@ -6059,7 +6060,7 @@
       {
         "id": "model-spec",
         "url": "https://model-spec.openai.com/",
-        "attempted": "2026-12-07T08:15:46Z",
+        "attempted": "2026-12-08T02:01:33Z",
         "ok": false,
         "changed": false,
         "baseline": false,
@@ -6068,14 +6069,14 @@
       {
         "id": "all-releases",
         "url": "https://openai.com/products/release-notes/",
-        "attempted": "2026-12-07T08:15:46Z",
+        "attempted": "2026-12-08T02:01:33Z",
         "ok": true,
-        "changed": false,
+        "changed": true,
         "baseline": false,
-        "checked_at": "2026-12-07T08:15:46Z",
-        "digest": "7c9d0f51f16850d6439fca79e2f3482c79b74457963f32f3010b3d5b54ab411a",
-        "text_sample": "Release Notes | OpenAI OpenAI Release notes Copy RSS feed URL All ChatGPT Codex API Filter Sort Nov 17, 2026 API Beta Share Discounted background completion windows in the Response",
-        "changed_at": "2026-12-02T02:34:13Z"
+        "checked_at": "2026-12-08T02:01:33Z",
+        "digest": "80f950a0ff5e5116b25e634e940e35f22e2c7e86537526ab4ff6ea9fa13cb337",
+        "text_sample": "Release Notes | OpenAI OpenAI Release notes Copy RSS feed URL All ChatGPT Codex API Filter Sort Dec 4, 2026 API GA Share Organization profile and settings through the Admin API Use",
+        "changed_at": "2026-12-08T02:01:33Z"
       }
     ],
     "summary_mode": "off",
