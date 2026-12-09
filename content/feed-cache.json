@@ -1,5 +1,215 @@
 [
   {
+    "id": "feed-5965e403f868c8555a",
+    "category": "engineering",
+    "source": "NASA",
+    "source_id": "nasa",
+    "title": "APOD: 2026 December 9 – Gaia Discovers Thousands of Potential Exoplanets",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets",
+    "published": "2026-12-09",
+    "published_at": "2026-12-09T05:05:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-09T11:25:06Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "engineering"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-666323cba61f113a08",
+    "category": "engineering",
+    "source": "MIT News",
+    "source_id": "mit",
+    "title": "Designing deep-learning models that require less memory and power when deployed",
+    "url": "https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209",
+    "published": "2026-12-09",
+    "published_at": "2026-12-09T05:00:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-09T11:25:06Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "engineering"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-9f57637b6721b7479a",
+    "category": "engineering",
+    "source": "MIT News",
+    "source_id": "mit",
+    "title": "Bridging mining innovation and operations",
+    "url": "https://news.mit.edu/2026/bridging-mining-innovation-and-operations-1208",
+    "published": "2026-12-08",
+    "published_at": "2026-12-08T22:10:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-09T11:25:06Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "engineering"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-b7d8e3ee9daa276f51",
+    "category": "engineering",
+    "source": "NASA",
+    "source_id": "nasa",
+    "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
+    "url": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat",
+    "published": "2026-12-08",
+    "published_at": "2026-12-08T22:09:10Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-09T11:25:06Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "engineering"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-ef2f12e31fbdb8c210",
+    "category": "engineering",
+    "source": "NASA",
+    "source_id": "nasa",
+    "title": "NASA Selects First Vendors for Space Weather Constellation",
+    "url": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation",
+    "published": "2026-12-08",
+    "published_at": "2026-12-08T21:00:31Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-09T11:25:06Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "engineering"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-4816f202c85eefc039",
+    "category": "ai",
+    "source": "Hugging Face",
+    "source_id": "hf",
+    "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+    "url": "https://huggingface.co/blog/allenai/specter3",
+    "published": "2026-12-08",
+    "published_at": "2026-12-08T20:06:21Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-09T11:25:06Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "ai"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-91be3fcdaf7f5cbd98",
+    "category": "engineering",
+    "source": "NASA",
+    "source_id": "nasa",
+    "title": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
+    "url": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge",
+    "published": "2026-12-08",
+    "published_at": "2026-12-08T18:00:51Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-09T11:25:06Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "engineering"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-ed1489c8631c87b39c",
+    "category": "ai",
+    "source": "OpenAI News",
+    "source_id": "openai",
+    "title": "Scaling a coordinated response to critical vulnerabilities",
+    "url": "https://openai.com/index/vulnerability-response-with-ai",
+    "published": "2026-12-08",
+    "published_at": "2026-12-08T18:00:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-09T11:25:06Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "ai"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-311ad396583ee6a418",
+    "category": "engineering",
+    "source": "NASA",
+    "source_id": "nasa",
+    "title": "NASA’s Perseverance Views Boulder-Strewn ‘Idubi’ Region",
+    "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-boulder-strewn-idubi-region",
+    "published": "2026-12-08",
+    "published_at": "2026-12-08T17:50:34Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-09T11:25:06Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "engineering"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-c8140b462c53b77ed6",
+    "category": "engineering",
+    "source": "NASA",
+    "source_id": "nasa",
+    "title": "Perseverance Captures Close-Up of ‘Mafotini’ Impact Breccia",
+    "url": "https://science.nasa.gov/photojournal/perseverance-captures-close-up-of-mafotini-impact-breccia",
+    "published": "2026-12-08",
+    "published_at": "2026-12-08T17:49:50Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-09T11:25:06Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "engineering"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
     "id": "feed-dd8cfd0a4d0efedb24",
     "category": "ai",
     "source": "Google AI",
@@ -31,6 +241,27 @@
     "published_at": "2026-12-08T17:00:00Z",
     "date_kind": "publisher publication date",
     "first_seen": "2026-12-08T18:29:20Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "ai"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-6e720a665ec56d087e",
+    "category": "ai",
+    "source": "OpenAI News",
+    "source_id": "openai",
+    "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+    "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+    "published": "2026-12-08",
+    "published_at": "2026-12-08T08:00:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-09T11:25:06Z",
     "summary": "",
     "why": "",
     "technical": "",
@@ -4805,237 +5036,6 @@
     "kind": "feed",
     "tags": [
       "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-4922ca6fb0dd92994c",
-    "category": "ai",
-    "source": "OpenAI News",
-    "source_id": "openai",
-    "title": "Holiday Extras is rethinking what it can build with Codex",
-    "url": "https://openai.com/business/customer-stories/holidays-extras-codex",
-    "published": "2026-11-12",
-    "published_at": "2026-11-12T09:30:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-12T19:55:23Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-9f04938368cd338eb5",
-    "category": "engineering",
-    "source": "NASA",
-    "source_id": "nasa",
-    "title": "APOD: 2026 November 12 – Moon, Venus and Spica Meet",
-    "url": "https://science.nasa.gov/image-article/apod-2026-november-12-moon-venus-and-spica-meet",
-    "published": "2026-11-12",
-    "published_at": "2026-11-12T05:05:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-12T07:12:40Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "engineering"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-65b96c238445cdedc9",
-    "category": "ai",
-    "source": "OpenAI News",
-    "source_id": "openai",
-    "title": "Gilbert + Tobin rethinks the business of law with AI",
-    "url": "https://openai.com/index/gilbert-tobin-sam-nickless",
-    "published": "2026-11-12",
-    "published_at": "2026-11-12T00:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-12T07:12:40Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-d7c1da8cb7dc41da68",
-    "category": "ai",
-    "source": "OpenAI News",
-    "source_id": "openai",
-    "title": "Supporting research on AI and children’s safety",
-    "url": "https://openai.com/index/children-first-declaration",
-    "published": "2026-11-12",
-    "published_at": "2026-11-12T00:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-12T19:55:23Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-cbda9238a3684b28e4",
-    "category": "ai",
-    "source": "Hugging Face",
-    "source_id": "hf",
-    "title": "The Definitive Fine-Tuning Guide for 3D Generation Models",
-    "url": "https://huggingface.co/blog/3d-lora-finetuning",
-    "published": "2026-11-12",
-    "published_at": "2026-11-12T00:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-12T19:55:23Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-02bfed5e7aa817ea9d",
-    "category": "ai",
-    "source": "Google AI",
-    "source_id": "google",
-    "title": "Gemini Decisions API: Fast, calibrated multimodal decisions",
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api",
-    "published": "2026-11-11",
-    "published_at": "2026-11-11T18:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-11T19:36:55Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-3d65ccc2f5cdce6978",
-    "category": "ai",
-    "source": "Google AI",
-    "source_id": "google",
-    "title": "Try Tabletop: Customizable, collaborative spaces for groups to plan, play and do more together.",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop",
-    "published": "2026-11-11",
-    "published_at": "2026-11-11T16:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-11T19:36:55Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-6a04fea506ef517273",
-    "category": "engineering",
-    "source": "MIT News",
-    "source_id": "mit",
-    "title": "Inspired by networks found in nature, engineers design stronger, more resilient “metamaterials”",
-    "url": "https://news.mit.edu/2026/engineers-design-stronger-resilient-nature-inspired-metamaterials-1111",
-    "published": "2026-11-11",
-    "published_at": "2026-11-11T16:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-11T19:36:55Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "engineering"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-e09fad6dcc25f1ba69",
-    "category": "ai",
-    "source": "Google AI",
-    "source_id": "google",
-    "title": "Experience the art and legacy of Dr. Esther Mahlangu",
-    "url": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/esther-mahlangu",
-    "published": "2026-11-11",
-    "published_at": "2026-11-11T09:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-11T19:36:55Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-ac94b61a25ade5edbf",
-    "category": "ai",
-    "source": "OpenAI News",
-    "source_id": "openai",
-    "title": "ChatGPT Plus for veterans and servicemembers",
-    "url": "https://openai.com/index/chatgpt-plus-for-veterans",
-    "published": "2026-11-11",
-    "published_at": "2026-11-11T08:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-11T19:36:55Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-f881bc45f9b01c4286",
-    "category": "engineering",
-    "source": "NASA",
-    "source_id": "nasa",
-    "title": "APOD: 2026 November 11 – NGC 4449: Small Galaxy, Big Impact",
-    "url": "https://science.nasa.gov/image-article/apod-2026-november-11-ngc-4449-small-galaxy-big-impact",
-    "published": "2026-11-11",
-    "published_at": "2026-11-11T05:05:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-11T06:24:09Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "engineering"
     ],
     "editorial_status": "Publisher feed · not independently verified"
   }
