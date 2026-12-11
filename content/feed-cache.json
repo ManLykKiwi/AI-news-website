@@ -1,5 +1,68 @@
 [
   {
+    "id": "feed-0679f14d517d317eba",
+    "category": "engineering",
+    "source": "NASA",
+    "source_id": "nasa",
+    "title": "Effects of Weathercocking",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/effects-of-weathercocking",
+    "published": "2026-12-11",
+    "published_at": "2026-12-11T14:55:04Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-11T15:08:32Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "engineering"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-3b891474f1ec041d53",
+    "category": "ai",
+    "source": "Hugging Face",
+    "source_id": "hf",
+    "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+    "url": "https://huggingface.co/blog/training-swarms-part-2",
+    "published": "2026-12-11",
+    "published_at": "2026-12-11T00:00:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-11T15:08:32Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "ai"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-5232e4b68b587092bc",
+    "category": "ai",
+    "source": "Hugging Face",
+    "source_id": "hf",
+    "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+    "url": "https://huggingface.co/blog/hf-s3ream",
+    "published": "2026-12-11",
+    "published_at": "2026-12-11T00:00:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-11T15:08:32Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "ai"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
     "id": "feed-4657ca4199ae93579e",
     "category": "engineering",
     "source": "MIT News",
@@ -4966,69 +5029,6 @@
     "published_at": "2026-11-17T08:00:00Z",
     "date_kind": "publisher publication date",
     "first_seen": "2026-11-18T07:29:56Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-5cf4301583bea7d8db",
-    "category": "engineering",
-    "source": "NASA",
-    "source_id": "nasa",
-    "title": "APOD: 2026 November 17 – Milky Way versus Aurora",
-    "url": "https://science.nasa.gov/image-article/apod-2026-november-17-milky-way-versus-aurora",
-    "published": "2026-11-17",
-    "published_at": "2026-11-17T05:05:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-17T07:56:25Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "engineering"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-c294f20baa0eb95281",
-    "category": "engineering",
-    "source": "MIT News",
-    "source_id": "mit",
-    "title": "Learning the language of machine learning",
-    "url": "https://news.mit.edu/2026/learning-language-of-machine-learning-jacob-andreas-1117",
-    "published": "2026-11-17",
-    "published_at": "2026-11-17T05:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-17T07:56:25Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "engineering"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-0e7f690aa4ff229bd2",
-    "category": "ai",
-    "source": "OpenAI News",
-    "source_id": "openai",
-    "title": "Strengthening NATO and allied cyber defenses with AI",
-    "url": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
-    "published": "2026-11-17",
-    "published_at": "2026-11-17T00:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-17T07:56:25Z",
     "summary": "",
     "why": "",
     "technical": "",

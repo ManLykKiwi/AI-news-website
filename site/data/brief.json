@@ -2,7 +2,7 @@
   "site": {
     "name": "Kirish’s Brief",
     "tagline": "A little clearer. A little further.",
-    "edition_date": "2026-12-10",
+    "edition_date": "2026-12-11",
     "editorial_checked": "2026-10-12"
   },
   "stories": [
@@ -248,6 +248,69 @@
       "editorial_status": "AI-assisted · source-linked",
       "checked": "2026-10-12",
       "featured": false
+    },
+    {
+      "id": "feed-0679f14d517d317eba",
+      "category": "engineering",
+      "source": "NASA",
+      "source_id": "nasa",
+      "title": "Effects of Weathercocking",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/effects-of-weathercocking",
+      "published": "2026-12-11",
+      "published_at": "2026-12-11T14:55:04Z",
+      "date_kind": "publisher publication date",
+      "first_seen": "2026-12-11T15:08:32Z",
+      "summary": "",
+      "why": "",
+      "technical": "",
+      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+      "kind": "feed",
+      "tags": [
+        "engineering"
+      ],
+      "editorial_status": "Publisher feed · not independently verified"
+    },
+    {
+      "id": "feed-3b891474f1ec041d53",
+      "category": "ai",
+      "source": "Hugging Face",
+      "source_id": "hf",
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "published": "2026-12-11",
+      "published_at": "2026-12-11T00:00:00Z",
+      "date_kind": "publisher publication date",
+      "first_seen": "2026-12-11T15:08:32Z",
+      "summary": "",
+      "why": "",
+      "technical": "",
+      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+      "kind": "feed",
+      "tags": [
+        "ai"
+      ],
+      "editorial_status": "Publisher feed · not independently verified"
+    },
+    {
+      "id": "feed-5232e4b68b587092bc",
+      "category": "ai",
+      "source": "Hugging Face",
+      "source_id": "hf",
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "published": "2026-12-11",
+      "published_at": "2026-12-11T00:00:00Z",
+      "date_kind": "publisher publication date",
+      "first_seen": "2026-12-11T15:08:32Z",
+      "summary": "",
+      "why": "",
+      "technical": "",
+      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+      "kind": "feed",
+      "tags": [
+        "ai"
+      ],
+      "editorial_status": "Publisher feed · not independently verified"
     },
     {
       "id": "feed-4657ca4199ae93579e",
@@ -5225,69 +5288,6 @@
         "ai"
       ],
       "editorial_status": "Publisher feed · not independently verified"
-    },
-    {
-      "id": "feed-5cf4301583bea7d8db",
-      "category": "engineering",
-      "source": "NASA",
-      "source_id": "nasa",
-      "title": "APOD: 2026 November 17 – Milky Way versus Aurora",
-      "url": "https://science.nasa.gov/image-article/apod-2026-november-17-milky-way-versus-aurora",
-      "published": "2026-11-17",
-      "published_at": "2026-11-17T05:05:00Z",
-      "date_kind": "publisher publication date",
-      "first_seen": "2026-11-17T07:56:25Z",
-      "summary": "",
-      "why": "",
-      "technical": "",
-      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-      "kind": "feed",
-      "tags": [
-        "engineering"
-      ],
-      "editorial_status": "Publisher feed · not independently verified"
-    },
-    {
-      "id": "feed-c294f20baa0eb95281",
-      "category": "engineering",
-      "source": "MIT News",
-      "source_id": "mit",
-      "title": "Learning the language of machine learning",
-      "url": "https://news.mit.edu/2026/learning-language-of-machine-learning-jacob-andreas-1117",
-      "published": "2026-11-17",
-      "published_at": "2026-11-17T05:00:00Z",
-      "date_kind": "publisher publication date",
-      "first_seen": "2026-11-17T07:56:25Z",
-      "summary": "",
-      "why": "",
-      "technical": "",
-      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-      "kind": "feed",
-      "tags": [
-        "engineering"
-      ],
-      "editorial_status": "Publisher feed · not independently verified"
-    },
-    {
-      "id": "feed-0e7f690aa4ff229bd2",
-      "category": "ai",
-      "source": "OpenAI News",
-      "source_id": "openai",
-      "title": "Strengthening NATO and allied cyber defenses with AI",
-      "url": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
-      "published": "2026-11-17",
-      "published_at": "2026-11-17T00:00:00Z",
-      "date_kind": "publisher publication date",
-      "first_seen": "2026-11-17T07:56:25Z",
-      "summary": "",
-      "why": "",
-      "technical": "",
-      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-      "kind": "feed",
-      "tags": [
-        "ai"
-      ],
-      "editorial_status": "Publisher feed · not independently verified"
     }
   ],
   "lessons": [
@@ -5952,57 +5952,57 @@
     }
   ],
   "update": {
-    "last_attempt": "2026-12-10T22:46:58Z",
-    "last_success": "2026-12-10T22:46:58Z",
+    "last_attempt": "2026-12-11T15:08:32Z",
+    "last_success": "2026-12-11T15:08:32Z",
     "success_count": 7,
     "failure_count": 1,
     "feeds": [
       {
         "id": "openai",
-        "attempted": "2026-12-10T22:46:58Z",
+        "attempted": "2026-12-11T15:08:32Z",
         "ok": true,
         "items": 12
       },
       {
         "id": "google",
-        "attempted": "2026-12-10T22:46:58Z",
+        "attempted": "2026-12-11T15:08:32Z",
         "ok": true,
         "items": 12
       },
       {
         "id": "hf",
-        "attempted": "2026-12-10T22:46:58Z",
+        "attempted": "2026-12-11T15:08:32Z",
         "ok": true,
         "items": 8
       },
       {
         "id": "nasa",
-        "attempted": "2026-12-10T22:46:58Z",
+        "attempted": "2026-12-11T15:08:32Z",
         "ok": true,
-        "items": 6
+        "items": 1
       },
       {
         "id": "esa",
-        "attempted": "2026-12-10T22:46:58Z",
+        "attempted": "2026-12-11T15:08:32Z",
         "ok": false,
         "items": 0,
         "error": "HTTP 404; source may restrict automated access"
       },
       {
         "id": "mit",
-        "attempted": "2026-12-10T22:46:58Z",
+        "attempted": "2026-12-11T15:08:32Z",
         "ok": true,
         "items": 10
       },
       {
         "id": "ecb",
-        "attempted": "2026-12-10T22:46:58Z",
+        "attempted": "2026-12-11T15:08:32Z",
         "ok": true,
         "items": 12
       },
       {
         "id": "bis",
-        "attempted": "2026-12-10T22:46:58Z",
+        "attempted": "2026-12-11T15:08:32Z",
         "ok": true,
         "items": 5
       }
@@ -6011,23 +6011,23 @@
       {
         "id": "chat-release",
         "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-        "attempted": "2026-12-10T22:46:58Z",
+        "attempted": "2026-12-11T15:08:32Z",
         "ok": true,
-        "changed": false,
+        "changed": true,
         "baseline": false,
-        "checked_at": "2026-12-10T22:46:58Z",
-        "digest": "ef2ffa28574086e3baa250d2aa70a4bb6738e0ef40490228972c646d57511f2e",
-        "text_sample": "ChatGPT release notes | OpenAI Help Center ChatGPT release notes Review the latest updates and release notes for ChatGPT. Updated: 19 hours ago December 9, 2026 Connect your lab re",
-        "changed_at": "2026-12-10T03:04:00Z"
+        "checked_at": "2026-12-11T15:08:32Z",
+        "digest": "2c360d3bbc861f00fca6f94ff89181e4dfe8d874d10d9dc6fd03cf56cc4c8f09",
+        "text_sample": "ChatGPT release notes | OpenAI Help Center ChatGPT release notes Review the latest updates and release notes for ChatGPT. Updated: 14 hours ago December 10, 2026 Shop your ChatGPT ",
+        "changed_at": "2026-12-11T15:08:32Z"
       },
       {
         "id": "plugins",
         "url": "https://help.openai.com/en/articles/20001256-plugins-in-chatgpt",
-        "attempted": "2026-12-10T22:46:58Z",
+        "attempted": "2026-12-11T15:08:32Z",
         "ok": true,
         "changed": false,
         "baseline": false,
-        "checked_at": "2026-12-10T22:46:58Z",
+        "checked_at": "2026-12-11T15:08:32Z",
         "digest": "46174c18fb00840d13e9319d749a44436c89bd2024201efb888a195615d6d625",
         "text_sample": "Plugins in ChatGPT | OpenAI Help Center Plugins in ChatGPT Learn how plugins work in ChatGPT Chat, Work, and Codex, how to install them, and how connected apps and workspace settin",
         "changed_at": "2026-12-06T20:32:57Z"
@@ -6035,11 +6035,11 @@
       {
         "id": "model-guide",
         "url": "https://developers.openai.com/api/docs/guides/latest-model",
-        "attempted": "2026-12-10T22:46:58Z",
+        "attempted": "2026-12-11T15:08:32Z",
         "ok": true,
-        "changed": true,
+        "changed": false,
         "baseline": false,
-        "checked_at": "2026-12-10T22:46:58Z",
+        "checked_at": "2026-12-11T15:08:32Z",
         "digest": "1e5a4132938fdcd0b79f555a1b9f8a8044833c17ed5b28c50b4db27605691c40",
         "text_sample": "Using GPT-6.2 | OpenAI API For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending .md to the page URL. Search the ",
         "changed_at": "2026-12-10T22:46:58Z"
@@ -6047,11 +6047,11 @@
       {
         "id": "agents-doc",
         "url": "https://developers.openai.com/api/docs/guides/agents",
-        "attempted": "2026-12-10T22:46:58Z",
+        "attempted": "2026-12-11T15:08:32Z",
         "ok": true,
-        "changed": true,
+        "changed": false,
         "baseline": false,
-        "checked_at": "2026-12-10T22:46:58Z",
+        "checked_at": "2026-12-11T15:08:32Z",
         "digest": "02163965d4ab8e71697f4dc37eef694f70b33acfa8bf0f8affa714eade982d95",
         "text_sample": "Agents | OpenAI API For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending .md to the page URL. Search the API doc",
         "changed_at": "2026-12-10T22:46:58Z"
@@ -6059,7 +6059,7 @@
       {
         "id": "model-spec",
         "url": "https://model-spec.openai.com/",
-        "attempted": "2026-12-10T22:46:58Z",
+        "attempted": "2026-12-11T15:08:32Z",
         "ok": false,
         "changed": false,
         "baseline": false,
@@ -6068,11 +6068,11 @@
       {
         "id": "all-releases",
         "url": "https://openai.com/products/release-notes/",
-        "attempted": "2026-12-10T22:46:58Z",
+        "attempted": "2026-12-11T15:08:32Z",
         "ok": true,
-        "changed": true,
+        "changed": false,
         "baseline": false,
-        "checked_at": "2026-12-10T22:46:58Z",
+        "checked_at": "2026-12-11T15:08:32Z",
         "digest": "48831ae807724c61ccc51f252dd98ebb8f6086bb0a0ad2e90c60d98e31a76fd9",
         "text_sample": "Release Notes | OpenAI OpenAI Release notes Copy RSS feed URL All ChatGPT Codex API Filter Sort Dec 8, 2026 ChatGPT Preview Share Email your dot You can now give your dot its own e",
         "changed_at": "2026-12-10T22:46:58Z"
