@@ -1,5 +1,152 @@
 [
   {
+    "id": "feed-046c845a02585ec86a",
+    "category": "engineering",
+    "source": "NASA",
+    "source_id": "nasa",
+    "title": "APOD: 2026 December 12 – Phaethon’s Brood",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood",
+    "published": "2026-12-12",
+    "published_at": "2026-12-12T05:05:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-12T09:36:39Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "engineering"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-0f4d49e2b91dc4dc62",
+    "category": "engineering",
+    "source": "MIT News",
+    "source_id": "mit",
+    "title": "Olivier de Weck named head of the Department of Aeronautics and Astronautics",
+    "url": "https://news.mit.edu/2026/olivier-de-weck-named-head-department-aeronautics-astronautics-1211",
+    "published": "2026-12-11",
+    "published_at": "2026-12-11T21:50:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-12T09:36:39Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "engineering"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-c530ccf1893932c2fb",
+    "category": "ai",
+    "source": "OpenAI News",
+    "source_id": "openai",
+    "title": "Introducing GPT‑6.3 Astra",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "published": "2026-12-11",
+    "published_at": "2026-12-11T19:00:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-12T09:36:39Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "ai"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-eb8d413d546dc46988",
+    "category": "engineering",
+    "source": "NASA",
+    "source_id": "nasa",
+    "title": "Aircraft Motion – Newton’s first law",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law",
+    "published": "2026-12-11",
+    "published_at": "2026-12-11T17:03:30Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-12T09:36:39Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "engineering"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-fad1217994e416ca1f",
+    "category": "engineering",
+    "source": "NASA",
+    "source_id": "nasa",
+    "title": "Aircraft Translations",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations",
+    "published": "2026-12-11",
+    "published_at": "2026-12-11T17:03:11Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-12T09:36:39Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "engineering"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-c836ea4e4beb3a6940",
+    "category": "engineering",
+    "source": "NASA",
+    "source_id": "nasa",
+    "title": "Airplane Parts and Function",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function",
+    "published": "2026-12-11",
+    "published_at": "2026-12-11T17:02:03Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-12T09:36:39Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "engineering"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-28c079c4435e08d6d4",
+    "category": "engineering",
+    "source": "NASA",
+    "source_id": "nasa",
+    "title": "Fuselage",
+    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fuselage",
+    "published": "2026-12-11",
+    "published_at": "2026-12-11T17:01:46Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-12T09:36:39Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "engineering"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
     "id": "feed-0679f14d517d317eba",
     "category": "engineering",
     "source": "NASA",
@@ -52,6 +199,27 @@
     "published_at": "2026-12-11T00:00:00Z",
     "date_kind": "publisher publication date",
     "first_seen": "2026-12-11T15:08:32Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "ai"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-e81222d1930030d56a",
+    "category": "ai",
+    "source": "OpenAI News",
+    "source_id": "openai",
+    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "published": "2026-12-11",
+    "published_at": "2026-12-11T00:00:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-12T09:36:39Z",
     "summary": "",
     "why": "",
     "technical": "",
@@ -4868,174 +5036,6 @@
     "kind": "feed",
     "tags": [
       "engineering"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-3ae2b43c4175b84b03",
-    "category": "engineering",
-    "source": "NASA",
-    "source_id": "nasa",
-    "title": "NASA to Cover 35th SpaceX Resupply Mission Space Station Departure",
-    "url": "https://www.nasa.gov/news-release/nasa-to-cover-35th-spacex-resupply-mission-space-station-departure",
-    "published": "2026-11-17",
-    "published_at": "2026-11-17T19:16:22Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-17T20:56:33Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "engineering"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-2ce385fa09e1ffe474",
-    "category": "finance",
-    "source": "European Central Bank",
-    "source_id": "ecb",
-    "title": "Philip R. Lane: The practice and science of monetary policy communication: the ECB experience",
-    "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261117~7f5d3b1a0e.en.pdf",
-    "published": "2026-11-17",
-    "published_at": "2026-11-17T18:30:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-17T20:56:33Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "finance"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-2e4daaa502b7235c7d",
-    "category": "engineering",
-    "source": "NASA",
-    "source_id": "nasa",
-    "title": "NICER Status Updates",
-    "url": "https://www.nasa.gov/missions/station/nicer-status-updates",
-    "published": "2026-11-17",
-    "published_at": "2026-11-17T18:18:16Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-17T20:56:33Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "engineering"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-8f6af8c44a4a1bfb5d",
-    "category": "ai",
-    "source": "OpenAI News",
-    "source_id": "openai",
-    "title": "Introducing GPT-6.2 Astra and Sol",
-    "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
-    "published": "2026-11-17",
-    "published_at": "2026-11-17T17:45:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-17T20:56:33Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-05694927c60ab3949d",
-    "category": "engineering",
-    "source": "NASA",
-    "source_id": "nasa",
-    "title": "NASA to Conduct Low-Altitude Flights Over Texas Farmland",
-    "url": "https://www.nasa.gov/general/nasa-to-conduct-low-altitude-flights-over-texas-farmland",
-    "published": "2026-11-17",
-    "published_at": "2026-11-17T17:12:20Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-17T20:56:33Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "engineering"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-e30c0e2f8aac10b9a0",
-    "category": "engineering",
-    "source": "NASA",
-    "source_id": "nasa",
-    "title": "Curiosity Blog, Sols 5072-5076: The Return of the Polygons",
-    "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5072-5076-the-return-of-the-polygons",
-    "published": "2026-11-17",
-    "published_at": "2026-11-17T17:06:07Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-17T20:56:33Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "engineering"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-830da74434e8505c73",
-    "category": "ai",
-    "source": "Google AI",
-    "source_id": "google",
-    "title": "Put Gemini to work for you",
-    "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features",
-    "published": "2026-11-17",
-    "published_at": "2026-11-17T17:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-17T20:56:33Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-3047d7657748ea760f",
-    "category": "ai",
-    "source": "OpenAI News",
-    "source_id": "openai",
-    "title": "Introducing ChatGPT for Sales",
-    "url": "https://openai.com/index/introducing-chatgpt-for-sales",
-    "published": "2026-11-17",
-    "published_at": "2026-11-17T08:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-18T07:29:56Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
     ],
     "editorial_status": "Publisher feed · not independently verified"
   }

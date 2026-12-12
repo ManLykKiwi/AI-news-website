@@ -2,7 +2,7 @@
   "site": {
     "name": "Kirish’s Brief",
     "tagline": "A little clearer. A little further.",
-    "edition_date": "2026-12-11",
+    "edition_date": "2026-12-12",
     "editorial_checked": "2026-10-12"
   },
   "stories": [
@@ -250,6 +250,153 @@
       "featured": false
     },
     {
+      "id": "feed-046c845a02585ec86a",
+      "category": "engineering",
+      "source": "NASA",
+      "source_id": "nasa",
+      "title": "APOD: 2026 December 12 – Phaethon’s Brood",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood",
+      "published": "2026-12-12",
+      "published_at": "2026-12-12T05:05:00Z",
+      "date_kind": "publisher publication date",
+      "first_seen": "2026-12-12T09:36:39Z",
+      "summary": "",
+      "why": "",
+      "technical": "",
+      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+      "kind": "feed",
+      "tags": [
+        "engineering"
+      ],
+      "editorial_status": "Publisher feed · not independently verified"
+    },
+    {
+      "id": "feed-0f4d49e2b91dc4dc62",
+      "category": "engineering",
+      "source": "MIT News",
+      "source_id": "mit",
+      "title": "Olivier de Weck named head of the Department of Aeronautics and Astronautics",
+      "url": "https://news.mit.edu/2026/olivier-de-weck-named-head-department-aeronautics-astronautics-1211",
+      "published": "2026-12-11",
+      "published_at": "2026-12-11T21:50:00Z",
+      "date_kind": "publisher publication date",
+      "first_seen": "2026-12-12T09:36:39Z",
+      "summary": "",
+      "why": "",
+      "technical": "",
+      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+      "kind": "feed",
+      "tags": [
+        "engineering"
+      ],
+      "editorial_status": "Publisher feed · not independently verified"
+    },
+    {
+      "id": "feed-c530ccf1893932c2fb",
+      "category": "ai",
+      "source": "OpenAI News",
+      "source_id": "openai",
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "published": "2026-12-11",
+      "published_at": "2026-12-11T19:00:00Z",
+      "date_kind": "publisher publication date",
+      "first_seen": "2026-12-12T09:36:39Z",
+      "summary": "",
+      "why": "",
+      "technical": "",
+      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+      "kind": "feed",
+      "tags": [
+        "ai"
+      ],
+      "editorial_status": "Publisher feed · not independently verified"
+    },
+    {
+      "id": "feed-eb8d413d546dc46988",
+      "category": "engineering",
+      "source": "NASA",
+      "source_id": "nasa",
+      "title": "Aircraft Motion – Newton’s first law",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law",
+      "published": "2026-12-11",
+      "published_at": "2026-12-11T17:03:30Z",
+      "date_kind": "publisher publication date",
+      "first_seen": "2026-12-12T09:36:39Z",
+      "summary": "",
+      "why": "",
+      "technical": "",
+      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+      "kind": "feed",
+      "tags": [
+        "engineering"
+      ],
+      "editorial_status": "Publisher feed · not independently verified"
+    },
+    {
+      "id": "feed-fad1217994e416ca1f",
+      "category": "engineering",
+      "source": "NASA",
+      "source_id": "nasa",
+      "title": "Aircraft Translations",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations",
+      "published": "2026-12-11",
+      "published_at": "2026-12-11T17:03:11Z",
+      "date_kind": "publisher publication date",
+      "first_seen": "2026-12-12T09:36:39Z",
+      "summary": "",
+      "why": "",
+      "technical": "",
+      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+      "kind": "feed",
+      "tags": [
+        "engineering"
+      ],
+      "editorial_status": "Publisher feed · not independently verified"
+    },
+    {
+      "id": "feed-c836ea4e4beb3a6940",
+      "category": "engineering",
+      "source": "NASA",
+      "source_id": "nasa",
+      "title": "Airplane Parts and Function",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function",
+      "published": "2026-12-11",
+      "published_at": "2026-12-11T17:02:03Z",
+      "date_kind": "publisher publication date",
+      "first_seen": "2026-12-12T09:36:39Z",
+      "summary": "",
+      "why": "",
+      "technical": "",
+      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+      "kind": "feed",
+      "tags": [
+        "engineering"
+      ],
+      "editorial_status": "Publisher feed · not independently verified"
+    },
+    {
+      "id": "feed-28c079c4435e08d6d4",
+      "category": "engineering",
+      "source": "NASA",
+      "source_id": "nasa",
+      "title": "Fuselage",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fuselage",
+      "published": "2026-12-11",
+      "published_at": "2026-12-11T17:01:46Z",
+      "date_kind": "publisher publication date",
+      "first_seen": "2026-12-12T09:36:39Z",
+      "summary": "",
+      "why": "",
+      "technical": "",
+      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+      "kind": "feed",
+      "tags": [
+        "engineering"
+      ],
+      "editorial_status": "Publisher feed · not independently verified"
+    },
+    {
       "id": "feed-0679f14d517d317eba",
       "category": "engineering",
       "source": "NASA",
@@ -302,6 +449,27 @@
       "published_at": "2026-12-11T00:00:00Z",
       "date_kind": "publisher publication date",
       "first_seen": "2026-12-11T15:08:32Z",
+      "summary": "",
+      "why": "",
+      "technical": "",
+      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+      "kind": "feed",
+      "tags": [
+        "ai"
+      ],
+      "editorial_status": "Publisher feed · not independently verified"
+    },
+    {
+      "id": "feed-e81222d1930030d56a",
+      "category": "ai",
+      "source": "OpenAI News",
+      "source_id": "openai",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "published": "2026-12-11",
+      "published_at": "2026-12-11T00:00:00Z",
+      "date_kind": "publisher publication date",
+      "first_seen": "2026-12-12T09:36:39Z",
       "summary": "",
       "why": "",
       "technical": "",
@@ -5120,174 +5288,6 @@
         "engineering"
       ],
       "editorial_status": "Publisher feed · not independently verified"
-    },
-    {
-      "id": "feed-3ae2b43c4175b84b03",
-      "category": "engineering",
-      "source": "NASA",
-      "source_id": "nasa",
-      "title": "NASA to Cover 35th SpaceX Resupply Mission Space Station Departure",
-      "url": "https://www.nasa.gov/news-release/nasa-to-cover-35th-spacex-resupply-mission-space-station-departure",
-      "published": "2026-11-17",
-      "published_at": "2026-11-17T19:16:22Z",
-      "date_kind": "publisher publication date",
-      "first_seen": "2026-11-17T20:56:33Z",
-      "summary": "",
-      "why": "",
-      "technical": "",
-      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-      "kind": "feed",
-      "tags": [
-        "engineering"
-      ],
-      "editorial_status": "Publisher feed · not independently verified"
-    },
-    {
-      "id": "feed-2ce385fa09e1ffe474",
-      "category": "finance",
-      "source": "European Central Bank",
-      "source_id": "ecb",
-      "title": "Philip R. Lane: The practice and science of monetary policy communication: the ECB experience",
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261117~7f5d3b1a0e.en.pdf",
-      "published": "2026-11-17",
-      "published_at": "2026-11-17T18:30:00Z",
-      "date_kind": "publisher publication date",
-      "first_seen": "2026-11-17T20:56:33Z",
-      "summary": "",
-      "why": "",
-      "technical": "",
-      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-      "kind": "feed",
-      "tags": [
-        "finance"
-      ],
-      "editorial_status": "Publisher feed · not independently verified"
-    },
-    {
-      "id": "feed-2e4daaa502b7235c7d",
-      "category": "engineering",
-      "source": "NASA",
-      "source_id": "nasa",
-      "title": "NICER Status Updates",
-      "url": "https://www.nasa.gov/missions/station/nicer-status-updates",
-      "published": "2026-11-17",
-      "published_at": "2026-11-17T18:18:16Z",
-      "date_kind": "publisher publication date",
-      "first_seen": "2026-11-17T20:56:33Z",
-      "summary": "",
-      "why": "",
-      "technical": "",
-      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-      "kind": "feed",
-      "tags": [
-        "engineering"
-      ],
-      "editorial_status": "Publisher feed · not independently verified"
-    },
-    {
-      "id": "feed-8f6af8c44a4a1bfb5d",
-      "category": "ai",
-      "source": "OpenAI News",
-      "source_id": "openai",
-      "title": "Introducing GPT-6.2 Astra and Sol",
-      "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
-      "published": "2026-11-17",
-      "published_at": "2026-11-17T17:45:00Z",
-      "date_kind": "publisher publication date",
-      "first_seen": "2026-11-17T20:56:33Z",
-      "summary": "",
-      "why": "",
-      "technical": "",
-      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-      "kind": "feed",
-      "tags": [
-        "ai"
-      ],
-      "editorial_status": "Publisher feed · not independently verified"
-    },
-    {
-      "id": "feed-05694927c60ab3949d",
-      "category": "engineering",
-      "source": "NASA",
-      "source_id": "nasa",
-      "title": "NASA to Conduct Low-Altitude Flights Over Texas Farmland",
-      "url": "https://www.nasa.gov/general/nasa-to-conduct-low-altitude-flights-over-texas-farmland",
-      "published": "2026-11-17",
-      "published_at": "2026-11-17T17:12:20Z",
-      "date_kind": "publisher publication date",
-      "first_seen": "2026-11-17T20:56:33Z",
-      "summary": "",
-      "why": "",
-      "technical": "",
-      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-      "kind": "feed",
-      "tags": [
-        "engineering"
-      ],
-      "editorial_status": "Publisher feed · not independently verified"
-    },
-    {
-      "id": "feed-e30c0e2f8aac10b9a0",
-      "category": "engineering",
-      "source": "NASA",
-      "source_id": "nasa",
-      "title": "Curiosity Blog, Sols 5072-5076: The Return of the Polygons",
-      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5072-5076-the-return-of-the-polygons",
-      "published": "2026-11-17",
-      "published_at": "2026-11-17T17:06:07Z",
-      "date_kind": "publisher publication date",
-      "first_seen": "2026-11-17T20:56:33Z",
-      "summary": "",
-      "why": "",
-      "technical": "",
-      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-      "kind": "feed",
-      "tags": [
-        "engineering"
-      ],
-      "editorial_status": "Publisher feed · not independently verified"
-    },
-    {
-      "id": "feed-830da74434e8505c73",
-      "category": "ai",
-      "source": "Google AI",
-      "source_id": "google",
-      "title": "Put Gemini to work for you",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features",
-      "published": "2026-11-17",
-      "published_at": "2026-11-17T17:00:00Z",
-      "date_kind": "publisher publication date",
-      "first_seen": "2026-11-17T20:56:33Z",
-      "summary": "",
-      "why": "",
-      "technical": "",
-      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-      "kind": "feed",
-      "tags": [
-        "ai"
-      ],
-      "editorial_status": "Publisher feed · not independently verified"
-    },
-    {
-      "id": "feed-3047d7657748ea760f",
-      "category": "ai",
-      "source": "OpenAI News",
-      "source_id": "openai",
-      "title": "Introducing ChatGPT for Sales",
-      "url": "https://openai.com/index/introducing-chatgpt-for-sales",
-      "published": "2026-11-17",
-      "published_at": "2026-11-17T08:00:00Z",
-      "date_kind": "publisher publication date",
-      "first_seen": "2026-11-18T07:29:56Z",
-      "summary": "",
-      "why": "",
-      "technical": "",
-      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-      "kind": "feed",
-      "tags": [
-        "ai"
-      ],
-      "editorial_status": "Publisher feed · not independently verified"
     }
   ],
   "lessons": [
@@ -5952,57 +5952,57 @@
     }
   ],
   "update": {
-    "last_attempt": "2026-12-11T15:08:32Z",
-    "last_success": "2026-12-11T15:08:32Z",
+    "last_attempt": "2026-12-12T09:36:39Z",
+    "last_success": "2026-12-12T09:36:39Z",
     "success_count": 7,
     "failure_count": 1,
     "feeds": [
       {
         "id": "openai",
-        "attempted": "2026-12-11T15:08:32Z",
+        "attempted": "2026-12-12T09:36:39Z",
         "ok": true,
         "items": 12
       },
       {
         "id": "google",
-        "attempted": "2026-12-11T15:08:32Z",
+        "attempted": "2026-12-12T09:36:39Z",
         "ok": true,
         "items": 12
       },
       {
         "id": "hf",
-        "attempted": "2026-12-11T15:08:32Z",
+        "attempted": "2026-12-12T09:36:39Z",
         "ok": true,
         "items": 8
       },
       {
         "id": "nasa",
-        "attempted": "2026-12-11T15:08:32Z",
+        "attempted": "2026-12-12T09:36:39Z",
         "ok": true,
-        "items": 1
+        "items": 5
       },
       {
         "id": "esa",
-        "attempted": "2026-12-11T15:08:32Z",
+        "attempted": "2026-12-12T09:36:39Z",
         "ok": false,
         "items": 0,
         "error": "HTTP 404; source may restrict automated access"
       },
       {
         "id": "mit",
-        "attempted": "2026-12-11T15:08:32Z",
+        "attempted": "2026-12-12T09:36:39Z",
         "ok": true,
         "items": 10
       },
       {
         "id": "ecb",
-        "attempted": "2026-12-11T15:08:32Z",
+        "attempted": "2026-12-12T09:36:39Z",
         "ok": true,
         "items": 12
       },
       {
         "id": "bis",
-        "attempted": "2026-12-11T15:08:32Z",
+        "attempted": "2026-12-12T09:36:39Z",
         "ok": true,
         "items": 5
       }
@@ -6011,55 +6011,55 @@
       {
         "id": "chat-release",
         "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-        "attempted": "2026-12-11T15:08:32Z",
+        "attempted": "2026-12-12T09:36:39Z",
         "ok": true,
         "changed": true,
         "baseline": false,
-        "checked_at": "2026-12-11T15:08:32Z",
-        "digest": "2c360d3bbc861f00fca6f94ff89181e4dfe8d874d10d9dc6fd03cf56cc4c8f09",
-        "text_sample": "ChatGPT release notes | OpenAI Help Center ChatGPT release notes Review the latest updates and release notes for ChatGPT. Updated: 14 hours ago December 10, 2026 Shop your ChatGPT ",
-        "changed_at": "2026-12-11T15:08:32Z"
+        "checked_at": "2026-12-12T09:36:39Z",
+        "digest": "34207d95fafdfa990f34b514fb463b44a4e4a4b3471b58aa163e052d19fa62d1",
+        "text_sample": "ChatGPT release notes | OpenAI Help Center ChatGPT release notes Review the latest updates and release notes for ChatGPT. Updated: 13 hours ago December 11, 2026 GPT-6.3 Astra in C",
+        "changed_at": "2026-12-12T09:36:39Z"
       },
       {
         "id": "plugins",
         "url": "https://help.openai.com/en/articles/20001256-plugins-in-chatgpt",
-        "attempted": "2026-12-11T15:08:32Z",
+        "attempted": "2026-12-12T09:36:39Z",
         "ok": true,
-        "changed": false,
+        "changed": true,
         "baseline": false,
-        "checked_at": "2026-12-11T15:08:32Z",
-        "digest": "46174c18fb00840d13e9319d749a44436c89bd2024201efb888a195615d6d625",
+        "checked_at": "2026-12-12T09:36:39Z",
+        "digest": "cd6a0c5d1f27f4ed44e4b1645d1b8ab6b184a022e1104bf9c4dde1108db8c9ad",
         "text_sample": "Plugins in ChatGPT | OpenAI Help Center Plugins in ChatGPT Learn how plugins work in ChatGPT Chat, Work, and Codex, how to install them, and how connected apps and workspace settin",
-        "changed_at": "2026-12-06T20:32:57Z"
+        "changed_at": "2026-12-12T09:36:39Z"
       },
       {
         "id": "model-guide",
         "url": "https://developers.openai.com/api/docs/guides/latest-model",
-        "attempted": "2026-12-11T15:08:32Z",
+        "attempted": "2026-12-12T09:36:39Z",
         "ok": true,
-        "changed": false,
+        "changed": true,
         "baseline": false,
-        "checked_at": "2026-12-11T15:08:32Z",
-        "digest": "1e5a4132938fdcd0b79f555a1b9f8a8044833c17ed5b28c50b4db27605691c40",
-        "text_sample": "Using GPT-6.2 | OpenAI API For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending .md to the page URL. Search the ",
-        "changed_at": "2026-12-10T22:46:58Z"
+        "checked_at": "2026-12-12T09:36:39Z",
+        "digest": "7199943a179c8d83a4dccb057079e6cc03c6ca6bac433e8cc4faf5be45237909",
+        "text_sample": "Using GPT-6.3 | OpenAI API For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending .md to the page URL. Search the ",
+        "changed_at": "2026-12-12T09:36:39Z"
       },
       {
         "id": "agents-doc",
         "url": "https://developers.openai.com/api/docs/guides/agents",
-        "attempted": "2026-12-11T15:08:32Z",
+        "attempted": "2026-12-12T09:36:39Z",
         "ok": true,
-        "changed": false,
+        "changed": true,
         "baseline": false,
-        "checked_at": "2026-12-11T15:08:32Z",
-        "digest": "02163965d4ab8e71697f4dc37eef694f70b33acfa8bf0f8affa714eade982d95",
+        "checked_at": "2026-12-12T09:36:39Z",
+        "digest": "07f7cd8d5356aa9335585c375ada4d1c84285d1035df7bd5a9b528d5280d7378",
         "text_sample": "Agents | OpenAI API For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending .md to the page URL. Search the API doc",
-        "changed_at": "2026-12-10T22:46:58Z"
+        "changed_at": "2026-12-12T09:36:39Z"
       },
       {
         "id": "model-spec",
         "url": "https://model-spec.openai.com/",
-        "attempted": "2026-12-11T15:08:32Z",
+        "attempted": "2026-12-12T09:36:39Z",
         "ok": false,
         "changed": false,
         "baseline": false,
@@ -6068,14 +6068,14 @@
       {
         "id": "all-releases",
         "url": "https://openai.com/products/release-notes/",
-        "attempted": "2026-12-11T15:08:32Z",
+        "attempted": "2026-12-12T09:36:39Z",
         "ok": true,
-        "changed": false,
+        "changed": true,
         "baseline": false,
-        "checked_at": "2026-12-11T15:08:32Z",
-        "digest": "48831ae807724c61ccc51f252dd98ebb8f6086bb0a0ad2e90c60d98e31a76fd9",
-        "text_sample": "Release Notes | OpenAI OpenAI Release notes Copy RSS feed URL All ChatGPT Codex API Filter Sort Dec 8, 2026 ChatGPT Preview Share Email your dot You can now give your dot its own e",
-        "changed_at": "2026-12-10T22:46:58Z"
+        "checked_at": "2026-12-12T09:36:39Z",
+        "digest": "f31d0a2a4f82c3d11f464bcb8cd07ee86d2497990471e0d53c5374c6a375d786",
+        "text_sample": "Release Notes | OpenAI OpenAI Release notes Copy RSS feed URL All ChatGPT Codex API Filter Sort Dec 10, 2026 ChatGPT GA Share Shop ChatGPT Images designs and merchandise Now you ca",
+        "changed_at": "2026-12-12T09:36:39Z"
       }
     ],
     "summary_mode": "off",
