@@ -1,5 +1,26 @@
 [
   {
+    "id": "feed-e806ff5687f96e9d2c",
+    "category": "engineering",
+    "source": "NASA",
+    "source_id": "nasa",
+    "title": "APOD: 2026 December 14 – Wings of the Seagull Nebula",
+    "url": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula",
+    "published": "2026-12-14",
+    "published_at": "2026-12-14T05:05:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-14T14:09:07Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "engineering"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
     "id": "feed-d7b2f880808fc3b65f",
     "category": "engineering",
     "source": "NASA",
@@ -5015,27 +5036,6 @@
     "kind": "feed",
     "tags": [
       "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-b725123bbd637731bf",
-    "category": "finance",
-    "source": "Bank for International Settlements",
-    "source_id": "bis",
-    "title": "Basel Committee discusses risks and vulnerabilities faced by global banking system",
-    "url": "https://www.bis.org/media-releases/20261118-basel-committee-discusses-risks-and-vulnerabilities-faced-global-banking-system",
-    "published": "2026-11-18",
-    "published_at": "2026-11-18T00:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-18T20:33:03Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "finance"
     ],
     "editorial_status": "Publisher feed · not independently verified"
   }
