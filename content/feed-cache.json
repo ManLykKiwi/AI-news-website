@@ -1,5 +1,257 @@
 [
   {
+    "id": "feed-19870b5b99e5f9b2e1",
+    "category": "engineering",
+    "source": "NASA",
+    "source_id": "nasa",
+    "title": "APOD: 2026 December 15 – Filaments on the Rotating Sun",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun",
+    "published": "2026-12-15",
+    "published_at": "2026-12-15T05:05:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-15T13:57:30Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "engineering"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-fa872160367904b551",
+    "category": "finance",
+    "source": "Bank for International Settlements",
+    "source_id": "bis",
+    "title": "Basel Committee finds Hong Kong SAR compliant with the Basel III credit and operational risk weighted asset standards",
+    "url": "https://www.bis.org/media-releases/20261215-basel-committee-finds-hong-kong-sar-compliant-basel-iii-credit-and-operational-risk-weighted",
+    "published": "2026-12-15",
+    "published_at": "2026-12-15T00:00:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-15T13:57:30Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "finance"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-d8b684ee4280b213be",
+    "category": "engineering",
+    "source": "NASA",
+    "source_id": "nasa",
+    "title": "NASA Invites Media to Boeing’s Starliner Launch",
+    "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch",
+    "published": "2026-12-14",
+    "published_at": "2026-12-14T21:57:22Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-15T13:57:30Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "engineering"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-227cc7531f91ba329e",
+    "category": "ai",
+    "source": "Hugging Face",
+    "source_id": "hf",
+    "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+    "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+    "published": "2026-12-14",
+    "published_at": "2026-12-14T21:49:44Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-15T13:57:30Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "ai"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-974ad9b2839a5e5f6e",
+    "category": "ai",
+    "source": "OpenAI News",
+    "source_id": "openai",
+    "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+    "url": "https://openai.com/index/norad-tracks-santa-2026",
+    "published": "2026-12-14",
+    "published_at": "2026-12-14T20:00:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-15T13:57:30Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "ai"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-6ec2d6343794f6b8e4",
+    "category": "engineering",
+    "source": "MIT News",
+    "source_id": "mit",
+    "title": "Professor Emeritus C. Forbes Dewey Jr., remembered for fundamental discoveries in cardiovascular biology, dies at 91",
+    "url": "https://news.mit.edu/2026/professor-emeritus-c-forbes-dewey-jr-fundamental-discoveries-cardiovascular-biology-1214",
+    "published": "2026-12-14",
+    "published_at": "2026-12-14T20:00:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-15T13:57:30Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "engineering"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-db0dc8bb8f48915592",
+    "category": "ai",
+    "source": "OpenAI News",
+    "source_id": "openai",
+    "title": "Meet Skydive",
+    "url": "https://openai.com/index/meet-skydive",
+    "published": "2026-12-14",
+    "published_at": "2026-12-14T18:00:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-15T13:57:30Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "ai"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-07658956d3a447949a",
+    "category": "ai",
+    "source": "OpenAI News",
+    "source_id": "openai",
+    "title": "Is insurance the answer?",
+    "url": "https://openai.com/index/is-insurance-the-answer",
+    "published": "2026-12-14",
+    "published_at": "2026-12-14T18:00:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-15T13:57:30Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "ai"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-aca7c17a38d8de618f",
+    "category": "finance",
+    "source": "European Central Bank",
+    "source_id": "ecb",
+    "title": "ECB selects design for new euro banknotes",
+    "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
+    "published": "2026-12-14",
+    "published_at": "2026-12-14T16:40:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-15T13:57:30Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "finance"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-18002c828e01e2f412",
+    "category": "finance",
+    "source": "European Central Bank",
+    "source_id": "ecb",
+    "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
+    "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
+    "published": "2026-12-14",
+    "published_at": "2026-12-14T15:00:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-15T13:57:30Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "finance"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-9c853770a0a2ce364b",
+    "category": "engineering",
+    "source": "NASA",
+    "source_id": "nasa",
+    "title": "NASA Data to Discovery Challenge",
+    "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge",
+    "published": "2026-12-14",
+    "published_at": "2026-12-14T14:44:48Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-15T13:57:30Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "engineering"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-062ab09e0119b326db",
+    "category": "ai",
+    "source": "OpenAI News",
+    "source_id": "openai",
+    "title": "Preserving human understanding in the age of superintelligence",
+    "url": "https://openai.com/index/preserving-human-understanding",
+    "published": "2026-12-14",
+    "published_at": "2026-12-14T12:00:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-15T13:57:30Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "ai"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
     "id": "feed-e806ff5687f96e9d2c",
     "category": "engineering",
     "source": "NASA",
@@ -17,6 +269,69 @@
     "kind": "feed",
     "tags": [
       "engineering"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-be7dd943d58146611d",
+    "category": "ai",
+    "source": "OpenAI News",
+    "source_id": "openai",
+    "title": "How teams across MIXI build software with Codex",
+    "url": "https://openai.com/business/customer-stories/mixi-codex",
+    "published": "2026-12-14",
+    "published_at": "2026-12-14T00:00:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-15T13:57:30Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "ai"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-5410625b4f9dcddccc",
+    "category": "ai",
+    "source": "OpenAI News",
+    "source_id": "openai",
+    "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+    "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+    "published": "2026-12-14",
+    "published_at": "2026-12-14T00:00:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-15T13:57:30Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "ai"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-cf43bdf1328935a67e",
+    "category": "ai",
+    "source": "OpenAI News",
+    "source_id": "openai",
+    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+    "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+    "published": "2026-12-14",
+    "published_at": "2026-12-14T00:00:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-15T13:57:30Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "ai"
     ],
     "editorial_status": "Publisher feed · not independently verified"
   },
@@ -4721,321 +5036,6 @@
     "kind": "feed",
     "tags": [
       "engineering"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-0191a8cf5007a7e305",
-    "category": "ai",
-    "source": "Google AI",
-    "source_id": "google",
-    "title": "The Gemini app is now available on lower-memory Android devices.",
-    "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices",
-    "published": "2026-11-18",
-    "published_at": "2026-11-18T17:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-18T20:33:03Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-aef632472a5e3af7f9",
-    "category": "ai",
-    "source": "Hugging Face",
-    "source_id": "hf",
-    "title": "Time-Series Models in the Streamhouse: A New Frontier and Use Cases",
-    "url": "https://huggingface.co/blog/ibm-research/time-series-powered-streamhouse",
-    "published": "2026-11-18",
-    "published_at": "2026-11-18T15:00:23Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-18T20:33:03Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-184d931227f2504de1",
-    "category": "ai",
-    "source": "OpenAI News",
-    "source_id": "openai",
-    "title": "The Silent Consensus",
-    "url": "https://openai.com/index/the-silent-consensus",
-    "published": "2026-11-18",
-    "published_at": "2026-11-18T10:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-18T20:33:03Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-cae0ebe96330058d23",
-    "category": "finance",
-    "source": "European Central Bank",
-    "source_id": "ecb",
-    "title": "Boris Vujčić: Financial Stability Review - November 2026",
-    "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261118~86f1e8147e.en.pdf",
-    "published": "2026-11-18",
-    "published_at": "2026-11-18T09:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-18T20:33:03Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "finance"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-01f1c87b91ecde2d24",
-    "category": "finance",
-    "source": "European Central Bank",
-    "source_id": "ecb",
-    "title": "Risks from AI valuations, fiscal imbalances and geoeconomic tensions weigh on financial stability outlook",
-    "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261118~83c5c60158.en.html",
-    "published": "2026-11-18",
-    "published_at": "2026-11-18T09:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-18T20:33:03Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "finance"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-67952d9a918d2536a7",
-    "category": "ai",
-    "source": "OpenAI News",
-    "source_id": "openai",
-    "title": "Inside the Codex sandbox",
-    "url": "https://openai.com/index/inside-the-codex-sandbox",
-    "published": "2026-11-18",
-    "published_at": "2026-11-18T08:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-18T20:33:03Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-58da586369f33999eb",
-    "category": "ai",
-    "source": "OpenAI News",
-    "source_id": "openai",
-    "title": "Research acceleration: The jagged frontier",
-    "url": "https://openai.com/index/research-acceleration-jagged-frontier",
-    "published": "2026-11-18",
-    "published_at": "2026-11-18T08:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-19T07:27:28Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-53d809d7420a3923e8",
-    "category": "ai",
-    "source": "OpenAI News",
-    "source_id": "openai",
-    "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
-    "url": "https://openai.com/business/customer-stories/sumitomo-life",
-    "published": "2026-11-18",
-    "published_at": "2026-11-18T08:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-19T07:27:28Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-99be0c0a7e074380d1",
-    "category": "ai",
-    "source": "OpenAI News",
-    "source_id": "openai",
-    "title": "Managing frontier AI risk: From training to deployment",
-    "url": "https://openai.com/index/managing-frontier-ai-risk",
-    "published": "2026-11-18",
-    "published_at": "2026-11-18T06:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-18T20:33:03Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-fb849f3daf520e5486",
-    "category": "engineering",
-    "source": "NASA",
-    "source_id": "nasa",
-    "title": "APOD: 2026 November 18 – An M-class Solar Flare",
-    "url": "https://science.nasa.gov/image-article/apod-2026-november-18-an-m-class-solar-flare",
-    "published": "2026-11-18",
-    "published_at": "2026-11-18T05:05:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-18T07:29:56Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "engineering"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-396f1d2b419af04581",
-    "category": "engineering",
-    "source": "MIT News",
-    "source_id": "mit",
-    "title": "Building blocks for a greener skyline",
-    "url": "https://news.mit.edu/2026/building-blocks-for-greener-skyline-miana-smith-1118",
-    "published": "2026-11-18",
-    "published_at": "2026-11-18T05:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-18T07:29:56Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "engineering"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-a1de396d3910fa2e0f",
-    "category": "ai",
-    "source": "OpenAI News",
-    "source_id": "openai",
-    "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
-    "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
-    "published": "2026-11-18",
-    "published_at": "2026-11-18T00:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-18T20:33:03Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-68ddb817fe4001c0fc",
-    "category": "ai",
-    "source": "OpenAI News",
-    "source_id": "openai",
-    "title": "Advancing chip design with OpenAI models",
-    "url": "https://openai.com/index/advancing-chip-design-with-our-models",
-    "published": "2026-11-18",
-    "published_at": "2026-11-18T00:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-18T20:33:03Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-ec56b5eff9affb1c33",
-    "category": "ai",
-    "source": "Hugging Face",
-    "source_id": "hf",
-    "title": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
-    "url": "https://huggingface.co/blog/moe-expert-streaming",
-    "published": "2026-11-18",
-    "published_at": "2026-11-18T00:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-18T20:33:03Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-5b89a2db7f60ae9099",
-    "category": "ai",
-    "source": "Hugging Face",
-    "source_id": "hf",
-    "title": "Rumble-2-Flash: an open 0.5B speech model for 40+ languages",
-    "url": "https://huggingface.co/blog/rumble-2-flash",
-    "published": "2026-11-18",
-    "published_at": "2026-11-18T00:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-18T20:33:03Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
     ],
     "editorial_status": "Publisher feed · not independently verified"
   }
