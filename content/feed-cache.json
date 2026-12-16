@@ -1,5 +1,341 @@
 [
   {
+    "id": "feed-645cde70c9d96cd2fd",
+    "category": "engineering",
+    "source": "NASA",
+    "source_id": "nasa",
+    "title": "APOD: 2026 December 16 – LBN 777: the Baby Eagle Nebula",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula",
+    "published": "2026-12-16",
+    "published_at": "2026-12-16T05:05:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-16T08:35:29Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "engineering"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-8eab68caa2e1ab4e53",
+    "category": "engineering",
+    "source": "NASA",
+    "source_id": "nasa",
+    "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
+    "url": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation",
+    "published": "2026-12-15",
+    "published_at": "2026-12-15T18:21:41Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-16T08:35:29Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "engineering"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-470c3da240f30e89a1",
+    "category": "ai",
+    "source": "Hugging Face",
+    "source_id": "hf",
+    "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+    "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+    "published": "2026-12-15",
+    "published_at": "2026-12-15T18:00:53Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-16T08:35:29Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "ai"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-4e15380ee7ce05b52c",
+    "category": "ai",
+    "source": "OpenAI News",
+    "source_id": "openai",
+    "title": "The judgement bubble",
+    "url": "https://openai.com/index/the-judgement-bubble",
+    "published": "2026-12-15",
+    "published_at": "2026-12-15T18:00:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-16T08:35:29Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "ai"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-e86aae62215a24bc76",
+    "category": "ai",
+    "source": "OpenAI News",
+    "source_id": "openai",
+    "title": "Dynamic Weird Machine Programming",
+    "url": "https://openai.com/index/dynamic-weird-machine-programming",
+    "published": "2026-12-15",
+    "published_at": "2026-12-15T18:00:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-16T08:35:29Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "ai"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-a1bd67d3452098ef51",
+    "category": "ai",
+    "source": "Google AI",
+    "source_id": "google",
+    "title": "A more helpful creative agent in Google Flow",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
+    "published": "2026-12-15",
+    "published_at": "2026-12-15T18:00:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-16T08:35:29Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "ai"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-a97f5886210b874242",
+    "category": "ai",
+    "source": "Google AI",
+    "source_id": "google",
+    "title": "How Gemini 4 is helping scientists accelerate their research",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
+    "published": "2026-12-15",
+    "published_at": "2026-12-15T17:30:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-16T08:35:29Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "ai"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-7717feae69ab5256b1",
+    "category": "engineering",
+    "source": "MIT News",
+    "source_id": "mit",
+    "title": "Using computational materials science to engineer higher-burnup fuels",
+    "url": "https://news.mit.edu/2026/mack-cleveland-using-computational-materials-science-engineer-higher-burnup-fuels-1215",
+    "published": "2026-12-15",
+    "published_at": "2026-12-15T16:00:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-16T08:35:29Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "engineering"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-cd9a6876b33eb482b9",
+    "category": "engineering",
+    "source": "MIT News",
+    "source_id": "mit",
+    "title": "The era of action for the energy transition",
+    "url": "https://news.mit.edu/2026/era-action-energy-transition-roger-martella-1215",
+    "published": "2026-12-15",
+    "published_at": "2026-12-15T16:00:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-16T08:35:29Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "engineering"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-b0322f4778df8572a9",
+    "category": "ai",
+    "source": "Hugging Face",
+    "source_id": "hf",
+    "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+    "published": "2026-12-15",
+    "published_at": "2026-12-15T15:47:52Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-16T08:35:29Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "ai"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-a83e276b86e0394363",
+    "category": "ai",
+    "source": "Hugging Face",
+    "source_id": "hf",
+    "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+    "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+    "published": "2026-12-15",
+    "published_at": "2026-12-15T15:13:08Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-16T08:35:29Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "ai"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-8ab900543df3dcc01f",
+    "category": "ai",
+    "source": "Google AI",
+    "source_id": "google",
+    "title": "How scientists really use AI, according to new data",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026",
+    "published": "2026-12-15",
+    "published_at": "2026-12-15T15:00:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-16T08:35:29Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "ai"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-37dfd733649cedd59c",
+    "category": "engineering",
+    "source": "NASA",
+    "source_id": "nasa",
+    "title": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
+    "url": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge",
+    "published": "2026-12-15",
+    "published_at": "2026-12-15T14:49:30Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-16T08:35:29Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "engineering"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-b0ddd4a0b8bbb833b4",
+    "category": "ai",
+    "source": "Google AI",
+    "source_id": "google",
+    "title": "3 things we learned from 60 million AI interactions",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026",
+    "published": "2026-12-15",
+    "published_at": "2026-12-15T14:00:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-16T08:35:29Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "ai"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-4e8d7ac29fe69b03c9",
+    "category": "ai",
+    "source": "OpenAI News",
+    "source_id": "openai",
+    "title": "How Meesho lets AI clear low-risk pull requests",
+    "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+    "published": "2026-12-15",
+    "published_at": "2026-12-15T08:00:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-16T08:35:29Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "ai"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-297804c941d40c1c01",
+    "category": "ai",
+    "source": "OpenAI News",
+    "source_id": "openai",
+    "title": "AI use is accelerating. So is the gap between companies.",
+    "url": "https://openai.com/index/enterprise-ai-in-2027",
+    "published": "2026-12-15",
+    "published_at": "2026-12-15T06:00:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-16T08:35:29Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "ai"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
     "id": "feed-19870b5b99e5f9b2e1",
     "category": "engineering",
     "source": "NASA",
@@ -38,6 +374,48 @@
     "kind": "feed",
     "tags": [
       "finance"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-1e8315f87ebad291c6",
+    "category": "ai",
+    "source": "Hugging Face",
+    "source_id": "hf",
+    "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+    "url": "https://huggingface.co/blog/diffusersjs",
+    "published": "2026-12-15",
+    "published_at": "2026-12-15T00:00:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-16T08:35:29Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "ai"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-b8d15c129b8995d54f",
+    "category": "ai",
+    "source": "Hugging Face",
+    "source_id": "hf",
+    "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+    "url": "https://huggingface.co/blog/phonon-small",
+    "published": "2026-12-15",
+    "published_at": "2026-12-15T00:00:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-16T08:35:29Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "ai"
     ],
     "editorial_status": "Publisher feed · not independently verified"
   },
@@ -4658,384 +5036,6 @@
     "kind": "feed",
     "tags": [
       "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-701a571706ec6c00de",
-    "category": "ai",
-    "source": "Hugging Face",
-    "source_id": "hf",
-    "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
-    "url": "https://huggingface.co/blog/harness-adapters-at-scale",
-    "published": "2026-11-20",
-    "published_at": "2026-11-20T00:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-20T20:23:00Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-8145fefb47ff1ca9fa",
-    "category": "ai",
-    "source": "OpenAI News",
-    "source_id": "openai",
-    "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
-    "url": "https://openai.com/business/customer-stories/hebbia",
-    "published": "2026-11-20",
-    "published_at": "2026-11-20T00:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-21T07:10:00Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-091d8212ef272c4559",
-    "category": "engineering",
-    "source": "MIT News",
-    "source_id": "mit",
-    "title": "Ultrasound imaging without the gel",
-    "url": "https://news.mit.edu/2026/ultrasound-imaging-without-gel-1119",
-    "published": "2026-11-19",
-    "published_at": "2026-11-19T19:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-19T20:38:51Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "engineering"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-056cf0b58a3dbace68",
-    "category": "ai",
-    "source": "Google AI",
-    "source_id": "google",
-    "title": "Introducing Tool Retrieval in the Gemini API",
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval",
-    "published": "2026-11-19",
-    "published_at": "2026-11-19T18:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-19T20:38:51Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-63610b904de2950645",
-    "category": "ai",
-    "source": "Google AI",
-    "source_id": "google",
-    "title": "Walter Isaacson on curiosity and creativity in the AI age.",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson",
-    "published": "2026-11-19",
-    "published_at": "2026-11-19T17:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-19T20:38:51Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-4ccd1aa0a4d5150142",
-    "category": "engineering",
-    "source": "NASA",
-    "source_id": "nasa",
-    "title": "NASA Science Data Powers New Method to Discover Hard-to-Find Pulsars",
-    "url": "https://science.nasa.gov/open-science/fermi-data-pulsar-discovery",
-    "published": "2026-11-19",
-    "published_at": "2026-11-19T15:33:55Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-19T20:38:51Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "engineering"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-4401efb7dba1efc9a9",
-    "category": "engineering",
-    "source": "NASA",
-    "source_id": "nasa",
-    "title": "NASA Conducts Latest RS-25 Engine Test in Support of Future Artemis Missions",
-    "url": "https://www.nasa.gov/image-article/latest-rs-25-engine-test-in-support-of-future-artemis-missions",
-    "published": "2026-11-19",
-    "published_at": "2026-11-19T14:44:39Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-19T20:38:51Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "engineering"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-54060f0c128ced0797",
-    "category": "engineering",
-    "source": "NASA",
-    "source_id": "nasa",
-    "title": "NASA’s Voyager 1 Makes History Reaching One Light-Day From Earth",
-    "url": "https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth",
-    "published": "2026-11-19",
-    "published_at": "2026-11-19T14:31:15Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-19T20:38:51Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "engineering"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-9342dbf934e428aa00",
-    "category": "ai",
-    "source": "OpenAI News",
-    "source_id": "openai",
-    "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
-    "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
-    "published": "2026-11-19",
-    "published_at": "2026-11-19T08:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-19T20:38:51Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-7050bc9bb18cc80eaa",
-    "category": "engineering",
-    "source": "NASA",
-    "source_id": "nasa",
-    "title": "APOD: 2026 November 19 – The Horsehead and Flame Nebulas",
-    "url": "https://science.nasa.gov/image-article/apod-2026-november-19-the-horsehead-and-flame-nebulas",
-    "published": "2026-11-19",
-    "published_at": "2026-11-19T05:05:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-19T20:38:51Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "engineering"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-a890a236270cc5e318",
-    "category": "ai",
-    "source": "OpenAI News",
-    "source_id": "openai",
-    "title": "Deploying Daybreak Red",
-    "url": "https://openai.com/business/learn/deploying-daybreak-red",
-    "published": "2026-11-19",
-    "published_at": "2026-11-19T00:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-20T07:18:03Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-17b7a2b39f098895a2",
-    "category": "ai",
-    "source": "OpenAI News",
-    "source_id": "openai",
-    "title": "See PR scans in action",
-    "url": "https://openai.com/business/learn/pr-scans-demo",
-    "published": "2026-11-19",
-    "published_at": "2026-11-19T00:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-20T07:18:03Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-82fe289fe466dcc1d4",
-    "category": "ai",
-    "source": "OpenAI News",
-    "source_id": "openai",
-    "title": "Explore the Codex Security Plugin",
-    "url": "https://openai.com/business/learn/codex-security-plugin-demo",
-    "published": "2026-11-19",
-    "published_at": "2026-11-19T00:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-20T07:18:03Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-da30645137037f0052",
-    "category": "ai",
-    "source": "OpenAI News",
-    "source_id": "openai",
-    "title": "Get started with Daybreak Blue",
-    "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
-    "published": "2026-11-19",
-    "published_at": "2026-11-19T00:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-20T07:18:03Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-f0b81ce3c146128806",
-    "category": "ai",
-    "source": "Hugging Face",
-    "source_id": "hf",
-    "title": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
-    "url": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
-    "published": "2026-11-18",
-    "published_at": "2026-11-18T19:54:56Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-18T20:33:03Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-f4d5cc76792a20c67b",
-    "category": "engineering",
-    "source": "MIT News",
-    "source_id": "mit",
-    "title": "This featherweight, flying robot carries its own sensors and computers",
-    "url": "https://news.mit.edu/2026/featherweight-flying-robot-carries-its-own-sensors-and-computers-1118",
-    "published": "2026-11-18",
-    "published_at": "2026-11-18T19:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-18T20:33:03Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "engineering"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-e55c8f2df06c07ffc9",
-    "category": "ai",
-    "source": "Hugging Face",
-    "source_id": "hf",
-    "title": "Why your fine-tuning job takes longer than the FLOPs say",
-    "url": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
-    "published": "2026-11-18",
-    "published_at": "2026-11-18T18:53:43Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-18T20:33:03Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-ab277d730263b66d7f",
-    "category": "engineering",
-    "source": "NASA",
-    "source_id": "nasa",
-    "title": "NASA Announces Mid-Power Electric Rocket Challenge for US Companies",
-    "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-announces-mid-power-electric-rocket-challenge-for-us-companies",
-    "published": "2026-11-18",
-    "published_at": "2026-11-18T18:12:32Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-19T20:38:51Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "engineering"
     ],
     "editorial_status": "Publisher feed · not independently verified"
   }
