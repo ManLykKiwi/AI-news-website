@@ -1,5 +1,110 @@
 [
   {
+    "id": "feed-dff91f72ffcd7c4810",
+    "category": "engineering",
+    "source": "NASA",
+    "source_id": "nasa",
+    "title": "OSIRIS-APEX Sees Earth from a Distance",
+    "url": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance",
+    "published": "2026-12-16",
+    "published_at": "2026-12-16T16:45:01Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-16T21:04:58Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "engineering"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-618aa215d5b135cb48",
+    "category": "engineering",
+    "source": "NASA",
+    "source_id": "nasa",
+    "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
+    "url": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt",
+    "published": "2026-12-16",
+    "published_at": "2026-12-16T16:00:54Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-16T21:04:58Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "engineering"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-624afa75f327c5f9ad",
+    "category": "ai",
+    "source": "Google AI",
+    "source_id": "google",
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+    "published": "2026-12-16",
+    "published_at": "2026-12-16T16:00:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-16T21:04:58Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "ai"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-79acbd160b32e63cb3",
+    "category": "engineering",
+    "source": "NASA",
+    "source_id": "nasa",
+    "title": "NASA’s Hubble Catches an Exploding Star",
+    "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star",
+    "published": "2026-12-16",
+    "published_at": "2026-12-16T13:06:22Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-16T21:04:58Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "engineering"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-b274f631b75044d1db",
+    "category": "ai",
+    "source": "Hugging Face",
+    "source_id": "hf",
+    "title": "Hugging Face Memo Series",
+    "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+    "published": "2026-12-16",
+    "published_at": "2026-12-16T12:20:44Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-16T21:04:58Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "ai"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
     "id": "feed-645cde70c9d96cd2fd",
     "category": "engineering",
     "source": "NASA",
@@ -17,6 +122,69 @@
     "kind": "feed",
     "tags": [
       "engineering"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-b9e09e746230010f27",
+    "category": "ai",
+    "source": "OpenAI News",
+    "source_id": "openai",
+    "title": "How Deutsche Telekom turns conversation into connection",
+    "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+    "published": "2026-12-16",
+    "published_at": "2026-12-16T00:00:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-16T21:04:58Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "ai"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-620dd4cd8a62a45fc0",
+    "category": "ai",
+    "source": "OpenAI News",
+    "source_id": "openai",
+    "title": "How Brex is testing Daybreak to speed up security reviews",
+    "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+    "published": "2026-12-16",
+    "published_at": "2026-12-16T00:00:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-16T21:04:58Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "ai"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-21f8014500f758da61",
+    "category": "ai",
+    "source": "Hugging Face",
+    "source_id": "hf",
+    "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+    "url": "https://huggingface.co/blog/tokenizers-v1-release",
+    "published": "2026-12-16",
+    "published_at": "2026-12-16T00:00:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-16T21:04:58Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "ai"
     ],
     "editorial_status": "Publisher feed · not independently verified"
   },
@@ -4868,174 +5036,6 @@
     "kind": "feed",
     "tags": [
       "engineering"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-146e3617066e39bdca",
-    "category": "engineering",
-    "source": "NASA",
-    "source_id": "nasa",
-    "title": "New NASA Seed Funding Primes Small Businesses for Innovation",
-    "url": "https://www.nasa.gov/directorates/rtmd/new-nasa-seed-funding-primes-small-businesses-for-innovation",
-    "published": "2026-11-20",
-    "published_at": "2026-11-20T20:46:14Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-21T07:10:00Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "engineering"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-d63545ee50582dd078",
-    "category": "engineering",
-    "source": "NASA",
-    "source_id": "nasa",
-    "title": "NASA Honor Awards Ceremony Recognizes Employees at Stennis Space Center",
-    "url": "https://www.nasa.gov/centers-and-facilities/stennis/honor-awards-ceremony-at-stennis",
-    "published": "2026-11-20",
-    "published_at": "2026-11-20T16:27:46Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-20T20:23:00Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "engineering"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-7bd5c1a01e3528cc5c",
-    "category": "engineering",
-    "source": "NASA",
-    "source_id": "nasa",
-    "title": "NASA’s Curiosity Mars Rover Collects Samples",
-    "url": "https://www.nasa.gov/image-article/nasas-curiosity-mars-rover-collects-samples",
-    "published": "2026-11-20",
-    "published_at": "2026-11-20T15:53:24Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-20T20:23:00Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "engineering"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-7ad44f990f0c53ef2e",
-    "category": "ai",
-    "source": "OpenAI News",
-    "source_id": "openai",
-    "title": "Combatting adversarial distillation",
-    "url": "https://openai.com/index/combatting-adversarial-distillation",
-    "published": "2026-11-20",
-    "published_at": "2026-11-20T10:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-20T20:23:00Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-e6c33934d167226da4",
-    "category": "finance",
-    "source": "European Central Bank",
-    "source_id": "ecb",
-    "title": "Christine Lagarde: Acting in time",
-    "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261120~e52bcc4db2.en.html",
-    "published": "2026-11-20",
-    "published_at": "2026-11-20T08:30:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-20T20:23:00Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "finance"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-c1c4abb28a31401638",
-    "category": "engineering",
-    "source": "NASA",
-    "source_id": "nasa",
-    "title": "APOD: 2026 November 20 – V-G-R",
-    "url": "https://science.nasa.gov/image-article/apod-2026-november-20-v-g-r",
-    "published": "2026-11-20",
-    "published_at": "2026-11-20T05:05:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-20T07:18:03Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "engineering"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-c1a2af93db54bfcf7c",
-    "category": "ai",
-    "source": "OpenAI News",
-    "source_id": "openai",
-    "title": "Can AI help scientists identify promising drug candidates?",
-    "url": "https://openai.com/index/introducing-medchembench",
-    "published": "2026-11-20",
-    "published_at": "2026-11-20T00:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-20T20:23:00Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-824c03b970f1dc58ca",
-    "category": "ai",
-    "source": "Hugging Face",
-    "source_id": "hf",
-    "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
-    "url": "https://huggingface.co/blog/inkling2mini",
-    "published": "2026-11-20",
-    "published_at": "2026-11-20T00:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-20T20:23:00Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
     ],
     "editorial_status": "Publisher feed · not independently verified"
   }
