@@ -42,6 +42,27 @@
     "editorial_status": "Publisher feed · not independently verified"
   },
   {
+    "id": "feed-a9e79e8ade0e86345d",
+    "category": "ai",
+    "source": "OpenAI News",
+    "source_id": "openai",
+    "title": "PerfectTed is making AI everyone’s advantage",
+    "url": "https://openai.com/business/customer-stories/perfectted",
+    "published": "2026-12-17",
+    "published_at": "2026-12-17T00:00:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-17T13:08:15Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "ai"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
     "id": "feed-dff91f72ffcd7c4810",
     "category": "engineering",
     "source": "NASA",
@@ -5015,27 +5036,6 @@
     "kind": "feed",
     "tags": [
       "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-04d6e4f4006f92dafe",
-    "category": "engineering",
-    "source": "NASA",
-    "source_id": "nasa",
-    "title": "APOD: 2026 November 21 – Voyager’s Neptune",
-    "url": "https://science.nasa.gov/image-article/apod-2026-november-21-voyagers-neptune",
-    "published": "2026-11-21",
-    "published_at": "2026-11-21T05:05:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-21T07:10:00Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "engineering"
     ],
     "editorial_status": "Publisher feed · not independently verified"
   }
