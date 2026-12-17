@@ -1,5 +1,47 @@
 [
   {
+    "id": "feed-69c0e74063944e65ec",
+    "category": "engineering",
+    "source": "NASA",
+    "source_id": "nasa",
+    "title": "APOD: 2026 December 17 – Geminids Between Winter Walnut Trees",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees",
+    "published": "2026-12-17",
+    "published_at": "2026-12-17T05:05:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-17T05:54:09Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "engineering"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-7a76077e391f5d92cd",
+    "category": "engineering",
+    "source": "MIT News",
+    "source_id": "mit",
+    "title": "From waste to walls: Growing buildings out of seaweed",
+    "url": "https://news.mit.edu/2026/waste-walls-growing-buildings-out-seaweed-1217",
+    "published": "2026-12-17",
+    "published_at": "2026-12-17T05:00:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-17T05:54:09Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "engineering"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
     "id": "feed-dff91f72ffcd7c4810",
     "category": "engineering",
     "source": "NASA",
@@ -4985,48 +5027,6 @@
     "url": "https://science.nasa.gov/image-article/apod-2026-november-21-voyagers-neptune",
     "published": "2026-11-21",
     "published_at": "2026-11-21T05:05:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-21T07:10:00Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "engineering"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-ae2fa72331269d9e6a",
-    "category": "engineering",
-    "source": "NASA",
-    "source_id": "nasa",
-    "title": "Curiosity Spots Drifting Twilight Clouds",
-    "url": "https://science.nasa.gov/photojournal/curiosity-spots-drifting-twilight-clouds",
-    "published": "2026-11-20",
-    "published_at": "2026-11-20T22:27:05Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-21T07:10:00Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "engineering"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-06caffa3d555e0aec6",
-    "category": "engineering",
-    "source": "MIT News",
-    "source_id": "mit",
-    "title": "A tiny superconducting sandwich could help computers use less energy",
-    "url": "https://news.mit.edu/2026/tiny-superconducting-sandwich-could-help-computers-use-less-energy-1120",
-    "published": "2026-11-20",
-    "published_at": "2026-11-20T21:00:00Z",
     "date_kind": "publisher publication date",
     "first_seen": "2026-11-21T07:10:00Z",
     "summary": "",
