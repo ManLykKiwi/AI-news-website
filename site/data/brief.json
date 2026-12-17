@@ -250,6 +250,195 @@
       "featured": false
     },
     {
+      "id": "feed-2f65a45962fd61884d",
+      "category": "engineering",
+      "source": "MIT News",
+      "source_id": "mit",
+      "title": "Gang Chen delivers 2026 Dresselhaus Lecture on thermal materials research",
+      "url": "https://news.mit.edu/2026/gang-chen-delivers-dresselhaus-lecture-thermal-materials-1217",
+      "published": "2026-12-17",
+      "published_at": "2026-12-17T21:40:00Z",
+      "date_kind": "publisher publication date",
+      "first_seen": "2026-12-17T22:07:25Z",
+      "summary": "",
+      "why": "",
+      "technical": "",
+      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+      "kind": "feed",
+      "tags": [
+        "engineering"
+      ],
+      "editorial_status": "Publisher feed · not independently verified"
+    },
+    {
+      "id": "feed-26040c66e29ca44492",
+      "category": "ai",
+      "source": "Hugging Face",
+      "source_id": "hf",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "published": "2026-12-17",
+      "published_at": "2026-12-17T19:24:18Z",
+      "date_kind": "publisher publication date",
+      "first_seen": "2026-12-17T22:07:25Z",
+      "summary": "",
+      "why": "",
+      "technical": "",
+      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+      "kind": "feed",
+      "tags": [
+        "ai"
+      ],
+      "editorial_status": "Publisher feed · not independently verified"
+    },
+    {
+      "id": "feed-ee706ac258555a120e",
+      "category": "ai",
+      "source": "Hugging Face",
+      "source_id": "hf",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "published": "2026-12-17",
+      "published_at": "2026-12-17T17:52:43Z",
+      "date_kind": "publisher publication date",
+      "first_seen": "2026-12-17T22:07:25Z",
+      "summary": "",
+      "why": "",
+      "technical": "",
+      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+      "kind": "feed",
+      "tags": [
+        "ai"
+      ],
+      "editorial_status": "Publisher feed · not independently verified"
+    },
+    {
+      "id": "feed-87588e29dd0215bb95",
+      "category": "ai",
+      "source": "OpenAI News",
+      "source_id": "openai",
+      "title": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report",
+      "published": "2026-12-17",
+      "published_at": "2026-12-17T17:00:00Z",
+      "date_kind": "publisher publication date",
+      "first_seen": "2026-12-17T22:07:25Z",
+      "summary": "",
+      "why": "",
+      "technical": "",
+      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+      "kind": "feed",
+      "tags": [
+        "ai"
+      ],
+      "editorial_status": "Publisher feed · not independently verified"
+    },
+    {
+      "id": "feed-4b512fbdde871c8448",
+      "category": "ai",
+      "source": "Google AI",
+      "source_id": "google",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
+      "published": "2026-12-17",
+      "published_at": "2026-12-17T17:00:00Z",
+      "date_kind": "publisher publication date",
+      "first_seen": "2026-12-17T22:07:25Z",
+      "summary": "",
+      "why": "",
+      "technical": "",
+      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+      "kind": "feed",
+      "tags": [
+        "ai"
+      ],
+      "editorial_status": "Publisher feed · not independently verified"
+    },
+    {
+      "id": "feed-78f8c504bb7bc87e0a",
+      "category": "ai",
+      "source": "Google AI",
+      "source_id": "google",
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app",
+      "published": "2026-12-17",
+      "published_at": "2026-12-17T17:00:00Z",
+      "date_kind": "publisher publication date",
+      "first_seen": "2026-12-17T22:07:25Z",
+      "summary": "",
+      "why": "",
+      "technical": "",
+      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+      "kind": "feed",
+      "tags": [
+        "ai"
+      ],
+      "editorial_status": "Publisher feed · not independently verified"
+    },
+    {
+      "id": "feed-062e90642250e23d20",
+      "category": "engineering",
+      "source": "NASA",
+      "source_id": "nasa",
+      "title": "NASA Updates Exploration Architecture to Align with Space Policy",
+      "url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy",
+      "published": "2026-12-17",
+      "published_at": "2026-12-17T16:52:46Z",
+      "date_kind": "publisher publication date",
+      "first_seen": "2026-12-17T22:07:25Z",
+      "summary": "",
+      "why": "",
+      "technical": "",
+      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+      "kind": "feed",
+      "tags": [
+        "engineering"
+      ],
+      "editorial_status": "Publisher feed · not independently verified"
+    },
+    {
+      "id": "feed-9c77a1b5e0b6291529",
+      "category": "ai",
+      "source": "Google AI",
+      "source_id": "google",
+      "title": "What artists taught us about creative tools in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026",
+      "published": "2026-12-17",
+      "published_at": "2026-12-17T14:00:00Z",
+      "date_kind": "publisher publication date",
+      "first_seen": "2026-12-17T22:07:25Z",
+      "summary": "",
+      "why": "",
+      "technical": "",
+      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+      "kind": "feed",
+      "tags": [
+        "ai"
+      ],
+      "editorial_status": "Publisher feed · not independently verified"
+    },
+    {
+      "id": "feed-1c186776980674c942",
+      "category": "finance",
+      "source": "European Central Bank",
+      "source_id": "ecb",
+      "title": "Monetary policy decisions",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+      "published": "2026-12-17",
+      "published_at": "2026-12-17T13:15:00Z",
+      "date_kind": "publisher publication date",
+      "first_seen": "2026-12-17T22:07:25Z",
+      "summary": "",
+      "why": "",
+      "technical": "",
+      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+      "kind": "feed",
+      "tags": [
+        "finance"
+      ],
+      "editorial_status": "Publisher feed · not independently verified"
+    },
+    {
       "id": "feed-69c0e74063944e65ec",
       "category": "engineering",
       "source": "NASA",
@@ -302,6 +491,48 @@
       "published_at": "2026-12-17T00:00:00Z",
       "date_kind": "publisher publication date",
       "first_seen": "2026-12-17T13:08:15Z",
+      "summary": "",
+      "why": "",
+      "technical": "",
+      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+      "kind": "feed",
+      "tags": [
+        "ai"
+      ],
+      "editorial_status": "Publisher feed · not independently verified"
+    },
+    {
+      "id": "feed-995fb32450b59999ef",
+      "category": "ai",
+      "source": "Hugging Face",
+      "source_id": "hf",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "published": "2026-12-17",
+      "published_at": "2026-12-17T00:00:00Z",
+      "date_kind": "publisher publication date",
+      "first_seen": "2026-12-17T22:07:25Z",
+      "summary": "",
+      "why": "",
+      "technical": "",
+      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+      "kind": "feed",
+      "tags": [
+        "ai"
+      ],
+      "editorial_status": "Publisher feed · not independently verified"
+    },
+    {
+      "id": "feed-41ca1e71c1d1023b9e",
+      "category": "ai",
+      "source": "Hugging Face",
+      "source_id": "hf",
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "published": "2026-12-17",
+      "published_at": "2026-12-17T00:00:00Z",
+      "date_kind": "publisher publication date",
+      "first_seen": "2026-12-17T22:07:25Z",
       "summary": "",
       "why": "",
       "technical": "",
@@ -5057,237 +5288,6 @@
         "ai"
       ],
       "editorial_status": "Publisher feed · not independently verified"
-    },
-    {
-      "id": "feed-4f5fe20de68e9dfdec",
-      "category": "ai",
-      "source": "Google AI",
-      "source_id": "google",
-      "title": "A more tailored Google Search that’s uniquely yours",
-      "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps",
-      "published": "2026-11-23",
-      "published_at": "2026-11-23T17:00:00Z",
-      "date_kind": "publisher publication date",
-      "first_seen": "2026-11-23T23:54:45Z",
-      "summary": "",
-      "why": "",
-      "technical": "",
-      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-      "kind": "feed",
-      "tags": [
-        "ai"
-      ],
-      "editorial_status": "Publisher feed · not independently verified"
-    },
-    {
-      "id": "feed-9f91174a0be70691ec",
-      "category": "finance",
-      "source": "European Central Bank",
-      "source_id": "ecb",
-      "title": "Philip R. Lane: Climate change and monetary policy",
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261123~b5816801a0.en.pdf",
-      "published": "2026-11-23",
-      "published_at": "2026-11-23T14:30:00Z",
-      "date_kind": "publisher publication date",
-      "first_seen": "2026-11-23T23:54:45Z",
-      "summary": "",
-      "why": "",
-      "technical": "",
-      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-      "kind": "feed",
-      "tags": [
-        "finance"
-      ],
-      "editorial_status": "Publisher feed · not independently verified"
-    },
-    {
-      "id": "feed-fcdf24928d9144fa72",
-      "category": "finance",
-      "source": "European Central Bank",
-      "source_id": "ecb",
-      "title": "ECB expands acceptance of DLT-based assets as eligible Eurosystem collateral",
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261123~76b6f57b74.en.html",
-      "published": "2026-11-23",
-      "published_at": "2026-11-23T10:00:00Z",
-      "date_kind": "publisher publication date",
-      "first_seen": "2026-11-23T23:54:45Z",
-      "summary": "",
-      "why": "",
-      "technical": "",
-      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-      "kind": "feed",
-      "tags": [
-        "finance"
-      ],
-      "editorial_status": "Publisher feed · not independently verified"
-    },
-    {
-      "id": "feed-10878202550bbbf922",
-      "category": "ai",
-      "source": "OpenAI News",
-      "source_id": "openai",
-      "title": "Connected intelligence for in-house legal",
-      "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
-      "published": "2026-11-23",
-      "published_at": "2026-11-23T08:00:00Z",
-      "date_kind": "publisher publication date",
-      "first_seen": "2026-11-23T23:54:45Z",
-      "summary": "",
-      "why": "",
-      "technical": "",
-      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-      "kind": "feed",
-      "tags": [
-        "ai"
-      ],
-      "editorial_status": "Publisher feed · not independently verified"
-    },
-    {
-      "id": "feed-1259b534687dd8b317",
-      "category": "ai",
-      "source": "OpenAI News",
-      "source_id": "openai",
-      "title": "Richpanel helps companies automate 50% of support in 30 days",
-      "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-      "published": "2026-11-23",
-      "published_at": "2026-11-23T08:00:00Z",
-      "date_kind": "publisher publication date",
-      "first_seen": "2026-11-23T23:54:45Z",
-      "summary": "",
-      "why": "",
-      "technical": "",
-      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-      "kind": "feed",
-      "tags": [
-        "ai"
-      ],
-      "editorial_status": "Publisher feed · not independently verified"
-    },
-    {
-      "id": "feed-18d2d15197a71813b9",
-      "category": "engineering",
-      "source": "NASA",
-      "source_id": "nasa",
-      "title": "APOD: 2026 November 23 – The Emergence of Dark Nebula Lynds 1251",
-      "url": "https://science.nasa.gov/image-article/apod-2026-november-23-the-emergence-of-dark-nebula-lynds-1251",
-      "published": "2026-11-23",
-      "published_at": "2026-11-23T05:05:00Z",
-      "date_kind": "publisher publication date",
-      "first_seen": "2026-11-23T07:40:49Z",
-      "summary": "",
-      "why": "",
-      "technical": "",
-      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-      "kind": "feed",
-      "tags": [
-        "engineering"
-      ],
-      "editorial_status": "Publisher feed · not independently verified"
-    },
-    {
-      "id": "feed-e652a8cea996485194",
-      "category": "engineering",
-      "source": "MIT News",
-      "source_id": "mit",
-      "title": "AI-driven technique could help engineers design analog chips faster and with less expense",
-      "url": "https://news.mit.edu/2026/ai-driven-technique-could-help-engineers-design-analog-chips-faster-and-less-expensive-1123",
-      "published": "2026-11-23",
-      "published_at": "2026-11-23T05:00:00Z",
-      "date_kind": "publisher publication date",
-      "first_seen": "2026-11-23T07:40:49Z",
-      "summary": "",
-      "why": "",
-      "technical": "",
-      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-      "kind": "feed",
-      "tags": [
-        "engineering"
-      ],
-      "editorial_status": "Publisher feed · not independently verified"
-    },
-    {
-      "id": "feed-00d52199bef25f9eda",
-      "category": "ai",
-      "source": "Hugging Face",
-      "source_id": "hf",
-      "title": "How to build and maintain an agentic evaluation",
-      "url": "https://huggingface.co/blog/agentic-evals",
-      "published": "2026-11-23",
-      "published_at": "2026-11-23T00:00:00Z",
-      "date_kind": "publisher publication date",
-      "first_seen": "2026-11-23T23:54:45Z",
-      "summary": "",
-      "why": "",
-      "technical": "",
-      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-      "kind": "feed",
-      "tags": [
-        "ai"
-      ],
-      "editorial_status": "Publisher feed · not independently verified"
-    },
-    {
-      "id": "feed-9922f026851241ecf3",
-      "category": "engineering",
-      "source": "NASA",
-      "source_id": "nasa",
-      "title": "65 Years of Human Spaceflight at NASA Johnson",
-      "url": "https://www.nasa.gov/centers-and-facilities/johnson/65-years-of-human-spaceflight-at-nasa-johnson",
-      "published": "2026-11-22",
-      "published_at": "2026-11-22T19:13:25Z",
-      "date_kind": "publisher publication date",
-      "first_seen": "2026-11-22T19:42:06Z",
-      "summary": "",
-      "why": "",
-      "technical": "",
-      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-      "kind": "feed",
-      "tags": [
-        "engineering"
-      ],
-      "editorial_status": "Publisher feed · not independently verified"
-    },
-    {
-      "id": "feed-f5ce4a0fe482d320ff",
-      "category": "engineering",
-      "source": "NASA",
-      "source_id": "nasa",
-      "title": "APOD: 2026 November 22 – Swirls and Colors on Jupiter from Juno",
-      "url": "https://science.nasa.gov/image-article/apod-2026-november-22-swirls-and-colors-on-jupiter-from-juno",
-      "published": "2026-11-22",
-      "published_at": "2026-11-22T05:05:00Z",
-      "date_kind": "publisher publication date",
-      "first_seen": "2026-11-22T06:50:05Z",
-      "summary": "",
-      "why": "",
-      "technical": "",
-      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-      "kind": "feed",
-      "tags": [
-        "engineering"
-      ],
-      "editorial_status": "Publisher feed · not independently verified"
-    },
-    {
-      "id": "feed-1a10f1676d46fc01a9",
-      "category": "ai",
-      "source": "OpenAI News",
-      "source_id": "openai",
-      "title": "Perplexity and Intelligence",
-      "url": "https://openai.com/index/perplexity-and-intelligence",
-      "published": "2026-11-22",
-      "published_at": "2026-11-22T00:00:00Z",
-      "date_kind": "publisher publication date",
-      "first_seen": "2026-11-22T19:42:06Z",
-      "summary": "",
-      "why": "",
-      "technical": "",
-      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-      "kind": "feed",
-      "tags": [
-        "ai"
-      ],
-      "editorial_status": "Publisher feed · not independently verified"
     }
   ],
   "lessons": [
@@ -5952,57 +5952,57 @@
     }
   ],
   "update": {
-    "last_attempt": "2026-12-17T13:08:15Z",
-    "last_success": "2026-12-17T13:08:15Z",
+    "last_attempt": "2026-12-17T22:07:25Z",
+    "last_success": "2026-12-17T22:07:25Z",
     "success_count": 7,
     "failure_count": 1,
     "feeds": [
       {
         "id": "openai",
-        "attempted": "2026-12-17T13:08:15Z",
+        "attempted": "2026-12-17T22:07:25Z",
         "ok": true,
         "items": 12
       },
       {
         "id": "google",
-        "attempted": "2026-12-17T13:08:15Z",
+        "attempted": "2026-12-17T22:07:25Z",
         "ok": true,
         "items": 12
       },
       {
         "id": "hf",
-        "attempted": "2026-12-17T13:08:15Z",
+        "attempted": "2026-12-17T22:07:25Z",
         "ok": true,
         "items": 8
       },
       {
         "id": "nasa",
-        "attempted": "2026-12-17T13:08:15Z",
+        "attempted": "2026-12-17T22:07:25Z",
         "ok": true,
-        "items": 5
+        "items": 4
       },
       {
         "id": "esa",
-        "attempted": "2026-12-17T13:08:15Z",
+        "attempted": "2026-12-17T22:07:25Z",
         "ok": false,
         "items": 0,
         "error": "HTTP 404; source may restrict automated access"
       },
       {
         "id": "mit",
-        "attempted": "2026-12-17T13:08:15Z",
+        "attempted": "2026-12-17T22:07:25Z",
         "ok": true,
         "items": 10
       },
       {
         "id": "ecb",
-        "attempted": "2026-12-17T13:08:15Z",
+        "attempted": "2026-12-17T22:07:25Z",
         "ok": true,
         "items": 12
       },
       {
         "id": "bis",
-        "attempted": "2026-12-17T13:08:15Z",
+        "attempted": "2026-12-17T22:07:25Z",
         "ok": true,
         "items": 6
       }
@@ -6011,23 +6011,23 @@
       {
         "id": "chat-release",
         "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-        "attempted": "2026-12-17T13:08:15Z",
+        "attempted": "2026-12-17T22:07:25Z",
         "ok": true,
-        "changed": true,
+        "changed": false,
         "baseline": false,
-        "checked_at": "2026-12-17T13:08:15Z",
+        "checked_at": "2026-12-17T22:07:25Z",
         "digest": "c017dbb4aeb77b066c14ce2865dc255a589ea257fb090a6b3f325df49de52ed9",
-        "text_sample": "ChatGPT release notes | OpenAI Help Center ChatGPT release notes Review the latest updates and release notes for ChatGPT. Updated: 2 days ago December 15, 2026 Email your dot on Ch",
+        "text_sample": "ChatGPT release notes | OpenAI Help Center ChatGPT release notes Review the latest updates and release notes for ChatGPT. Updated: 3 hours ago December 15, 2026 Email your dot on C",
         "changed_at": "2026-12-17T13:08:15Z"
       },
       {
         "id": "plugins",
         "url": "https://help.openai.com/en/articles/20001256-plugins-in-chatgpt",
-        "attempted": "2026-12-17T13:08:15Z",
+        "attempted": "2026-12-17T22:07:25Z",
         "ok": true,
         "changed": false,
         "baseline": false,
-        "checked_at": "2026-12-17T13:08:15Z",
+        "checked_at": "2026-12-17T22:07:25Z",
         "digest": "cd6a0c5d1f27f4ed44e4b1645d1b8ab6b184a022e1104bf9c4dde1108db8c9ad",
         "text_sample": "Plugins in ChatGPT | OpenAI Help Center Plugins in ChatGPT Learn how plugins work in ChatGPT Chat, Work, and Codex, how to install them, and how connected apps and workspace settin",
         "changed_at": "2026-12-15T13:57:30Z"
@@ -6035,31 +6035,31 @@
       {
         "id": "model-guide",
         "url": "https://developers.openai.com/api/docs/guides/latest-model",
-        "attempted": "2026-12-17T13:08:15Z",
+        "attempted": "2026-12-17T22:07:25Z",
         "ok": true,
-        "changed": false,
+        "changed": true,
         "baseline": false,
-        "checked_at": "2026-12-17T13:08:15Z",
-        "digest": "83ca75e94034d421cee1a9b309c69c0e1ac60c1b21e3b9566fd94d7b0f59eb06",
+        "checked_at": "2026-12-17T22:07:25Z",
+        "digest": "2868fd9afe83d93c67dd3bf9c2f0509b2d7468c66ec786a86149ab699128e3ed",
         "text_sample": "Using GPT-6.3 | OpenAI API For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending .md to the page URL. Search the ",
-        "changed_at": "2026-12-17T05:54:09Z"
+        "changed_at": "2026-12-17T22:07:25Z"
       },
       {
         "id": "agents-doc",
         "url": "https://developers.openai.com/api/docs/guides/agents",
-        "attempted": "2026-12-17T13:08:15Z",
+        "attempted": "2026-12-17T22:07:25Z",
         "ok": true,
-        "changed": false,
+        "changed": true,
         "baseline": false,
-        "checked_at": "2026-12-17T13:08:15Z",
-        "digest": "740205fef0756b35af00204fc7ae4cbe316a0fb0d09e2027835e6ea286158d23",
+        "checked_at": "2026-12-17T22:07:25Z",
+        "digest": "f21bcf54f6b7fc0f71517cf0e13acdcd929ab96f5c866199de70b9cb5b3850fa",
         "text_sample": "Agents | OpenAI API For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending .md to the page URL. Search the API doc",
-        "changed_at": "2026-12-17T05:54:09Z"
+        "changed_at": "2026-12-17T22:07:25Z"
       },
       {
         "id": "model-spec",
         "url": "https://model-spec.openai.com/",
-        "attempted": "2026-12-17T13:08:15Z",
+        "attempted": "2026-12-17T22:07:25Z",
         "ok": false,
         "changed": false,
         "baseline": false,
@@ -6068,14 +6068,14 @@
       {
         "id": "all-releases",
         "url": "https://openai.com/products/release-notes/",
-        "attempted": "2026-12-17T13:08:15Z",
+        "attempted": "2026-12-17T22:07:25Z",
         "ok": true,
-        "changed": false,
+        "changed": true,
         "baseline": false,
-        "checked_at": "2026-12-17T13:08:15Z",
-        "digest": "532db7ae3a5be0c8506bab770d7890c4ae8e2377477985c61ebfa6724bbe12bd",
-        "text_sample": "Release Notes | OpenAI OpenAI Release notes Copy RSS feed URL All ChatGPT Codex API Filter Sort Dec 15, 2026 ChatGPT GA Share Email your dot on ChatGPT Plus We’re rolling out email",
-        "changed_at": "2026-12-16T21:04:58Z"
+        "checked_at": "2026-12-17T22:07:25Z",
+        "digest": "b3f1fe5e0c52cdfb6941109269c241454935693fab64859531c878546a15270b",
+        "text_sample": "Release Notes | OpenAI OpenAI Release notes Copy RSS feed URL All ChatGPT Codex API Filter Sort Dec 16, 2026 ChatGPT GA Share Use multiple identity providers for single sign-on Glo",
+        "changed_at": "2026-12-17T22:07:25Z"
       }
     ],
     "summary_mode": "off",
