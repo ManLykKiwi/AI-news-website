@@ -1,5 +1,26 @@
 [
   {
+    "id": "feed-1034956f8fa3a1d252",
+    "category": "finance",
+    "source": "European Central Bank",
+    "source_id": "ecb",
+    "title": "ECB wage tracker at 2.7% in 2027",
+    "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
+    "published": "2026-12-18",
+    "published_at": "2026-12-18T09:00:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-18T12:47:44Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "finance"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
     "id": "feed-bfb1dfb3f52ab1a91d",
     "category": "ai",
     "source": "Hugging Face",
@@ -17,6 +38,27 @@
     "kind": "feed",
     "tags": [
       "ai"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-3c3dcd60cb2974f7c9",
+    "category": "finance",
+    "source": "Bank for International Settlements",
+    "source_id": "bis",
+    "title": "Statement from Fabio Panetta, Chair of the BIS Board, on the confirmation of Pablo Hernández de Cos as European Central Bank President",
+    "url": "https://www.bis.org/media-releases/20261218-statement-fabio-panetta-chair-bis-board-confirmation-pablo-hernandez-de-cos-european-central",
+    "published": "2026-12-18",
+    "published_at": "2026-12-18T00:00:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-18T12:47:44Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "finance"
     ],
     "editorial_status": "Publisher feed · not independently verified"
   },
@@ -4994,48 +5036,6 @@
     "kind": "feed",
     "tags": [
       "engineering"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-7e14b56be674430859",
-    "category": "ai",
-    "source": "OpenAI News",
-    "source_id": "openai",
-    "title": "How Intentful uses dots to make more time for growth",
-    "url": "https://openai.com/business/customer-stories/intentful-dots",
-    "published": "2026-11-24",
-    "published_at": "2026-11-24T00:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-24T22:27:51Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-89a905d5eae9fa3ef5",
-    "category": "ai",
-    "source": "OpenAI News",
-    "source_id": "openai",
-    "title": "How iFood scales coding agents across 15,000 repositories",
-    "url": "https://openai.com/business/customer-stories/ifood",
-    "published": "2026-11-24",
-    "published_at": "2026-11-24T00:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-24T22:27:51Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
     ],
     "editorial_status": "Publisher feed · not independently verified"
   }
