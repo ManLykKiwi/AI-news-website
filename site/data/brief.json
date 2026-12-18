@@ -250,6 +250,300 @@
       "featured": false
     },
     {
+      "id": "feed-88d9a03ae2abb0121a",
+      "category": "engineering",
+      "source": "NASA",
+      "source_id": "nasa",
+      "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+      "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies",
+      "published": "2026-12-18",
+      "published_at": "2026-12-18T20:21:49Z",
+      "date_kind": "publisher publication date",
+      "first_seen": "2026-12-18T21:59:51Z",
+      "summary": "",
+      "why": "",
+      "technical": "",
+      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+      "kind": "feed",
+      "tags": [
+        "engineering"
+      ],
+      "editorial_status": "Publisher feed · not independently verified"
+    },
+    {
+      "id": "feed-e09d4a8905607bcfb6",
+      "category": "engineering",
+      "source": "NASA",
+      "source_id": "nasa",
+      "title": "NASA Takes Quantum Communications to Skies",
+      "url": "https://www.nasa.gov/aeronautics/quantum-communications-first",
+      "published": "2026-12-18",
+      "published_at": "2026-12-18T19:22:10Z",
+      "date_kind": "publisher publication date",
+      "first_seen": "2026-12-18T21:59:51Z",
+      "summary": "",
+      "why": "",
+      "technical": "",
+      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+      "kind": "feed",
+      "tags": [
+        "engineering"
+      ],
+      "editorial_status": "Publisher feed · not independently verified"
+    },
+    {
+      "id": "feed-62f3be1cf1319430a8",
+      "category": "engineering",
+      "source": "MIT News",
+      "source_id": "mit",
+      "title": "Quantum magnetic sensor enables navigation in GPS-denied environments",
+      "url": "https://news.mit.edu/2026/quantum-magnetic-sensor-enables-navigation-in-gps-denied-environments-1218",
+      "published": "2026-12-18",
+      "published_at": "2026-12-18T18:55:00Z",
+      "date_kind": "publisher publication date",
+      "first_seen": "2026-12-18T21:59:51Z",
+      "summary": "",
+      "why": "",
+      "technical": "",
+      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+      "kind": "feed",
+      "tags": [
+        "engineering"
+      ],
+      "editorial_status": "Publisher feed · not independently verified"
+    },
+    {
+      "id": "feed-082318e9096053ee50",
+      "category": "engineering",
+      "source": "MIT News",
+      "source_id": "mit",
+      "title": "MIT AeroAstro alumni propel engineering leadership students into project management",
+      "url": "https://news.mit.edu/2026/aeroastro-alumni-propel-gels-engineering-project-management-1208",
+      "published": "2026-12-18",
+      "published_at": "2026-12-18T18:15:00Z",
+      "date_kind": "publisher publication date",
+      "first_seen": "2026-12-18T21:59:51Z",
+      "summary": "",
+      "why": "",
+      "technical": "",
+      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+      "kind": "feed",
+      "tags": [
+        "engineering"
+      ],
+      "editorial_status": "Publisher feed · not independently verified"
+    },
+    {
+      "id": "feed-29d11240b9113b0fec",
+      "category": "engineering",
+      "source": "MIT News",
+      "source_id": "mit",
+      "title": "The upside of defects — and lessons from 50 years at MIT",
+      "url": "https://news.mit.edu/2026/harry-tuller-upside-of-defects-lessons-from-50-years-at-mit-1218",
+      "published": "2026-12-18",
+      "published_at": "2026-12-18T17:10:00Z",
+      "date_kind": "publisher publication date",
+      "first_seen": "2026-12-18T21:59:51Z",
+      "summary": "",
+      "why": "",
+      "technical": "",
+      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+      "kind": "feed",
+      "tags": [
+        "engineering"
+      ],
+      "editorial_status": "Publisher feed · not independently verified"
+    },
+    {
+      "id": "feed-9d56e3f2e6ddd17e14",
+      "category": "engineering",
+      "source": "NASA",
+      "source_id": "nasa",
+      "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
+      "url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element",
+      "published": "2026-12-18",
+      "published_at": "2026-12-18T16:56:28Z",
+      "date_kind": "publisher publication date",
+      "first_seen": "2026-12-18T21:59:51Z",
+      "summary": "",
+      "why": "",
+      "technical": "",
+      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+      "kind": "feed",
+      "tags": [
+        "engineering"
+      ],
+      "editorial_status": "Publisher feed · not independently verified"
+    },
+    {
+      "id": "feed-4f3661a5955767928c",
+      "category": "ai",
+      "source": "Google AI",
+      "source_id": "google",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
+      "published": "2026-12-18",
+      "published_at": "2026-12-18T16:00:00Z",
+      "date_kind": "publisher publication date",
+      "first_seen": "2026-12-18T21:59:51Z",
+      "summary": "",
+      "why": "",
+      "technical": "",
+      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+      "kind": "feed",
+      "tags": [
+        "ai"
+      ],
+      "editorial_status": "Publisher feed · not independently verified"
+    },
+    {
+      "id": "feed-0d745ab9b18514fa92",
+      "category": "engineering",
+      "source": "NASA",
+      "source_id": "nasa",
+      "title": "EIC: Earth Science Technology Office",
+      "url": "https://science.nasa.gov/svs/eic-earth-science-technology-office",
+      "published": "2026-12-18",
+      "published_at": "2026-12-18T16:00:00Z",
+      "date_kind": "publisher publication date",
+      "first_seen": "2026-12-18T21:59:51Z",
+      "summary": "",
+      "why": "",
+      "technical": "",
+      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+      "kind": "feed",
+      "tags": [
+        "engineering"
+      ],
+      "editorial_status": "Publisher feed · not independently verified"
+    },
+    {
+      "id": "feed-b4732e0b1467e047fc",
+      "category": "engineering",
+      "source": "NASA",
+      "source_id": "nasa",
+      "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts",
+      "published": "2026-12-18",
+      "published_at": "2026-12-18T15:42:24Z",
+      "date_kind": "publisher publication date",
+      "first_seen": "2026-12-18T21:59:51Z",
+      "summary": "",
+      "why": "",
+      "technical": "",
+      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+      "kind": "feed",
+      "tags": [
+        "engineering"
+      ],
+      "editorial_status": "Publisher feed · not independently verified"
+    },
+    {
+      "id": "feed-746218f743ce252369",
+      "category": "engineering",
+      "source": "NASA",
+      "source_id": "nasa",
+      "title": "The Ribbon: Structure Free Sail for Solar Polar Observation",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2",
+      "published": "2026-12-18",
+      "published_at": "2026-12-18T15:26:35Z",
+      "date_kind": "publisher publication date",
+      "first_seen": "2026-12-18T21:59:51Z",
+      "summary": "",
+      "why": "",
+      "technical": "",
+      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+      "kind": "feed",
+      "tags": [
+        "engineering"
+      ],
+      "editorial_status": "Publisher feed · not independently verified"
+    },
+    {
+      "id": "feed-711f98c42abd6797c5",
+      "category": "engineering",
+      "source": "NASA",
+      "source_id": "nasa",
+      "title": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie",
+      "published": "2026-12-18",
+      "published_at": "2026-12-18T15:23:15Z",
+      "date_kind": "publisher publication date",
+      "first_seen": "2026-12-18T21:59:51Z",
+      "summary": "",
+      "why": "",
+      "technical": "",
+      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+      "kind": "feed",
+      "tags": [
+        "engineering"
+      ],
+      "editorial_status": "Publisher feed · not independently verified"
+    },
+    {
+      "id": "feed-fb59229a4413ba895c",
+      "category": "engineering",
+      "source": "NASA",
+      "source_id": "nasa",
+      "title": "LEAP: Legged Exploration Across the Plume",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/leap-legged-exploration-across-the-plume-2",
+      "published": "2026-12-18",
+      "published_at": "2026-12-18T15:22:51Z",
+      "date_kind": "publisher publication date",
+      "first_seen": "2026-12-18T21:59:51Z",
+      "summary": "",
+      "why": "",
+      "technical": "",
+      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+      "kind": "feed",
+      "tags": [
+        "engineering"
+      ],
+      "editorial_status": "Publisher feed · not independently verified"
+    },
+    {
+      "id": "feed-b3c0dd7ff87b09e1e1",
+      "category": "finance",
+      "source": "European Central Bank",
+      "source_id": "ecb",
+      "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+      "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
+      "published": "2026-12-18",
+      "published_at": "2026-12-18T14:00:00Z",
+      "date_kind": "publisher publication date",
+      "first_seen": "2026-12-18T21:59:51Z",
+      "summary": "",
+      "why": "",
+      "technical": "",
+      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+      "kind": "feed",
+      "tags": [
+        "finance"
+      ],
+      "editorial_status": "Publisher feed · not independently verified"
+    },
+    {
+      "id": "feed-88f5bfc0a828ea1a25",
+      "category": "ai",
+      "source": "OpenAI News",
+      "source_id": "openai",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "published": "2026-12-18",
+      "published_at": "2026-12-18T11:30:00Z",
+      "date_kind": "publisher publication date",
+      "first_seen": "2026-12-18T21:59:51Z",
+      "summary": "",
+      "why": "",
+      "technical": "",
+      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+      "kind": "feed",
+      "tags": [
+        "ai"
+      ],
+      "editorial_status": "Publisher feed · not independently verified"
+    },
+    {
       "id": "feed-1034956f8fa3a1d252",
       "category": "finance",
       "source": "European Central Bank",
@@ -267,6 +561,48 @@
       "kind": "feed",
       "tags": [
         "finance"
+      ],
+      "editorial_status": "Publisher feed · not independently verified"
+    },
+    {
+      "id": "feed-88243b2551bd3a7bd5",
+      "category": "ai",
+      "source": "OpenAI News",
+      "source_id": "openai",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "published": "2026-12-18",
+      "published_at": "2026-12-18T08:00:00Z",
+      "date_kind": "publisher publication date",
+      "first_seen": "2026-12-18T21:59:51Z",
+      "summary": "",
+      "why": "",
+      "technical": "",
+      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+      "kind": "feed",
+      "tags": [
+        "ai"
+      ],
+      "editorial_status": "Publisher feed · not independently verified"
+    },
+    {
+      "id": "feed-59a3bc9939b05d6be5",
+      "category": "ai",
+      "source": "OpenAI News",
+      "source_id": "openai",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "published": "2026-12-18",
+      "published_at": "2026-12-18T08:00:00Z",
+      "date_kind": "publisher publication date",
+      "first_seen": "2026-12-18T21:59:51Z",
+      "summary": "",
+      "why": "",
+      "technical": "",
+      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+      "kind": "feed",
+      "tags": [
+        "ai"
       ],
       "editorial_status": "Publisher feed · not independently verified"
     },
@@ -309,6 +645,48 @@
       "kind": "feed",
       "tags": [
         "finance"
+      ],
+      "editorial_status": "Publisher feed · not independently verified"
+    },
+    {
+      "id": "feed-d83a856607b58afde1",
+      "category": "ai",
+      "source": "OpenAI News",
+      "source_id": "openai",
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "published": "2026-12-18",
+      "published_at": "2026-12-18T00:00:00Z",
+      "date_kind": "publisher publication date",
+      "first_seen": "2026-12-18T21:59:51Z",
+      "summary": "",
+      "why": "",
+      "technical": "",
+      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+      "kind": "feed",
+      "tags": [
+        "ai"
+      ],
+      "editorial_status": "Publisher feed · not independently verified"
+    },
+    {
+      "id": "feed-69748ed582278ac19b",
+      "category": "ai",
+      "source": "Hugging Face",
+      "source_id": "hf",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "published": "2026-12-18",
+      "published_at": "2026-12-18T00:00:00Z",
+      "date_kind": "publisher publication date",
+      "first_seen": "2026-12-18T21:59:51Z",
+      "summary": "",
+      "why": "",
+      "technical": "",
+      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+      "kind": "feed",
+      "tags": [
+        "ai"
       ],
       "editorial_status": "Publisher feed · not independently verified"
     },
@@ -4910,384 +5288,6 @@
         "ai"
       ],
       "editorial_status": "Publisher feed · not independently verified"
-    },
-    {
-      "id": "feed-2a538393bceaa99ba4",
-      "category": "finance",
-      "source": "European Central Bank",
-      "source_id": "ecb",
-      "title": "Card payments edge past cash in shops; euro area consumers want both",
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125~26d1ade228.en.html",
-      "published": "2026-11-25",
-      "published_at": "2026-11-25T10:00:00Z",
-      "date_kind": "publisher publication date",
-      "first_seen": "2026-11-25T21:42:44Z",
-      "summary": "",
-      "why": "",
-      "technical": "",
-      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-      "kind": "feed",
-      "tags": [
-        "finance"
-      ],
-      "editorial_status": "Publisher feed · not independently verified"
-    },
-    {
-      "id": "feed-c2dcde0f0be44afb55",
-      "category": "engineering",
-      "source": "NASA",
-      "source_id": "nasa",
-      "title": "APOD: 2026 November 25 – SPHEREx Seeing Through Dust",
-      "url": "https://science.nasa.gov/image-article/apod-2026-november-25-spherex-seeing-through-dust",
-      "published": "2026-11-25",
-      "published_at": "2026-11-25T05:05:00Z",
-      "date_kind": "publisher publication date",
-      "first_seen": "2026-11-25T08:36:51Z",
-      "summary": "",
-      "why": "",
-      "technical": "",
-      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-      "kind": "feed",
-      "tags": [
-        "engineering"
-      ],
-      "editorial_status": "Publisher feed · not independently verified"
-    },
-    {
-      "id": "feed-df3be113c8aed13fba",
-      "category": "ai",
-      "source": "Hugging Face",
-      "source_id": "hf",
-      "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
-      "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
-      "published": "2026-11-25",
-      "published_at": "2026-11-25T00:00:00Z",
-      "date_kind": "publisher publication date",
-      "first_seen": "2026-11-25T21:42:44Z",
-      "summary": "",
-      "why": "",
-      "technical": "",
-      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-      "kind": "feed",
-      "tags": [
-        "ai"
-      ],
-      "editorial_status": "Publisher feed · not independently verified"
-    },
-    {
-      "id": "feed-ca45db26e71c8b35c2",
-      "category": "finance",
-      "source": "Bank for International Settlements",
-      "source_id": "bis",
-      "title": "Basel Committee publishes more details on the 2026 assessment of global systemically important banks",
-      "url": "https://www.bis.org/media-releases/20261125-basel-committee-publishes-more-details-2026-assessment-global-systemically-important-banks",
-      "published": "2026-11-25",
-      "published_at": "2026-11-25T00:00:00Z",
-      "date_kind": "publisher publication date",
-      "first_seen": "2026-11-25T21:42:44Z",
-      "summary": "",
-      "why": "",
-      "technical": "",
-      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-      "kind": "feed",
-      "tags": [
-        "finance"
-      ],
-      "editorial_status": "Publisher feed · not independently verified"
-    },
-    {
-      "id": "feed-d2bb4ee42ef962daed",
-      "category": "engineering",
-      "source": "MIT News",
-      "source_id": "mit",
-      "title": "3 Questions: Tackling energy challenges in a changing world",
-      "url": "https://news.mit.edu/2026/3-questions-tackling-energy-challenges-changing-world-1124",
-      "published": "2026-11-24",
-      "published_at": "2026-11-24T22:25:00Z",
-      "date_kind": "publisher publication date",
-      "first_seen": "2026-11-25T08:36:51Z",
-      "summary": "",
-      "why": "",
-      "technical": "",
-      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-      "kind": "feed",
-      "tags": [
-        "engineering"
-      ],
-      "editorial_status": "Publisher feed · not independently verified"
-    },
-    {
-      "id": "feed-662dd4090d4d9ea867",
-      "category": "engineering",
-      "source": "NASA",
-      "source_id": "nasa",
-      "title": "NASA+ Content Coming to Big Screen at Greenbelt, Maryland Cinema",
-      "url": "https://www.nasa.gov/nasa/nasa-content-coming-to-big-screen-at-greenbelt-maryland-cinema",
-      "published": "2026-11-24",
-      "published_at": "2026-11-24T21:14:36Z",
-      "date_kind": "publisher publication date",
-      "first_seen": "2026-11-24T22:27:51Z",
-      "summary": "",
-      "why": "",
-      "technical": "",
-      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-      "kind": "feed",
-      "tags": [
-        "engineering"
-      ],
-      "editorial_status": "Publisher feed · not independently verified"
-    },
-    {
-      "id": "feed-81375e384c76e0d8f9",
-      "category": "engineering",
-      "source": "NASA",
-      "source_id": "nasa",
-      "title": "Teams Lock in Mission Architecture for NASA’s SR-1 Freedom",
-      "url": "https://www.nasa.gov/general/nasa-locks-in-sr1-freedom-mission-architecture",
-      "published": "2026-11-24",
-      "published_at": "2026-11-24T21:04:32Z",
-      "date_kind": "publisher publication date",
-      "first_seen": "2026-11-24T22:27:51Z",
-      "summary": "",
-      "why": "",
-      "technical": "",
-      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-      "kind": "feed",
-      "tags": [
-        "engineering"
-      ],
-      "editorial_status": "Publisher feed · not independently verified"
-    },
-    {
-      "id": "feed-ae031e0d52ce99dbb0",
-      "category": "engineering",
-      "source": "NASA",
-      "source_id": "nasa",
-      "title": "NASA’s Northrop Grumman CRS-25 Mission Overview",
-      "url": "https://www.nasa.gov/missions/station/nasas-northrop-grumman-crs-25-mission-overview",
-      "published": "2026-11-24",
-      "published_at": "2026-11-24T19:09:16Z",
-      "date_kind": "publisher publication date",
-      "first_seen": "2026-11-24T22:27:51Z",
-      "summary": "",
-      "why": "",
-      "technical": "",
-      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-      "kind": "feed",
-      "tags": [
-        "engineering"
-      ],
-      "editorial_status": "Publisher feed · not independently verified"
-    },
-    {
-      "id": "feed-5537990aaf6ac13bad",
-      "category": "engineering",
-      "source": "NASA",
-      "source_id": "nasa",
-      "title": "AGU Hyperwall Schedule",
-      "url": "https://science.nasa.gov/earth/agu-hyperwall-schedule",
-      "published": "2026-11-24",
-      "published_at": "2026-11-24T18:55:42Z",
-      "date_kind": "publisher publication date",
-      "first_seen": "2026-11-24T22:27:51Z",
-      "summary": "",
-      "why": "",
-      "technical": "",
-      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-      "kind": "feed",
-      "tags": [
-        "engineering"
-      ],
-      "editorial_status": "Publisher feed · not independently verified"
-    },
-    {
-      "id": "feed-997c32e18231849ce5",
-      "category": "engineering",
-      "source": "NASA",
-      "source_id": "nasa",
-      "title": "Webb Reveals New Details in Supernova Remnant",
-      "url": "https://www.nasa.gov/image-article/webb-reveals-new-details-in-supernova-remnant",
-      "published": "2026-11-24",
-      "published_at": "2026-11-24T16:51:27Z",
-      "date_kind": "publisher publication date",
-      "first_seen": "2026-11-24T22:27:51Z",
-      "summary": "",
-      "why": "",
-      "technical": "",
-      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-      "kind": "feed",
-      "tags": [
-        "engineering"
-      ],
-      "editorial_status": "Publisher feed · not independently verified"
-    },
-    {
-      "id": "feed-6a28e842b3bf4bfd84",
-      "category": "ai",
-      "source": "Hugging Face",
-      "source_id": "hf",
-      "title": "Microduck Obstacle Avoidance: A Sim2Real Workflow with Isaac Lab and Newton",
-      "url": "https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance",
-      "published": "2026-11-24",
-      "published_at": "2026-11-24T16:34:13Z",
-      "date_kind": "publisher publication date",
-      "first_seen": "2026-11-24T22:27:51Z",
-      "summary": "",
-      "why": "",
-      "technical": "",
-      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-      "kind": "feed",
-      "tags": [
-        "ai"
-      ],
-      "editorial_status": "Publisher feed · not independently verified"
-    },
-    {
-      "id": "feed-3e200d1afac1b49775",
-      "category": "engineering",
-      "source": "MIT News",
-      "source_id": "mit",
-      "title": "What if excess renewable energy could power new industrial processes?",
-      "url": "https://news.mit.edu/2026/excess-renewable-energy-could-power-new-industrial-processes-1124",
-      "published": "2026-11-24",
-      "published_at": "2026-11-24T16:30:00Z",
-      "date_kind": "publisher publication date",
-      "first_seen": "2026-11-24T22:27:51Z",
-      "summary": "",
-      "why": "",
-      "technical": "",
-      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-      "kind": "feed",
-      "tags": [
-        "engineering"
-      ],
-      "editorial_status": "Publisher feed · not independently verified"
-    },
-    {
-      "id": "feed-a7a0adf7d6c734e350",
-      "category": "ai",
-      "source": "Google AI",
-      "source_id": "google",
-      "title": "How Gemini is changing the game for Golden State's organization and fans.",
-      "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state",
-      "published": "2026-11-24",
-      "published_at": "2026-11-24T16:00:00Z",
-      "date_kind": "publisher publication date",
-      "first_seen": "2026-11-24T22:27:51Z",
-      "summary": "",
-      "why": "",
-      "technical": "",
-      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-      "kind": "feed",
-      "tags": [
-        "ai"
-      ],
-      "editorial_status": "Publisher feed · not independently verified"
-    },
-    {
-      "id": "feed-1596b13439fe8ac3da",
-      "category": "engineering",
-      "source": "NASA",
-      "source_id": "nasa",
-      "title": "NASA’s Titan-Bound Dragonfly Rotorcraft Gets Its Eyes",
-      "url": "https://science.nasa.gov/missions/dragonfly/nasas-titan-bound-dragonfly-rotorcraft-gets-its-eyes",
-      "published": "2026-11-24",
-      "published_at": "2026-11-24T15:44:38Z",
-      "date_kind": "publisher publication date",
-      "first_seen": "2026-11-24T22:27:51Z",
-      "summary": "",
-      "why": "",
-      "technical": "",
-      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-      "kind": "feed",
-      "tags": [
-        "engineering"
-      ],
-      "editorial_status": "Publisher feed · not independently verified"
-    },
-    {
-      "id": "feed-ac2f786b30f6d45772",
-      "category": "ai",
-      "source": "OpenAI News",
-      "source_id": "openai",
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "published": "2026-11-24",
-      "published_at": "2026-11-24T13:00:00Z",
-      "date_kind": "publisher publication date",
-      "first_seen": "2026-11-24T22:27:51Z",
-      "summary": "",
-      "why": "",
-      "technical": "",
-      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-      "kind": "feed",
-      "tags": [
-        "ai"
-      ],
-      "editorial_status": "Publisher feed · not independently verified"
-    },
-    {
-      "id": "feed-7758c04a629331bf96",
-      "category": "ai",
-      "source": "OpenAI News",
-      "source_id": "openai",
-      "title": "Searching for distant planets with Astra",
-      "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
-      "published": "2026-11-24",
-      "published_at": "2026-11-24T11:00:00Z",
-      "date_kind": "publisher publication date",
-      "first_seen": "2026-11-24T22:27:51Z",
-      "summary": "",
-      "why": "",
-      "technical": "",
-      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-      "kind": "feed",
-      "tags": [
-        "ai"
-      ],
-      "editorial_status": "Publisher feed · not independently verified"
-    },
-    {
-      "id": "feed-58bc7856b7cca52e51",
-      "category": "finance",
-      "source": "European Central Bank",
-      "source_id": "ecb",
-      "title": "Boris Vujčić: Resilience in an age of shocks: lessons from central and eastern Europe",
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261124~17928e5456.en.html",
-      "published": "2026-11-24",
-      "published_at": "2026-11-24T11:00:00Z",
-      "date_kind": "publisher publication date",
-      "first_seen": "2026-11-24T22:27:51Z",
-      "summary": "",
-      "why": "",
-      "technical": "",
-      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-      "kind": "feed",
-      "tags": [
-        "finance"
-      ],
-      "editorial_status": "Publisher feed · not independently verified"
-    },
-    {
-      "id": "feed-5362c14e3ea77a60a1",
-      "category": "engineering",
-      "source": "NASA",
-      "source_id": "nasa",
-      "title": "APOD: 2026 November 24 – Galaxies Battle in the NGC 7771 Group",
-      "url": "https://science.nasa.gov/image-article/apod-2026-november-24-galaxies-battle-in-the-ngc-7771-group",
-      "published": "2026-11-24",
-      "published_at": "2026-11-24T05:05:00Z",
-      "date_kind": "publisher publication date",
-      "first_seen": "2026-11-24T22:27:51Z",
-      "summary": "",
-      "why": "",
-      "technical": "",
-      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-      "kind": "feed",
-      "tags": [
-        "engineering"
-      ],
-      "editorial_status": "Publisher feed · not independently verified"
     }
   ],
   "lessons": [
@@ -5952,58 +5952,57 @@
     }
   ],
   "update": {
-    "last_attempt": "2026-12-18T12:47:44Z",
-    "last_success": "2026-12-18T12:47:44Z",
-    "success_count": 6,
-    "failure_count": 2,
+    "last_attempt": "2026-12-18T21:59:51Z",
+    "last_success": "2026-12-18T21:59:51Z",
+    "success_count": 7,
+    "failure_count": 1,
     "feeds": [
       {
         "id": "openai",
-        "attempted": "2026-12-18T12:47:44Z",
+        "attempted": "2026-12-18T21:59:51Z",
         "ok": true,
         "items": 12
       },
       {
         "id": "google",
-        "attempted": "2026-12-18T12:47:44Z",
+        "attempted": "2026-12-18T21:59:51Z",
         "ok": true,
         "items": 12
       },
       {
         "id": "hf",
-        "attempted": "2026-12-18T12:47:44Z",
+        "attempted": "2026-12-18T21:59:51Z",
         "ok": true,
         "items": 8
       },
       {
         "id": "nasa",
-        "attempted": "2026-12-18T12:47:44Z",
-        "ok": false,
-        "items": 0,
-        "error": "HTTP 429; source may restrict automated access"
+        "attempted": "2026-12-18T21:59:51Z",
+        "ok": true,
+        "items": 8
       },
       {
         "id": "esa",
-        "attempted": "2026-12-18T12:47:44Z",
+        "attempted": "2026-12-18T21:59:51Z",
         "ok": false,
         "items": 0,
         "error": "HTTP 404; source may restrict automated access"
       },
       {
         "id": "mit",
-        "attempted": "2026-12-18T12:47:44Z",
+        "attempted": "2026-12-18T21:59:51Z",
         "ok": true,
         "items": 10
       },
       {
         "id": "ecb",
-        "attempted": "2026-12-18T12:47:44Z",
+        "attempted": "2026-12-18T21:59:51Z",
         "ok": true,
         "items": 12
       },
       {
         "id": "bis",
-        "attempted": "2026-12-18T12:47:44Z",
+        "attempted": "2026-12-18T21:59:51Z",
         "ok": true,
         "items": 7
       }
@@ -6012,23 +6011,23 @@
       {
         "id": "chat-release",
         "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-        "attempted": "2026-12-18T12:47:44Z",
+        "attempted": "2026-12-18T21:59:51Z",
         "ok": true,
-        "changed": false,
+        "changed": true,
         "baseline": false,
-        "checked_at": "2026-12-18T12:47:44Z",
-        "digest": "26cd44b00fcf3771d497dd1d364071cf1b9b6caf4fb88052bd7d31c7917bd686",
-        "text_sample": "ChatGPT release notes | OpenAI Help Center ChatGPT release notes Review the latest updates and release notes for ChatGPT. Updated: 10 hours ago December 17, 2026 Your dot on Apple ",
-        "changed_at": "2026-12-18T05:25:35Z"
+        "checked_at": "2026-12-18T21:59:51Z",
+        "digest": "cb7866164212c05a18cd51de4dfbc3a377cc09b39e6df003f6a2d34d3b4e5540",
+        "text_sample": "ChatGPT release notes | OpenAI Help Center ChatGPT release notes Review the latest updates and release notes for ChatGPT. Updated: 6 hours ago December 18, 2026 Live 1.2, video, an",
+        "changed_at": "2026-12-18T21:59:51Z"
       },
       {
         "id": "plugins",
         "url": "https://help.openai.com/en/articles/20001256-plugins-in-chatgpt",
-        "attempted": "2026-12-18T12:47:44Z",
+        "attempted": "2026-12-18T21:59:51Z",
         "ok": true,
         "changed": false,
         "baseline": false,
-        "checked_at": "2026-12-18T12:47:44Z",
+        "checked_at": "2026-12-18T21:59:51Z",
         "digest": "cd6a0c5d1f27f4ed44e4b1645d1b8ab6b184a022e1104bf9c4dde1108db8c9ad",
         "text_sample": "Plugins in ChatGPT | OpenAI Help Center Plugins in ChatGPT Learn how plugins work in ChatGPT Chat, Work, and Codex, how to install them, and how connected apps and workspace settin",
         "changed_at": "2026-12-15T13:57:30Z"
@@ -6036,31 +6035,31 @@
       {
         "id": "model-guide",
         "url": "https://developers.openai.com/api/docs/guides/latest-model",
-        "attempted": "2026-12-18T12:47:44Z",
+        "attempted": "2026-12-18T21:59:51Z",
         "ok": true,
-        "changed": false,
+        "changed": true,
         "baseline": false,
-        "checked_at": "2026-12-18T12:47:44Z",
-        "digest": "b966a2d0b24288d91c9632a813a6c8bf4d14d252e4630594628ea5a7a05beef6",
+        "checked_at": "2026-12-18T21:59:51Z",
+        "digest": "cfc17fa2dc4dc9b0f6caa67161246f5daa9e3e08a45fda69aa6d577895611894",
         "text_sample": "Using GPT-6.3 | OpenAI API For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending .md to the page URL. Search the ",
-        "changed_at": "2026-12-18T05:25:35Z"
+        "changed_at": "2026-12-18T21:59:51Z"
       },
       {
         "id": "agents-doc",
         "url": "https://developers.openai.com/api/docs/guides/agents",
-        "attempted": "2026-12-18T12:47:44Z",
+        "attempted": "2026-12-18T21:59:51Z",
         "ok": true,
-        "changed": false,
+        "changed": true,
         "baseline": false,
-        "checked_at": "2026-12-18T12:47:44Z",
-        "digest": "d59f09316da095e5458fbabf47984fa65e410dec8ef33296dd01179770374e39",
+        "checked_at": "2026-12-18T21:59:51Z",
+        "digest": "b4c8e85f7b68793796005e935a612e1ca8abffa970fc59b8d701c7afed72defc",
         "text_sample": "Agents | OpenAI API For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending .md to the page URL. Search the API doc",
-        "changed_at": "2026-12-18T05:25:35Z"
+        "changed_at": "2026-12-18T21:59:51Z"
       },
       {
         "id": "model-spec",
         "url": "https://model-spec.openai.com/",
-        "attempted": "2026-12-18T12:47:44Z",
+        "attempted": "2026-12-18T21:59:51Z",
         "ok": false,
         "changed": false,
         "baseline": false,
@@ -6069,14 +6068,14 @@
       {
         "id": "all-releases",
         "url": "https://openai.com/products/release-notes/",
-        "attempted": "2026-12-18T12:47:44Z",
+        "attempted": "2026-12-18T21:59:51Z",
         "ok": true,
-        "changed": false,
+        "changed": true,
         "baseline": false,
-        "checked_at": "2026-12-18T12:47:44Z",
-        "digest": "b3f1fe5e0c52cdfb6941109269c241454935693fab64859531c878546a15270b",
-        "text_sample": "Release Notes | OpenAI OpenAI Release notes Copy RSS feed URL All ChatGPT Codex API Filter Sort Dec 16, 2026 ChatGPT GA Share Use multiple identity providers for single sign-on Glo",
-        "changed_at": "2026-12-17T22:07:25Z"
+        "checked_at": "2026-12-18T21:59:51Z",
+        "digest": "54b713efacad84624872cc60cfbe5934af064ca3d94031d4a3181ab2baf8d8ef",
+        "text_sample": "Release Notes | OpenAI OpenAI Release notes Copy RSS feed URL All ChatGPT Codex API Filter Sort Dec 17, 2026 ChatGPT GA Share Your dot on Apple Watch You can now see messages from ",
+        "changed_at": "2026-12-18T21:59:51Z"
       }
     ],
     "summary_mode": "off",
