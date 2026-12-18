@@ -1,5 +1,68 @@
 [
   {
+    "id": "feed-bfb1dfb3f52ab1a91d",
+    "category": "ai",
+    "source": "Hugging Face",
+    "source_id": "hf",
+    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+    "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+    "published": "2026-12-18",
+    "published_at": "2026-12-18T05:00:13Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-18T05:25:35Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "ai"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-bf676f15a10fa84dc7",
+    "category": "engineering",
+    "source": "NASA",
+    "source_id": "nasa",
+    "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
+    "url": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control",
+    "published": "2026-12-17",
+    "published_at": "2026-12-17T23:11:51Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-18T05:25:35Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "engineering"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-d8ec3222caeef5ec88",
+    "category": "engineering",
+    "source": "NASA",
+    "source_id": "nasa",
+    "title": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
+    "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles",
+    "published": "2026-12-17",
+    "published_at": "2026-12-17T22:05:52Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-18T05:25:35Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "engineering"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
     "id": "feed-2f65a45962fd61884d",
     "category": "engineering",
     "source": "MIT News",
@@ -4966,69 +5029,6 @@
     "published_at": "2026-11-24T00:00:00Z",
     "date_kind": "publisher publication date",
     "first_seen": "2026-11-24T22:27:51Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-a3c9028eefd69cfd15",
-    "category": "ai",
-    "source": "OpenAI News",
-    "source_id": "openai",
-    "title": "Clay helps sales teams win with Codex and ChatGPT",
-    "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-    "published": "2026-11-24",
-    "published_at": "2026-11-24T00:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-25T08:36:51Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-b0689cf87ab570a441",
-    "category": "ai",
-    "source": "OpenAI News",
-    "source_id": "openai",
-    "title": "OpenAI and Cisco introduce Shirudo",
-    "url": "https://openai.com/index/introducing-shirudo",
-    "published": "2026-11-23",
-    "published_at": "2026-11-23T21:20:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-23T23:54:45Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-eb2701ff66febea272",
-    "category": "ai",
-    "source": "Hugging Face",
-    "source_id": "hf",
-    "title": "RoboTrack: Point tracking for real-world robotic manipulation",
-    "url": "https://huggingface.co/blog/allenai/robotrack",
-    "published": "2026-11-23",
-    "published_at": "2026-11-23T17:20:37Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-23T23:54:45Z",
     "summary": "",
     "why": "",
     "technical": "",
