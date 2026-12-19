@@ -1,5 +1,26 @@
 [
   {
+    "id": "feed-fccdc1d37c541ff89a",
+    "category": "engineering",
+    "source": "NASA",
+    "source_id": "nasa",
+    "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph",
+    "published": "2026-12-19",
+    "published_at": "2026-12-19T05:05:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-19T12:11:10Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "engineering"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
     "id": "feed-8181df88ceccdc6a3e",
     "category": "engineering",
     "source": "NASA",
@@ -5015,27 +5036,6 @@
     "kind": "feed",
     "tags": [
       "engineering"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-819f2bb8e324e5e7f3",
-    "category": "ai",
-    "source": "Hugging Face",
-    "source_id": "hf",
-    "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-    "url": "https://huggingface.co/blog/training-swarms",
-    "published": "2026-11-26",
-    "published_at": "2026-11-26T00:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-26T21:33:46Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
     ],
     "editorial_status": "Publisher feed · not independently verified"
   }
