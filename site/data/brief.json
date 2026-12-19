@@ -2,7 +2,7 @@
   "site": {
     "name": "Kirish’s Brief",
     "tagline": "A little clearer. A little further.",
-    "edition_date": "2026-12-18",
+    "edition_date": "2026-12-19",
     "editorial_checked": "2026-10-12"
   },
   "stories": [
@@ -248,6 +248,48 @@
       "editorial_status": "AI-assisted · source-linked",
       "checked": "2026-10-12",
       "featured": false
+    },
+    {
+      "id": "feed-8181df88ceccdc6a3e",
+      "category": "engineering",
+      "source": "NASA",
+      "source_id": "nasa",
+      "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+      "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data",
+      "published": "2026-12-19",
+      "published_at": "2026-12-19T03:21:02Z",
+      "date_kind": "publisher publication date",
+      "first_seen": "2026-12-19T05:14:47Z",
+      "summary": "",
+      "why": "",
+      "technical": "",
+      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+      "kind": "feed",
+      "tags": [
+        "engineering"
+      ],
+      "editorial_status": "Publisher feed · not independently verified"
+    },
+    {
+      "id": "feed-21dc4c299301d1965f",
+      "category": "engineering",
+      "source": "NASA",
+      "source_id": "nasa",
+      "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
+      "url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships",
+      "published": "2026-12-18",
+      "published_at": "2026-12-18T23:22:21Z",
+      "date_kind": "publisher publication date",
+      "first_seen": "2026-12-19T05:14:47Z",
+      "summary": "",
+      "why": "",
+      "technical": "",
+      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+      "kind": "feed",
+      "tags": [
+        "engineering"
+      ],
+      "editorial_status": "Publisher feed · not independently verified"
     },
     {
       "id": "feed-88d9a03ae2abb0121a",
@@ -680,6 +722,69 @@
       "published_at": "2026-12-18T00:00:00Z",
       "date_kind": "publisher publication date",
       "first_seen": "2026-12-18T21:59:51Z",
+      "summary": "",
+      "why": "",
+      "technical": "",
+      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+      "kind": "feed",
+      "tags": [
+        "ai"
+      ],
+      "editorial_status": "Publisher feed · not independently verified"
+    },
+    {
+      "id": "feed-5bd559d3620895a8d1",
+      "category": "ai",
+      "source": "OpenAI News",
+      "source_id": "openai",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "published": "2026-12-18",
+      "published_at": "2026-12-18T00:00:00Z",
+      "date_kind": "publisher publication date",
+      "first_seen": "2026-12-19T05:14:47Z",
+      "summary": "",
+      "why": "",
+      "technical": "",
+      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+      "kind": "feed",
+      "tags": [
+        "ai"
+      ],
+      "editorial_status": "Publisher feed · not independently verified"
+    },
+    {
+      "id": "feed-cafa28babd98a68fd2",
+      "category": "ai",
+      "source": "OpenAI News",
+      "source_id": "openai",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "published": "2026-12-18",
+      "published_at": "2026-12-18T00:00:00Z",
+      "date_kind": "publisher publication date",
+      "first_seen": "2026-12-19T05:14:47Z",
+      "summary": "",
+      "why": "",
+      "technical": "",
+      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+      "kind": "feed",
+      "tags": [
+        "ai"
+      ],
+      "editorial_status": "Publisher feed · not independently verified"
+    },
+    {
+      "id": "feed-30bc467cf00aa22895",
+      "category": "ai",
+      "source": "OpenAI News",
+      "source_id": "openai",
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "published": "2026-12-18",
+      "published_at": "2026-12-18T00:00:00Z",
+      "date_kind": "publisher publication date",
+      "first_seen": "2026-12-19T05:14:47Z",
       "summary": "",
       "why": "",
       "technical": "",
@@ -5183,111 +5288,6 @@
         "ai"
       ],
       "editorial_status": "Publisher feed · not independently verified"
-    },
-    {
-      "id": "feed-efad23ef3736ba81b7",
-      "category": "engineering",
-      "source": "NASA",
-      "source_id": "nasa",
-      "title": "NASA Enhances Supplier Program, Announces Mentor-Protégé Agreement",
-      "url": "https://www.nasa.gov/organizations/osbp/nasa-enhances-supplier-program-announces-mentor-protege-agreement",
-      "published": "2026-11-25",
-      "published_at": "2026-11-25T19:06:56Z",
-      "date_kind": "publisher publication date",
-      "first_seen": "2026-11-25T21:42:44Z",
-      "summary": "",
-      "why": "",
-      "technical": "",
-      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-      "kind": "feed",
-      "tags": [
-        "engineering"
-      ],
-      "editorial_status": "Publisher feed · not independently verified"
-    },
-    {
-      "id": "feed-88bd06d7e0e9b82f43",
-      "category": "ai",
-      "source": "Hugging Face",
-      "source_id": "hf",
-      "title": "Where scientists draw the line on AI agents",
-      "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-      "published": "2026-11-25",
-      "published_at": "2026-11-25T18:52:55Z",
-      "date_kind": "publisher publication date",
-      "first_seen": "2026-11-25T21:42:44Z",
-      "summary": "",
-      "why": "",
-      "technical": "",
-      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-      "kind": "feed",
-      "tags": [
-        "ai"
-      ],
-      "editorial_status": "Publisher feed · not independently verified"
-    },
-    {
-      "id": "feed-2cdf27b08a75a07c39",
-      "category": "engineering",
-      "source": "NASA",
-      "source_id": "nasa",
-      "title": "NASA Eyes Crop Candidates for Future Menus",
-      "url": "https://science.nasa.gov/directorates/smd/nasa-eyes-crop-candidates-for-future-menus",
-      "published": "2026-11-25",
-      "published_at": "2026-11-25T17:53:42Z",
-      "date_kind": "publisher publication date",
-      "first_seen": "2026-11-25T21:42:44Z",
-      "summary": "",
-      "why": "",
-      "technical": "",
-      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-      "kind": "feed",
-      "tags": [
-        "engineering"
-      ],
-      "editorial_status": "Publisher feed · not independently verified"
-    },
-    {
-      "id": "feed-c25d2e83149d7230d9",
-      "category": "finance",
-      "source": "European Central Bank",
-      "source_id": "ecb",
-      "title": "ECB and Sveriges Riksbank conclude agreement for Sweden to join T2",
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125_1~6333a90f3a.en.html",
-      "published": "2026-11-25",
-      "published_at": "2026-11-25T17:30:00Z",
-      "date_kind": "publisher publication date",
-      "first_seen": "2026-11-25T21:42:44Z",
-      "summary": "",
-      "why": "",
-      "technical": "",
-      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-      "kind": "feed",
-      "tags": [
-        "finance"
-      ],
-      "editorial_status": "Publisher feed · not independently verified"
-    },
-    {
-      "id": "feed-0077e07924e43bf73f",
-      "category": "ai",
-      "source": "Hugging Face",
-      "source_id": "hf",
-      "title": "An Indic Voice Agent with CUGA",
-      "url": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
-      "published": "2026-11-25",
-      "published_at": "2026-11-25T10:22:09Z",
-      "date_kind": "publisher publication date",
-      "first_seen": "2026-11-25T21:42:44Z",
-      "summary": "",
-      "why": "",
-      "technical": "",
-      "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-      "kind": "feed",
-      "tags": [
-        "ai"
-      ],
-      "editorial_status": "Publisher feed · not independently verified"
     }
   ],
   "lessons": [
@@ -5952,57 +5952,57 @@
     }
   ],
   "update": {
-    "last_attempt": "2026-12-18T21:59:51Z",
-    "last_success": "2026-12-18T21:59:51Z",
+    "last_attempt": "2026-12-19T05:14:47Z",
+    "last_success": "2026-12-19T05:14:47Z",
     "success_count": 7,
     "failure_count": 1,
     "feeds": [
       {
         "id": "openai",
-        "attempted": "2026-12-18T21:59:51Z",
+        "attempted": "2026-12-19T05:14:47Z",
         "ok": true,
         "items": 12
       },
       {
         "id": "google",
-        "attempted": "2026-12-18T21:59:51Z",
+        "attempted": "2026-12-19T05:14:47Z",
         "ok": true,
         "items": 12
       },
       {
         "id": "hf",
-        "attempted": "2026-12-18T21:59:51Z",
+        "attempted": "2026-12-19T05:14:47Z",
         "ok": true,
         "items": 8
       },
       {
         "id": "nasa",
-        "attempted": "2026-12-18T21:59:51Z",
+        "attempted": "2026-12-19T05:14:47Z",
         "ok": true,
         "items": 8
       },
       {
         "id": "esa",
-        "attempted": "2026-12-18T21:59:51Z",
+        "attempted": "2026-12-19T05:14:47Z",
         "ok": false,
         "items": 0,
         "error": "HTTP 404; source may restrict automated access"
       },
       {
         "id": "mit",
-        "attempted": "2026-12-18T21:59:51Z",
+        "attempted": "2026-12-19T05:14:47Z",
         "ok": true,
         "items": 10
       },
       {
         "id": "ecb",
-        "attempted": "2026-12-18T21:59:51Z",
+        "attempted": "2026-12-19T05:14:47Z",
         "ok": true,
         "items": 12
       },
       {
         "id": "bis",
-        "attempted": "2026-12-18T21:59:51Z",
+        "attempted": "2026-12-19T05:14:47Z",
         "ok": true,
         "items": 7
       }
@@ -6011,23 +6011,23 @@
       {
         "id": "chat-release",
         "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-        "attempted": "2026-12-18T21:59:51Z",
+        "attempted": "2026-12-19T05:14:47Z",
         "ok": true,
         "changed": true,
         "baseline": false,
-        "checked_at": "2026-12-18T21:59:51Z",
-        "digest": "cb7866164212c05a18cd51de4dfbc3a377cc09b39e6df003f6a2d34d3b4e5540",
+        "checked_at": "2026-12-19T05:14:47Z",
+        "digest": "aa954d151affbb5017c731a3753bcb3843fabb97962a5ae51c87b97334f331dc",
         "text_sample": "ChatGPT release notes | OpenAI Help Center ChatGPT release notes Review the latest updates and release notes for ChatGPT. Updated: 6 hours ago December 18, 2026 Live 1.2, video, an",
-        "changed_at": "2026-12-18T21:59:51Z"
+        "changed_at": "2026-12-19T05:14:47Z"
       },
       {
         "id": "plugins",
         "url": "https://help.openai.com/en/articles/20001256-plugins-in-chatgpt",
-        "attempted": "2026-12-18T21:59:51Z",
+        "attempted": "2026-12-19T05:14:47Z",
         "ok": true,
         "changed": false,
         "baseline": false,
-        "checked_at": "2026-12-18T21:59:51Z",
+        "checked_at": "2026-12-19T05:14:47Z",
         "digest": "cd6a0c5d1f27f4ed44e4b1645d1b8ab6b184a022e1104bf9c4dde1108db8c9ad",
         "text_sample": "Plugins in ChatGPT | OpenAI Help Center Plugins in ChatGPT Learn how plugins work in ChatGPT Chat, Work, and Codex, how to install them, and how connected apps and workspace settin",
         "changed_at": "2026-12-15T13:57:30Z"
@@ -6035,11 +6035,11 @@
       {
         "id": "model-guide",
         "url": "https://developers.openai.com/api/docs/guides/latest-model",
-        "attempted": "2026-12-18T21:59:51Z",
+        "attempted": "2026-12-19T05:14:47Z",
         "ok": true,
-        "changed": true,
+        "changed": false,
         "baseline": false,
-        "checked_at": "2026-12-18T21:59:51Z",
+        "checked_at": "2026-12-19T05:14:47Z",
         "digest": "cfc17fa2dc4dc9b0f6caa67161246f5daa9e3e08a45fda69aa6d577895611894",
         "text_sample": "Using GPT-6.3 | OpenAI API For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending .md to the page URL. Search the ",
         "changed_at": "2026-12-18T21:59:51Z"
@@ -6047,11 +6047,11 @@
       {
         "id": "agents-doc",
         "url": "https://developers.openai.com/api/docs/guides/agents",
-        "attempted": "2026-12-18T21:59:51Z",
+        "attempted": "2026-12-19T05:14:47Z",
         "ok": true,
-        "changed": true,
+        "changed": false,
         "baseline": false,
-        "checked_at": "2026-12-18T21:59:51Z",
+        "checked_at": "2026-12-19T05:14:47Z",
         "digest": "b4c8e85f7b68793796005e935a612e1ca8abffa970fc59b8d701c7afed72defc",
         "text_sample": "Agents | OpenAI API For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending .md to the page URL. Search the API doc",
         "changed_at": "2026-12-18T21:59:51Z"
@@ -6059,7 +6059,7 @@
       {
         "id": "model-spec",
         "url": "https://model-spec.openai.com/",
-        "attempted": "2026-12-18T21:59:51Z",
+        "attempted": "2026-12-19T05:14:47Z",
         "ok": false,
         "changed": false,
         "baseline": false,
@@ -6068,11 +6068,11 @@
       {
         "id": "all-releases",
         "url": "https://openai.com/products/release-notes/",
-        "attempted": "2026-12-18T21:59:51Z",
+        "attempted": "2026-12-19T05:14:47Z",
         "ok": true,
-        "changed": true,
+        "changed": false,
         "baseline": false,
-        "checked_at": "2026-12-18T21:59:51Z",
+        "checked_at": "2026-12-19T05:14:47Z",
         "digest": "54b713efacad84624872cc60cfbe5934af064ca3d94031d4a3181ab2baf8d8ef",
         "text_sample": "Release Notes | OpenAI OpenAI Release notes Copy RSS feed URL All ChatGPT Codex API Filter Sort Dec 17, 2026 ChatGPT GA Share Your dot on Apple Watch You can now see messages from ",
         "changed_at": "2026-12-18T21:59:51Z"
