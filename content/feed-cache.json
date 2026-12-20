@@ -1,5 +1,26 @@
 [
   {
+    "id": "feed-bd4a71a668d5458e7c",
+    "category": "engineering",
+    "source": "NASA",
+    "source_id": "nasa",
+    "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets",
+    "published": "2026-12-20",
+    "published_at": "2026-12-20T05:05:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-20T12:19:30Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "engineering"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
     "id": "feed-fccdc1d37c541ff89a",
     "category": "engineering",
     "source": "NASA",
@@ -5015,27 +5036,6 @@
     "kind": "feed",
     "tags": [
       "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-5a7b17abdd11c4ca38",
-    "category": "engineering",
-    "source": "NASA",
-    "source_id": "nasa",
-    "title": "APOD: 2026 November 26 – Eye in the Sky: The Milky Way over Lençóis",
-    "url": "https://science.nasa.gov/image-article/apod-2026-november-26-eye-in-the-sky-the-milky-way-over-lencois",
-    "published": "2026-11-26",
-    "published_at": "2026-11-26T05:05:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-26T08:20:20Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "engineering"
     ],
     "editorial_status": "Publisher feed · not independently verified"
   }
