@@ -1,5 +1,131 @@
 [
   {
+    "id": "feed-9935b53850acd72269",
+    "category": "ai",
+    "source": "OpenAI News",
+    "source_id": "openai",
+    "title": "Introducing OpenAI Voyager",
+    "url": "https://openai.com/index/voyager",
+    "published": "2026-12-21",
+    "published_at": "2026-12-21T14:00:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-21T15:26:01Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "ai"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-db2f9ecb793ed23328",
+    "category": "finance",
+    "source": "European Central Bank",
+    "source_id": "ecb",
+    "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+    "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
+    "published": "2026-12-21",
+    "published_at": "2026-12-21T11:00:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-21T15:26:01Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "finance"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-f5a2e9e44257ddfa22",
+    "category": "finance",
+    "source": "European Central Bank",
+    "source_id": "ecb",
+    "title": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
+    "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html",
+    "published": "2026-12-21",
+    "published_at": "2026-12-21T11:00:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-21T15:26:01Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "finance"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-add57e10b954262ac3",
+    "category": "engineering",
+    "source": "MIT News",
+    "source_id": "mit",
+    "title": "Study finds the brain knows when its sensory perceptions may be off",
+    "url": "https://news.mit.edu/2026/study-finds-brain-knows-when-its-sensory-perceptions-may-be-off-1221",
+    "published": "2026-12-21",
+    "published_at": "2026-12-21T10:00:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-21T15:26:01Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "engineering"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-446ffdd3202a17c57a",
+    "category": "ai",
+    "source": "OpenAI News",
+    "source_id": "openai",
+    "title": "GPT-Ada helps physicists make progress on decades-old problems",
+    "url": "https://openai.com/index/gpt-ada-physics",
+    "published": "2026-12-21",
+    "published_at": "2026-12-21T06:00:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-21T15:26:01Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "ai"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-7686e777aa8296aa15",
+    "category": "ai",
+    "source": "OpenAI News",
+    "source_id": "openai",
+    "title": "The next generation of game development",
+    "url": "https://openai.com/index/next-generation-game-development",
+    "published": "2026-12-21",
+    "published_at": "2026-12-21T05:44:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-21T15:26:01Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "ai"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
     "id": "feed-ec0016d9394cb837a2",
     "category": "engineering",
     "source": "NASA",
@@ -17,6 +143,27 @@
     "kind": "feed",
     "tags": [
       "engineering"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-8c35ab384cf793a4cd",
+    "category": "finance",
+    "source": "European Central Bank",
+    "source_id": "ecb",
+    "title": "Philip R. Lane: The December 2026 monetary policy decision",
+    "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
+    "published": "2026-12-21",
+    "published_at": "2026-12-21T00:00:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-21T15:26:01Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "finance"
     ],
     "editorial_status": "Publisher feed · not independently verified"
   },
@@ -4889,153 +5036,6 @@
     "kind": "feed",
     "tags": [
       "engineering"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-52093f454fd05226ac",
-    "category": "finance",
-    "source": "European Central Bank",
-    "source_id": "ecb",
-    "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
-    "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
-    "published": "2026-11-27",
-    "published_at": "2026-11-27T14:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-27T21:18:44Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "finance"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-25669981f291d995bd",
-    "category": "engineering",
-    "source": "MIT News",
-    "source_id": "mit",
-    "title": "Engineering antibiotics could expand the pool of new drug candidates",
-    "url": "https://news.mit.edu/2026/engineering-antibiotics-could-expand-new-drug-candidates-pool-1127",
-    "published": "2026-11-27",
-    "published_at": "2026-11-27T10:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-27T21:18:44Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "engineering"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-6a89018ebd552bf520",
-    "category": "finance",
-    "source": "European Central Bank",
-    "source_id": "ecb",
-    "title": "ECB Consumer Expectations Survey results – October 2026",
-    "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
-    "published": "2026-11-27",
-    "published_at": "2026-11-27T09:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-27T21:18:44Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "finance"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-ae1170a006ae83d9ea",
-    "category": "engineering",
-    "source": "NASA",
-    "source_id": "nasa",
-    "title": "APOD: 2026 November 27 – The Moon Watchers",
-    "url": "https://science.nasa.gov/image-article/apod-2026-november-27-the-moon-watchers",
-    "published": "2026-11-27",
-    "published_at": "2026-11-27T05:05:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-27T08:36:08Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "engineering"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-c2bd7953104652e48b",
-    "category": "ai",
-    "source": "Hugging Face",
-    "source_id": "hf",
-    "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-    "url": "https://huggingface.co/blog/video-trainium3",
-    "published": "2026-11-27",
-    "published_at": "2026-11-27T00:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-27T21:18:44Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-00009a421e4e16476c",
-    "category": "finance",
-    "source": "European Central Bank",
-    "source_id": "ecb",
-    "title": "Meeting of 28-29 October 2026",
-    "url": "https://www.ecb.europa.eu//press/accounts/2026/html/ecb.mg261126~ccf28c8071.en.html",
-    "published": "2026-11-26",
-    "published_at": "2026-11-26T12:30:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-26T21:33:46Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "finance"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-a734da9d3a1d876054",
-    "category": "ai",
-    "source": "Hugging Face",
-    "source_id": "hf",
-    "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-    "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-    "published": "2026-11-26",
-    "published_at": "2026-11-26T11:37:17Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-26T21:33:46Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
     ],
     "editorial_status": "Publisher feed · not independently verified"
   }
