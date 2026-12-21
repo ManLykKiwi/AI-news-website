@@ -1,5 +1,26 @@
 [
   {
+    "id": "feed-ec0016d9394cb837a2",
+    "category": "engineering",
+    "source": "NASA",
+    "source_id": "nasa",
+    "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy",
+    "published": "2026-12-21",
+    "published_at": "2026-12-21T05:05:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-21T05:42:21Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "engineering"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
     "id": "feed-bd4a71a668d5458e7c",
     "category": "engineering",
     "source": "NASA",
@@ -5008,27 +5029,6 @@
     "published_at": "2026-11-26T11:37:17Z",
     "date_kind": "publisher publication date",
     "first_seen": "2026-11-26T21:33:46Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-3d2697b636d74b834f",
-    "category": "ai",
-    "source": "Hugging Face",
-    "source_id": "hf",
-    "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-    "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-    "published": "2026-11-26",
-    "published_at": "2026-11-26T05:05:36Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-26T08:20:20Z",
     "summary": "",
     "why": "",
     "technical": "",
