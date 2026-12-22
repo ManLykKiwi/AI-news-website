@@ -1,5 +1,89 @@
 [
   {
+    "id": "feed-ce8380ba54cfbae921",
+    "category": "engineering",
+    "source": "MIT News",
+    "source_id": "mit",
+    "title": "MIT engineers’ new nanoparticles could be used to treat muscular dystrophy",
+    "url": "https://news.mit.edu/2026/new-nanoparticles-could-be-used-to-treat-muscular-dystrophy-1221",
+    "published": "2026-12-21",
+    "published_at": "2026-12-21T20:00:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-22T00:37:52Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "engineering"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-67626c11204e8ab4f9",
+    "category": "ai",
+    "source": "Hugging Face",
+    "source_id": "hf",
+    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+    "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "published": "2026-12-21",
+    "published_at": "2026-12-21T18:12:39Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-22T00:37:52Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "ai"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-52890464b930b8e67f",
+    "category": "ai",
+    "source": "Hugging Face",
+    "source_id": "hf",
+    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+    "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+    "published": "2026-12-21",
+    "published_at": "2026-12-21T17:08:49Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-22T00:37:52Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "ai"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-f4ae65540302e79dac",
+    "category": "ai",
+    "source": "Google AI",
+    "source_id": "google",
+    "title": "70 of our most helpful tips and prompts of 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026",
+    "published": "2026-12-21",
+    "published_at": "2026-12-21T16:00:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-22T00:37:52Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "ai"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
     "id": "feed-9935b53850acd72269",
     "category": "ai",
     "source": "OpenAI News",
@@ -164,6 +248,27 @@
     "kind": "feed",
     "tags": [
       "finance"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-7bcfd617ed679f3244",
+    "category": "ai",
+    "source": "OpenAI News",
+    "source_id": "openai",
+    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "published": "2026-12-21",
+    "published_at": "2026-12-21T00:00:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-22T00:37:52Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "ai"
     ],
     "editorial_status": "Publisher feed · not independently verified"
   },
@@ -4924,111 +5029,6 @@
     "published_at": "2026-11-29T20:17:39Z",
     "date_kind": "publisher publication date",
     "first_seen": "2026-11-29T20:33:03Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "engineering"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-a377fa52c9ffff6fe5",
-    "category": "engineering",
-    "source": "NASA",
-    "source_id": "nasa",
-    "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
-    "url": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud",
-    "published": "2026-11-29",
-    "published_at": "2026-11-29T05:05:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-29T07:29:13Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "engineering"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-f2e3018ce6bf1751a2",
-    "category": "finance",
-    "source": "European Central Bank",
-    "source_id": "ecb",
-    "title": "Boris Vujčić: Interview with Kurier",
-    "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
-    "published": "2026-11-28",
-    "published_at": "2026-11-28T08:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-28T20:05:18Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "finance"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-073b49d2435cb7556a",
-    "category": "engineering",
-    "source": "NASA",
-    "source_id": "nasa",
-    "title": "APOD: 2026 November 28 – Apollo 17 VIP Site Anaglyph",
-    "url": "https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph",
-    "published": "2026-11-28",
-    "published_at": "2026-11-28T05:05:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-28T07:51:30Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "engineering"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-1380af4ce3b5ec9398",
-    "category": "engineering",
-    "source": "NASA",
-    "source_id": "nasa",
-    "title": "Artemis III Astronaut Andre Douglas Visits VAB",
-    "url": "https://www.nasa.gov/image-article/artemis-iii-astronaut-andre-douglas-visits-vab",
-    "published": "2026-11-27",
-    "published_at": "2026-11-27T15:01:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-27T21:18:44Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "engineering"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-606ac8fb55254a3b15",
-    "category": "engineering",
-    "source": "NASA",
-    "source_id": "nasa",
-    "title": "NASA’s NG-25 Mission to Launch Pioneering Space Crops Research",
-    "url": "https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research",
-    "published": "2026-11-27",
-    "published_at": "2026-11-27T14:22:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-11-27T21:18:44Z",
     "summary": "",
     "why": "",
     "technical": "",
