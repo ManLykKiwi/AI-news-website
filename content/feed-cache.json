@@ -1,5 +1,68 @@
 [
   {
+    "id": "feed-803ab0e0959c7e0ccd",
+    "category": "engineering",
+    "source": "NASA",
+    "source_id": "nasa",
+    "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+    "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl",
+    "published": "2026-12-23",
+    "published_at": "2026-12-23T17:00:09Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-23T22:57:47Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "engineering"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-c7592ccca70db9e424",
+    "category": "engineering",
+    "source": "NASA",
+    "source_id": "nasa",
+    "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+    "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission",
+    "published": "2026-12-23",
+    "published_at": "2026-12-23T16:02:41Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-23T22:57:47Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "engineering"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-88635918003d7bd61e",
+    "category": "engineering",
+    "source": "MIT News",
+    "source_id": "mit",
+    "title": "Samuel Madden named head of the Department of Electrical Engineering and Computer Science",
+    "url": "https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223",
+    "published": "2026-12-23",
+    "published_at": "2026-12-23T14:40:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-23T22:57:47Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "engineering"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
     "id": "feed-988c4b7e1b97496810",
     "category": "engineering",
     "source": "NASA",
@@ -17,6 +80,27 @@
     "kind": "feed",
     "tags": [
       "engineering"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-7c825765ca7384c2b9",
+    "category": "ai",
+    "source": "OpenAI News",
+    "source_id": "openai",
+    "title": "Animating worlds",
+    "url": "https://openai.com/index/animating-worlds",
+    "published": "2026-12-23",
+    "published_at": "2026-12-23T00:00:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-23T22:57:47Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "ai"
     ],
     "editorial_status": "Publisher feed · not independently verified"
   },
@@ -4945,90 +5029,6 @@
     "published_at": "2026-12-01T15:56:55Z",
     "date_kind": "publisher publication date",
     "first_seen": "2026-12-02T02:34:13Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-167cc122864d48b1c7",
-    "category": "ai",
-    "source": "Hugging Face",
-    "source_id": "hf",
-    "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-    "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-    "published": "2026-12-01",
-    "published_at": "2026-12-01T15:50:26Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-12-02T02:34:13Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-ced38aab47980a9fdb",
-    "category": "finance",
-    "source": "European Central Bank",
-    "source_id": "ecb",
-    "title": "Piero Cipollone: Interview with The Banker",
-    "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
-    "published": "2026-12-01",
-    "published_at": "2026-12-01T08:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-12-02T02:34:13Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "finance"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-10d2162787d225ebcd",
-    "category": "ai",
-    "source": "Hugging Face",
-    "source_id": "hf",
-    "title": "State of Open Source on Hugging Face: Fall 2026",
-    "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-    "published": "2026-11-30",
-    "published_at": "2026-11-30T22:15:02Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-12-01T02:07:12Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-af6f245f558be2b215",
-    "category": "ai",
-    "source": "Google AI",
-    "source_id": "google",
-    "title": "How agents are reshaping software engineering",
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
-    "published": "2026-11-30",
-    "published_at": "2026-11-30T17:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-12-01T02:07:12Z",
     "summary": "",
     "why": "",
     "technical": "",
