@@ -1,5 +1,26 @@
 [
   {
+    "id": "feed-988c4b7e1b97496810",
+    "category": "engineering",
+    "source": "NASA",
+    "source_id": "nasa",
+    "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7",
+    "published": "2026-12-23",
+    "published_at": "2026-12-23T05:05:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-23T06:01:58Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "engineering"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
     "id": "feed-b3702741fa6ab8b4f6",
     "category": "engineering",
     "source": "NASA",
@@ -5006,27 +5027,6 @@
     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
     "published": "2026-11-30",
     "published_at": "2026-11-30T17:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-12-01T02:07:12Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-b0781d4fb6cfd1395c",
-    "category": "ai",
-    "source": "Hugging Face",
-    "source_id": "hf",
-    "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-    "url": "https://huggingface.co/blog/allenai/olmicro",
-    "published": "2026-11-30",
-    "published_at": "2026-11-30T16:17:39Z",
     "date_kind": "publisher publication date",
     "first_seen": "2026-12-01T02:07:12Z",
     "summary": "",
