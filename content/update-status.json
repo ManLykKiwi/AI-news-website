@@ -1,55 +1,56 @@
 {
-  "last_attempt": "2026-12-24T06:07:16Z",
-  "last_success": "2026-12-24T06:07:16Z",
-  "success_count": 7,
-  "failure_count": 1,
+  "last_attempt": "2026-12-24T13:54:56Z",
+  "last_success": "2026-12-24T13:54:56Z",
+  "success_count": 6,
+  "failure_count": 2,
   "feeds": [
     {
       "id": "openai",
-      "attempted": "2026-12-24T06:07:16Z",
+      "attempted": "2026-12-24T13:54:56Z",
       "ok": true,
       "items": 12
     },
     {
       "id": "google",
-      "attempted": "2026-12-24T06:07:16Z",
+      "attempted": "2026-12-24T13:54:56Z",
       "ok": true,
       "items": 12
     },
     {
       "id": "hf",
-      "attempted": "2026-12-24T06:07:16Z",
+      "attempted": "2026-12-24T13:54:56Z",
       "ok": true,
       "items": 8
     },
     {
       "id": "nasa",
-      "attempted": "2026-12-24T06:07:16Z",
-      "ok": true,
-      "items": 7
+      "attempted": "2026-12-24T13:54:56Z",
+      "ok": false,
+      "items": 0,
+      "error": "Unsafe or oversized XML source"
     },
     {
       "id": "esa",
-      "attempted": "2026-12-24T06:07:16Z",
+      "attempted": "2026-12-24T13:54:56Z",
       "ok": false,
       "items": 0,
       "error": "HTTP 404; source may restrict automated access"
     },
     {
       "id": "mit",
-      "attempted": "2026-12-24T06:07:16Z",
+      "attempted": "2026-12-24T13:54:56Z",
       "ok": true,
       "items": 10
     },
     {
       "id": "ecb",
-      "attempted": "2026-12-24T06:07:16Z",
+      "attempted": "2026-12-24T13:54:56Z",
       "ok": true,
       "items": 12
     },
     {
       "id": "bis",
-      "attempted": "2026-12-24T06:07:16Z",
+      "attempted": "2026-12-24T13:54:56Z",
       "ok": true,
       "items": 7
     }
@@ -58,23 +59,23 @@
     {
       "id": "chat-release",
       "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-      "attempted": "2026-12-24T06:07:16Z",
+      "attempted": "2026-12-24T13:54:56Z",
       "ok": true,
-      "changed": true,
+      "changed": false,
       "baseline": false,
-      "checked_at": "2026-12-24T06:07:16Z",
+      "checked_at": "2026-12-24T13:54:56Z",
       "digest": "e6a914971958cb2ef89ac4c40405137dc8cae2b4336e0634d90f1758a231d96a",
-      "text_sample": "ChatGPT release notes | OpenAI Help Center ChatGPT release notes Review the latest updates and release notes for ChatGPT. Updated: 6 hours ago December 23, 2026 Add sound to your p",
+      "text_sample": "ChatGPT release notes | OpenAI Help Center ChatGPT release notes Review the latest updates and release notes for ChatGPT. Updated: 13 hours ago December 23, 2026 Add sound to your ",
       "changed_at": "2026-12-24T06:07:16Z"
     },
     {
       "id": "plugins",
       "url": "https://help.openai.com/en/articles/20001256-plugins-in-chatgpt",
-      "attempted": "2026-12-24T06:07:16Z",
+      "attempted": "2026-12-24T13:54:56Z",
       "ok": true,
       "changed": false,
       "baseline": false,
-      "checked_at": "2026-12-24T06:07:16Z",
+      "checked_at": "2026-12-24T13:54:56Z",
       "digest": "2b654c5028ba98dc6f3d3d6eb0fd1b59615211f005b45007d58661247c5ec204",
       "text_sample": "Plugins in ChatGPT | OpenAI Help Center Plugins in ChatGPT Learn how plugins work in ChatGPT Chat, Work, and Codex, how to install them, and how connected apps and workspace settin",
       "changed_at": "2026-12-23T13:50:44Z"
@@ -82,11 +83,11 @@
     {
       "id": "model-guide",
       "url": "https://developers.openai.com/api/docs/guides/latest-model",
-      "attempted": "2026-12-24T06:07:16Z",
+      "attempted": "2026-12-24T13:54:56Z",
       "ok": true,
       "changed": false,
       "baseline": false,
-      "checked_at": "2026-12-24T06:07:16Z",
+      "checked_at": "2026-12-24T13:54:56Z",
       "digest": "bab696f694076817e42fc20315d334984639193e9000b3e13396d24b62836754",
       "text_sample": "Using GPT-6.3 | OpenAI API For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending .md to the page URL. Search the ",
       "changed_at": "2026-12-22T23:08:38Z"
@@ -94,11 +95,11 @@
     {
       "id": "agents-doc",
       "url": "https://developers.openai.com/api/docs/guides/agents",
-      "attempted": "2026-12-24T06:07:16Z",
+      "attempted": "2026-12-24T13:54:56Z",
       "ok": true,
       "changed": false,
       "baseline": false,
-      "checked_at": "2026-12-24T06:07:16Z",
+      "checked_at": "2026-12-24T13:54:56Z",
       "digest": "39f330f037281b38df9845ce9581c7699f132ee17bce2909f516246efd3bbc19",
       "text_sample": "Agents | OpenAI API For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending .md to the page URL. Search the API doc",
       "changed_at": "2026-12-22T23:08:38Z"
@@ -106,7 +107,7 @@
     {
       "id": "model-spec",
       "url": "https://model-spec.openai.com/",
-      "attempted": "2026-12-24T06:07:16Z",
+      "attempted": "2026-12-24T13:54:56Z",
       "ok": false,
       "changed": false,
       "baseline": false,
@@ -115,11 +116,11 @@
     {
       "id": "all-releases",
       "url": "https://openai.com/products/release-notes/",
-      "attempted": "2026-12-24T06:07:16Z",
+      "attempted": "2026-12-24T13:54:56Z",
       "ok": true,
       "changed": false,
       "baseline": false,
-      "checked_at": "2026-12-24T06:07:16Z",
+      "checked_at": "2026-12-24T13:54:56Z",
       "digest": "25488da3045ada7bcd9a389f7a33001a392315e81ca4232e9c6c01a878535ba4",
       "text_sample": "Release Notes | OpenAI OpenAI Release notes Copy RSS feed URL All ChatGPT Codex API Filter Sort Dec 22, 2026 ChatGPT GA Share New data for company and fund research ChatGPT for Fin",
       "changed_at": "2026-12-23T22:57:47Z"

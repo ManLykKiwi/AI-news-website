@@ -1,5 +1,47 @@
 [
   {
+    "id": "feed-5fcb042aa77f3d4904",
+    "category": "engineering",
+    "source": "MIT News",
+    "source_id": "mit",
+    "title": "MIT engineers turn plastic waste into food ingredients",
+    "url": "https://news.mit.edu/2026/mit-engineers-turn-plastic-waste-into-food-ingredients-1224",
+    "published": "2026-12-24",
+    "published_at": "2026-12-24T10:00:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-24T13:54:56Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "engineering"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-44e665a4bced68041b",
+    "category": "finance",
+    "source": "European Central Bank",
+    "source_id": "ecb",
+    "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
+    "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
+    "published": "2026-12-24",
+    "published_at": "2026-12-24T07:00:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-24T13:54:56Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "finance"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
     "id": "feed-4726f306e31c9b936b",
     "category": "engineering",
     "source": "NASA",
@@ -4994,48 +5036,6 @@
     "kind": "feed",
     "tags": [
       "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-1fa1935d31dccbd04f",
-    "category": "engineering",
-    "source": "MIT News",
-    "source_id": "mit",
-    "title": "A new form of memory helps robots learn complex skills",
-    "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
-    "published": "2026-12-01",
-    "published_at": "2026-12-01T21:35:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-12-02T02:34:13Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "engineering"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-d207f1141788e32107",
-    "category": "engineering",
-    "source": "MIT News",
-    "source_id": "mit",
-    "title": "Balancing performance while transforming as an integrated power business",
-    "url": "https://news.mit.edu/2026/balancing-performance-while-transforming-integrated-power-business-1201",
-    "published": "2026-12-01",
-    "published_at": "2026-12-01T21:10:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-12-02T02:34:13Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "engineering"
     ],
     "editorial_status": "Publisher feed · not independently verified"
   }
