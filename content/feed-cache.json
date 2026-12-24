@@ -1,5 +1,26 @@
 [
   {
+    "id": "feed-a5cd8b4c35bb8569eb",
+    "category": "engineering",
+    "source": "MIT News",
+    "source_id": "mit",
+    "title": "MIT at COP31: Progress beyond the negotiating table",
+    "url": "https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224",
+    "published": "2026-12-24",
+    "published_at": "2026-12-24T16:40:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-24T22:56:47Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "engineering"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
     "id": "feed-5fcb042aa77f3d4904",
     "category": "engineering",
     "source": "MIT News",
@@ -5004,27 +5025,6 @@
     "source_id": "openai",
     "title": "Bringing dots to more people in ChatGPT",
     "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-    "published": "2026-12-02",
-    "published_at": "2026-12-02T00:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-12-03T07:24:45Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-8fe571ad384ef01f08",
-    "category": "ai",
-    "source": "Hugging Face",
-    "source_id": "hf",
-    "title": "Voice Code Bench joins the Open ASR Leaderboard",
-    "url": "https://huggingface.co/blog/voice-code-bench",
     "published": "2026-12-02",
     "published_at": "2026-12-02T00:00:00Z",
     "date_kind": "publisher publication date",
