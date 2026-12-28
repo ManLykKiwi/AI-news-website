@@ -1,5 +1,26 @@
 [
   {
+    "id": "feed-2962f1a0774c099d51",
+    "category": "ai",
+    "source": "Google AI",
+    "source_id": "google",
+    "title": "6 ways to stick to your 2027 resolutions with Search",
+    "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027",
+    "published": "2026-12-28",
+    "published_at": "2026-12-28T16:00:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-28T22:29:50Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "ai"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
     "id": "feed-a5cd8b4c35bb8569eb",
     "category": "engineering",
     "source": "MIT News",
@@ -5004,27 +5025,6 @@
     "source_id": "openai",
     "title": "Momentic builds software tests that adapt as products change",
     "url": "https://openai.com/business/customer-stories/momentic",
-    "published": "2026-12-02",
-    "published_at": "2026-12-02T00:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-12-03T07:24:45Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-02aec8b53abe4b2322",
-    "category": "ai",
-    "source": "OpenAI News",
-    "source_id": "openai",
-    "title": "Bringing dots to more people in ChatGPT",
-    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
     "published": "2026-12-02",
     "published_at": "2026-12-02T00:00:00Z",
     "date_kind": "publisher publication date",
