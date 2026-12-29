@@ -1,5 +1,26 @@
 [
   {
+    "id": "feed-414b054362197340b7",
+    "category": "engineering",
+    "source": "NASA",
+    "source_id": "nasa",
+    "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus",
+    "published": "2026-12-29",
+    "published_at": "2026-12-29T05:05:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-29T07:10:04Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "engineering"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
     "id": "feed-2962f1a0774c099d51",
     "category": "ai",
     "source": "Google AI",
@@ -17,6 +38,90 @@
     "kind": "feed",
     "tags": [
       "ai"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-2fe86b456ab0350d9a",
+    "category": "engineering",
+    "source": "NASA",
+    "source_id": "nasa",
+    "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba",
+    "published": "2026-12-28",
+    "published_at": "2026-12-28T05:05:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-29T07:10:04Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "engineering"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-ac53e5deb0ed2bccd2",
+    "category": "engineering",
+    "source": "NASA",
+    "source_id": "nasa",
+    "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall",
+    "published": "2026-12-27",
+    "published_at": "2026-12-27T05:05:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-29T07:10:04Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "engineering"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-7fa1abae1a260e8a9f",
+    "category": "engineering",
+    "source": "NASA",
+    "source_id": "nasa",
+    "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet",
+    "published": "2026-12-26",
+    "published_at": "2026-12-26T05:05:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-29T07:10:04Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "engineering"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-c877da5fcc9e17378a",
+    "category": "engineering",
+    "source": "NASA",
+    "source_id": "nasa",
+    "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel",
+    "published": "2026-12-25",
+    "published_at": "2026-12-25T05:05:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-29T07:10:04Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "engineering"
     ],
     "editorial_status": "Publisher feed · not independently verified"
   },
@@ -4931,111 +5036,6 @@
     "kind": "feed",
     "tags": [
       "finance"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-5bd1befd09e03063d7",
-    "category": "ai",
-    "source": "OpenAI News",
-    "source_id": "openai",
-    "title": "Joint statement on transition to post-quantum cryptography",
-    "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-    "published": "2026-12-02",
-    "published_at": "2026-12-02T08:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-12-03T07:24:45Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-e399679bb8ba4da515",
-    "category": "engineering",
-    "source": "NASA",
-    "source_id": "nasa",
-    "title": "APOD: 2026 December 2 – The Curious Case of Abell 35",
-    "url": "https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35",
-    "published": "2026-12-02",
-    "published_at": "2026-12-02T05:05:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-12-03T07:24:45Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "engineering"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-1e64b36b869d8d72f4",
-    "category": "ai",
-    "source": "OpenAI News",
-    "source_id": "openai",
-    "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-    "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-    "published": "2026-12-02",
-    "published_at": "2026-12-02T01:05:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-12-03T07:24:45Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-29451cfad35c65c671",
-    "category": "ai",
-    "source": "OpenAI News",
-    "source_id": "openai",
-    "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-    "url": "https://openai.com/business/customer-stories/godaddy",
-    "published": "2026-12-02",
-    "published_at": "2026-12-02T00:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-12-03T07:24:45Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-b0b0d8a03e09294cc3",
-    "category": "ai",
-    "source": "OpenAI News",
-    "source_id": "openai",
-    "title": "Momentic builds software tests that adapt as products change",
-    "url": "https://openai.com/business/customer-stories/momentic",
-    "published": "2026-12-02",
-    "published_at": "2026-12-02T00:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-12-03T07:24:45Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
     ],
     "editorial_status": "Publisher feed · not independently verified"
   }
