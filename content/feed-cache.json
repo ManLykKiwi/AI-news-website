@@ -1,5 +1,47 @@
 [
   {
+    "id": "feed-cfa353ab78cfbcc42a",
+    "category": "ai",
+    "source": "Google AI",
+    "source_id": "google",
+    "title": "60 of our biggest announcements in 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
+    "published": "2026-12-29",
+    "published_at": "2026-12-29T15:00:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-29T19:58:39Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "ai"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-e69ef195ac7c92080d",
+    "category": "ai",
+    "source": "Google AI",
+    "source_id": "google",
+    "title": "The latest AI news we announced in December 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
+    "published": "2026-12-29",
+    "published_at": "2026-12-29T15:00:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-29T19:58:39Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "ai"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
     "id": "feed-414b054362197340b7",
     "category": "engineering",
     "source": "NASA",
@@ -4985,48 +5027,6 @@
     "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html",
     "published": "2026-12-02",
     "published_at": "2026-12-02T15:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-12-03T07:24:45Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "finance"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-ce3422f114bcc40bd0",
-    "category": "finance",
-    "source": "European Central Bank",
-    "source_id": "ecb",
-    "title": "ECB publishes new digital euro progress report",
-    "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
-    "published": "2026-12-02",
-    "published_at": "2026-12-02T09:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-12-03T07:24:45Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "finance"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-6b888ae6370638d343",
-    "category": "finance",
-    "source": "European Central Bank",
-    "source_id": "ecb",
-    "title": "Christine Lagarde: Why financial literacy matters for Europe’s future",
-    "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
-    "published": "2026-12-02",
-    "published_at": "2026-12-02T08:40:00Z",
     "date_kind": "publisher publication date",
     "first_seen": "2026-12-03T07:24:45Z",
     "summary": "",
