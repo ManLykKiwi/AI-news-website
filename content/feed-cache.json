@@ -1,5 +1,68 @@
 [
   {
+    "id": "feed-7a611ed43430ee38ed",
+    "category": "engineering",
+    "source": "NASA",
+    "source_id": "nasa",
+    "title": "2026 NASA Engineering & Safety Center Honor Awards",
+    "url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards",
+    "published": "2026-12-30",
+    "published_at": "2026-12-30T20:20:27Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-30T23:42:26Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "engineering"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-b399d951cfdba3ab12",
+    "category": "engineering",
+    "source": "NASA",
+    "source_id": "nasa",
+    "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
+    "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained",
+    "published": "2026-12-30",
+    "published_at": "2026-12-30T19:21:39Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-30T23:42:26Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "engineering"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-7740538aa82959d008",
+    "category": "engineering",
+    "source": "NASA",
+    "source_id": "nasa",
+    "title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
+    "url": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment",
+    "published": "2026-12-30",
+    "published_at": "2026-12-30T19:07:59Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-30T23:42:26Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "engineering"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
     "id": "feed-60901791c046bce4e1",
     "category": "engineering",
     "source": "NASA",
@@ -4973,69 +5036,6 @@
     "kind": "feed",
     "tags": [
       "finance"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-01a5c416ba7047a46d",
-    "category": "finance",
-    "source": "European Central Bank",
-    "source_id": "ecb",
-    "title": "Philip R. Lane: Interview with Die Zeit",
-    "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
-    "published": "2026-12-02",
-    "published_at": "2026-12-02T16:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-12-03T07:24:45Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "finance"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-b63be8ae138dbd99f7",
-    "category": "ai",
-    "source": "Hugging Face",
-    "source_id": "hf",
-    "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-    "url": "https://huggingface.co/blog/allenai/molmoweb2",
-    "published": "2026-12-02",
-    "published_at": "2026-12-02T15:59:23Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-12-03T07:24:45Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-8d911eb36001a8ea18",
-    "category": "ai",
-    "source": "Hugging Face",
-    "source_id": "hf",
-    "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-    "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-    "published": "2026-12-02",
-    "published_at": "2026-12-02T15:06:47Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-12-03T07:24:45Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
     ],
     "editorial_status": "Publisher feed · not independently verified"
   }
