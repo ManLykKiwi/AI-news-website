@@ -1,5 +1,26 @@
 [
   {
+    "id": "feed-50dd9c0c8210964bf6",
+    "category": "engineering",
+    "source": "MIT News",
+    "source_id": "mit",
+    "title": "AI-powered approach could unlock more powerful magnets for fusion energy",
+    "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+    "published": "2026-12-31",
+    "published_at": "2026-12-31T16:00:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-31T19:51:55Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "engineering"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
     "id": "feed-84d83d632e8a5e1002",
     "category": "engineering",
     "source": "NASA",
@@ -101,6 +122,27 @@
     "kind": "feed",
     "tags": [
       "engineering"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-bd9980bea6647d2dc4",
+    "category": "ai",
+    "source": "Hugging Face",
+    "source_id": "hf",
+    "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+    "url": "https://huggingface.co/blog/agentic-resource-discovery",
+    "published": "2026-12-30",
+    "published_at": "2026-12-30T00:00:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-31T19:51:55Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "ai"
     ],
     "editorial_status": "Publisher feed · not independently verified"
   },
@@ -4994,48 +5036,6 @@
     "kind": "feed",
     "tags": [
       "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-cb268dfcb2ffdabc13",
-    "category": "ai",
-    "source": "OpenAI News",
-    "source_id": "openai",
-    "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-    "url": "https://openai.com/business/customer-stories/leave-a-nest",
-    "published": "2026-12-02",
-    "published_at": "2026-12-02T20:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-12-03T07:24:45Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-5f8c2940084fbd70a5",
-    "category": "engineering",
-    "source": "NASA",
-    "source_id": "nasa",
-    "title": "Approach Above Africa",
-    "url": "https://www.nasa.gov/image-article/approach-above-africa",
-    "published": "2026-12-02",
-    "published_at": "2026-12-02T18:18:09Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-12-03T07:24:45Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "engineering"
     ],
     "editorial_status": "Publisher feed · not independently verified"
   }
