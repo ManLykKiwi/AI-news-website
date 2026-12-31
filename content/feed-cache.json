@@ -1,5 +1,26 @@
 [
   {
+    "id": "feed-84d83d632e8a5e1002",
+    "category": "engineering",
+    "source": "NASA",
+    "source_id": "nasa",
+    "title": "APOD: 2026 December 31 – A Year of Launches",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches",
+    "published": "2026-12-31",
+    "published_at": "2026-12-31T05:05:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-31T06:24:34Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "engineering"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
     "id": "feed-7a611ed43430ee38ed",
     "category": "engineering",
     "source": "NASA",
@@ -5015,27 +5036,6 @@
     "kind": "feed",
     "tags": [
       "engineering"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-8b8076f20ed9f64953",
-    "category": "finance",
-    "source": "European Central Bank",
-    "source_id": "ecb",
-    "title": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
-    "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
-    "published": "2026-12-02",
-    "published_at": "2026-12-02T17:30:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-12-03T07:24:45Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "finance"
     ],
     "editorial_status": "Publisher feed · not independently verified"
   }
