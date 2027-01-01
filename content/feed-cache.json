@@ -1,5 +1,47 @@
 [
   {
+    "id": "feed-1982679080b8dfe505",
+    "category": "engineering",
+    "source": "NASA",
+    "source_id": "nasa",
+    "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
+    "url": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky",
+    "published": "2027-01-01",
+    "published_at": "2027-01-01T05:05:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2027-01-01T06:57:12Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "engineering"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
+    "id": "feed-af33bf8fe525840e7e",
+    "category": "engineering",
+    "source": "NASA",
+    "source_id": "nasa",
+    "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+    "url": "https://www.nasa.gov/news-release/nasa",
+    "published": "2027-01-01",
+    "published_at": "2027-01-01T03:02:03Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2027-01-01T06:57:12Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "engineering"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
     "id": "feed-50dd9c0c8210964bf6",
     "category": "engineering",
     "source": "MIT News",
@@ -4994,48 +5036,6 @@
     "kind": "feed",
     "tags": [
       "finance"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-63ec58b9893928f231",
-    "category": "engineering",
-    "source": "NASA",
-    "source_id": "nasa",
-    "title": "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth",
-    "url": "https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth",
-    "published": "2026-12-02",
-    "published_at": "2026-12-02T20:22:56Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-12-03T07:24:45Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "engineering"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-b29cd02dde08de0185",
-    "category": "ai",
-    "source": "OpenAI News",
-    "source_id": "openai",
-    "title": "The demand for frontier intelligence",
-    "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-    "published": "2026-12-02",
-    "published_at": "2026-12-02T20:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-12-03T07:24:45Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
     ],
     "editorial_status": "Publisher feed · not independently verified"
   }
