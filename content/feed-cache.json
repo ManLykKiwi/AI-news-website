@@ -84,6 +84,27 @@
     "editorial_status": "Publisher feed · not independently verified"
   },
   {
+    "id": "feed-bd9980bea6647d2dc4",
+    "category": "ai",
+    "source": "Hugging Face",
+    "source_id": "hf",
+    "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+    "url": "https://huggingface.co/blog/agentic-resource-discovery",
+    "published": "2026-12-31",
+    "published_at": "2026-12-31T00:00:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2026-12-31T19:51:55Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "ai"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
     "id": "feed-7a611ed43430ee38ed",
     "category": "engineering",
     "source": "NASA",
@@ -164,27 +185,6 @@
     "kind": "feed",
     "tags": [
       "engineering"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-bd9980bea6647d2dc4",
-    "category": "ai",
-    "source": "Hugging Face",
-    "source_id": "hf",
-    "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-    "url": "https://huggingface.co/blog/agentic-resource-discovery",
-    "published": "2026-12-30",
-    "published_at": "2026-12-30T00:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-12-31T19:51:55Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "ai"
     ],
     "editorial_status": "Publisher feed · not independently verified"
   },
