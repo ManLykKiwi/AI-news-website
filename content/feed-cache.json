@@ -1,5 +1,26 @@
 [
   {
+    "id": "feed-9ac45e5e2f28525dba",
+    "category": "engineering",
+    "source": "NASA",
+    "source_id": "nasa",
+    "title": "APOD: 2027 January 2 – Galaxies in Space",
+    "url": "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space",
+    "published": "2027-01-02",
+    "published_at": "2027-01-02T05:05:00Z",
+    "date_kind": "publisher publication date",
+    "first_seen": "2027-01-02T18:24:50Z",
+    "summary": "",
+    "why": "",
+    "technical": "",
+    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
+    "kind": "feed",
+    "tags": [
+      "engineering"
+    ],
+    "editorial_status": "Publisher feed · not independently verified"
+  },
+  {
     "id": "feed-1982679080b8dfe505",
     "category": "engineering",
     "source": "NASA",
@@ -5015,27 +5036,6 @@
     "kind": "feed",
     "tags": [
       "ai"
-    ],
-    "editorial_status": "Publisher feed · not independently verified"
-  },
-  {
-    "id": "feed-fe4bf1edd9d726497f",
-    "category": "finance",
-    "source": "Bank for International Settlements",
-    "source_id": "bis",
-    "title": "Basel Committee review of prudential standard for banks’ cryptoasset exposures",
-    "url": "https://www.bis.org/media-releases/20261203-basel-committee-review-prudential-standard-banks-cryptoasset-exposures",
-    "published": "2026-12-03",
-    "published_at": "2026-12-03T00:00:00Z",
-    "date_kind": "publisher publication date",
-    "first_seen": "2026-12-04T07:56:51Z",
-    "summary": "",
-    "why": "",
-    "technical": "",
-    "caveat": "This is an automatically imported publisher update, not an independently verified report. Read the original before relying on its claims.",
-    "kind": "feed",
-    "tags": [
-      "finance"
     ],
     "editorial_status": "Publisher feed · not independently verified"
   }
